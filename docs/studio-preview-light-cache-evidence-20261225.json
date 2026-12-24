@@ -1,0 +1,107 @@
+{
+  "base": "72128e56df6bec375f59e5224b61255246bc1e99",
+  "scope": "Studio cached preview light only",
+  "method": "exact source in-memory tests; no new deps/socket; two PNGs lossless cache render arrays; real civilian silk and indigo only",
+  "width": 160,
+  "height": 120,
+  "time": 0.06666666666666667,
+  "old_light": 0.3,
+  "new_light": 2,
+  "old_changed_pixels": 0,
+  "new_changed_pixels": 7505,
+  "new_changed_percent": 39.088541666666664,
+  "max_abs_rgb8_difference": 112,
+  "mean_abs_rgb8_difference": 37.25805555555556,
+  "old_rgb_mean": 99.85355902777778,
+  "new_rgb_mean": 137.11161458333333,
+  "old_vs_new_all_physics_state_exact": true,
+  "same_tick_physics_state_exact": true,
+  "encoded_png_sha256": [
+    "2c12f05ec5bdb945857ebbc42bed403ce5756628c1b54ea556a78c260ba8cfb0",
+    "2c12f05ec5bdb945857ebbc42bed403ce5756628c1b54ea556a78c260ba8cfb0",
+    "abad07ef292f2c709c2031b65f4de1574407eb5473c69ff82cc5c1016913096e"
+  ],
+  "test_count": 25,
+  "tests": [
+    {
+      "name": "test_same_tick_light_changes_pixels_not_cloth_and_can_restore_default",
+      "seconds": 6.155090897002083
+    },
+    {
+      "name": "test_forward_light_only_reuses_multi_panel_motion_and_matches_fresh_render",
+      "seconds": 5.181093846997101
+    },
+    {
+      "name": "test_unchanged_light_and_existing_seek_and_physics_cache_contract",
+      "seconds": 2.60705204199985
+    },
+    {
+      "name": "test_http_preview_light_only_updates_existing_image_and_releases_render_slot",
+      "seconds": 3.6189824039975065
+    },
+    {
+      "name": "test_missing_controls_keep_existing_preset_defaults"
+    },
+    {
+      "name": "test_ui_slider_endpoints_and_finite_time_clamp_preserved"
+    },
+    {
+      "name": "test_invalid_numeric_controls_400_before_preview_or_export_work"
+    },
+    {
+      "name": "test_bad_preset_and_pin_400_before_preview_or_export_work"
+    },
+    {
+      "name": "test_valid_pin_modes_and_preset_sentinels_preserved"
+    },
+    {
+      "name": "test_normal_preview_and_png_forward_valid_controls"
+    },
+    {
+      "name": "test_ui_preserves_preset_pin_compatibility_without_new_server"
+    },
+    {
+      "name": "test_bad_controls_precede_busy_slot_and_valid_followup_releases_it"
+    },
+    {
+      "name": "test_export_rejects_malformed_numbers_before_any_work"
+    },
+    {
+      "name": "test_export_rejects_dimension_and_duration_bounds"
+    },
+    {
+      "name": "test_export_budget_counts_loop_fade_and_rejects_before_work"
+    },
+    {
+      "name": "test_export_defaults_and_useful_ui_settings"
+    },
+    {
+      "name": "test_export_png_does_not_charge_unused_animation_frames"
+    },
+    {
+      "name": "test_export_animation_forwards_valid_settings_without_real_encoding(mp4)"
+    },
+    {
+      "name": "test_export_animation_forwards_valid_settings_without_real_encoding(gif)"
+    },
+    {
+      "name": "test_fixed_preview_and_budget_hint_remain_available"
+    },
+    {
+      "name": "test_export_blocks_overlapping_preview_and_export_without_work"
+    },
+    {
+      "name": "test_preview_blocks_overlapping_preview_and_export_without_work"
+    },
+    {
+      "name": "test_slot_is_held_during_send_and_released_after_success"
+    },
+    {
+      "name": "test_slot_released_after_render_errors_and_disconnected_sender"
+    },
+    {
+      "name": "test_slot_released_after_encoder_exception_and_cleanup"
+    }
+  ],
+  "elapsed_s": 22.124583921999147
+}

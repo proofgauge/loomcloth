@@ -10,6 +10,7 @@ import threading
 import webbrowser
 from collections.abc import Iterator
 from contextlib import contextmanager
+from dataclasses import replace
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -272,6 +273,10 @@ class _SimCache:
                 self.scene = Scene(spec)
                 self.key = key
                 self.time = 0.0
+            elif self.scene.spec.light != spec.light:
+                # Lighting is render-only: reuse the simulated state, including
+                # its clock, and restore the preset's light for a None override.
+                self.scene.spec = replace(self.scene.spec, light=spec.light)
             while self.time < t - 1e-9:
                 self.scene.step(1 / 30)
                 self.time += 1 / 30
