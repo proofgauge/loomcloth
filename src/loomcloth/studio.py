@@ -133,10 +133,20 @@ PRESETS.forEach((p, i) => {
   const b = document.createElement("button");
   b.className = "pbtn" + (i === 0 ? " active" : "");
   b.innerHTML = '<span class="n">0' + (i + 1) + '</span><span>' + p.title + '<small>' + p.subtitle + '</small></span>';
-  b.onclick = () => { state.preset = p.name; document.querySelectorAll(".pbtn").forEach(x => x.classList.toggle("active", x === b)); refresh(); };
+  b.onclick = () => { state.preset = p.name; document.querySelectorAll(".pbtn").forEach(x => x.classList.toggle("active", x === b)); syncPinChoices(); refresh(); };
   list.appendChild(b);
 });
 PINS.forEach(p => { const o = document.createElement("option"); o.value = p; o.textContent = p; $("pin").appendChild(o); });
+function syncPinChoices() {
+  const preset = PRESETS.find(p => p.name === state.preset);
+  const four = Array.from($("pin").options).find(o => o.value === "corners4");
+  four.disabled = preset.pin !== "corners4";
+  if (four.disabled && state.pin === "corners4") {
+    state.pin = "preset";
+    $("pin").value = "preset";
+  }
+}
+syncPinChoices();
 function query(extra) {
   const q = new URLSearchParams({ preset: state.preset, wind: state.wind, light: state.light, t: state.t.toFixed(2) });
   if (state.turb !== null) q.set("turb", state.turb);
@@ -214,13 +224,33 @@ refresh();
 """
 
 
+def _query_value(q: dict[str, list[str]], key: str, default: str | None) -> str | None:
+    if key not in q:
+        return default
+    values = q[key]
+    if len(values) != 1:
+        raise ValueError(f"{key} must be supplied at most once")
+    return values[0]
+
+
 def _float(q: dict[str, list[str]], key: str, default: float | None) -> float | None:
     if key not in q:
         return default
+    raw = _query_value(q, key, None)
     try:
-        return float(q[key][0])
-    except ValueError:
-        return default
+        value = float(raw)
+    except (ValueError, TypeError, OverflowError):
+        raise ValueError(f"{key} must be a finite number") from None
+    if not math.isfinite(value):
+        raise ValueError(f"{key} must be a finite number")
+    return value
+
+
+def _slider(q: dict[str, list[str]], key: str, lower: float, upper: float) -> float | None:
+    value = _float(q, key, None)
+    if value is not None and not lower <= value <= upper:
+        raise ValueError(f"{key} must be from {lower:g} to {upper:g}")
+    return value
 
 
 class _SimCache:
@@ -254,19 +284,21 @@ _RENDER_SLOT = threading.BoundedSemaphore(1)
 
 
 def spec_from_query(q: dict[str, list[str]], preview: bool) -> tuple[RenderSpec, float]:
-    preset = q.get("preset", ["royal-banner"])[0]
+    preset = _query_value(q, "preset", "royal-banner")
     if preset not in PRESET_NAMES:
         raise ValueError(f"unknown preset {preset!r}")
-    pin = q.get("pin", [None])[0]
+    pin = _query_value(q, "pin", None)
     if pin in (None, "", "preset"):
         pin = None
+    elif pin not in PIN_MODES and not (pin == "corners4" and PRESETS[preset].pin == "corners4"):
+        raise ValueError("pin is not supported by this preset")
     spec = RenderSpec(
         preset=preset,
-        wind_speed=_float(q, "wind", None),
-        turbulence=_float(q, "turb", None),
-        gravity=_float(q, "grav", None),
-        stiffness=_float(q, "stiff", None),
-        light=_float(q, "light", None),
+        wind_speed=_slider(q, "wind", 0.0, 2.5),
+        turbulence=_slider(q, "turb", 0.0, 1.5),
+        gravity=_slider(q, "grav", 0.0, 15.0),
+        stiffness=_slider(q, "stiff", 0.0, 1.0),
+        light=_slider(q, "light", 0.3, 2.0),
         pin=pin,
         quality="preview" if preview else "high",
         supersample=1 if preview else 2,
@@ -353,11 +385,11 @@ class StudioHandler(BaseHTTPRequestHandler):
 
     def do_GET(self) -> None:  # noqa: N802 - stdlib naming
         url = urlparse(self.path)
-        # Explicit empty export settings are invalid, not omitted/defaulted.
-        q = parse_qs(url.query, keep_blank_values=url.path == "/api/export")
+        # Retain explicit blanks so bad numeric controls cannot become defaults.
+        q = parse_qs(url.query, keep_blank_values=url.path in ("/api/frame", "/api/export"))
         try:
             if url.path in ("/", "/index.html"):
-                presets = [{"name": p.name, "title": p.title, "subtitle": p.subtitle} for p in PRESETS.values()]
+                presets = [{"name": p.name, "title": p.title, "subtitle": p.subtitle, "pin": p.pin} for p in PRESETS.values()]
                 html = (
                     _STUDIO_HTML.replace("__PRESETS__", json.dumps(presets))
                     .replace("__PINS__", json.dumps(list(PIN_CHOICES)))
