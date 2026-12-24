@@ -1,0 +1,105 @@
+{
+  "source_main": "6877aec799a03ace7fb30f82dea3760108835df1",
+  "base_dependency_blobs": {
+    "src/loomcloth/__init__.py": "216b971f076fec4b98165bd8ec7e2041c76cae16",
+    "src/loomcloth/fabrics.py": "fdc8002b7edc5e6b672d04b3f2c970b828eac720",
+    "src/loomcloth/physics.py": "b53626c48916892ac1e4e824d09d5ef33b216280",
+    "src/loomcloth/props.py": "fdeebc65562f7c79be65f84c79964e56652a6278",
+    "src/loomcloth/render.py": "f2f06d381c181184d4fb7e6d879d52c3f5aa3f1d",
+    "src/loomcloth/scene.py": "85a51fc9b81e91f4c5c1f4327aa88b88fd0c892c",
+    "src/loomcloth/studio.py": "95cd714813384c6bbbc340e3a16eaad565941858",
+    "src/loomcloth/export.py": "a694b5c61f332921c28dbdca1b7b0c1c764208bb",
+    "tests/test_studio_export_limits.py": "124d3d29c5c815acee5e2c372c778a0b45e550dc"
+  },
+  "old_blob": "95cd714813384c6bbbc340e3a16eaad565941858",
+  "candidate_blob": "6fe22fc07b5df7d951f65e6e84e6ab1b16493cbf",
+  "test_blob": "9464f4ba5c210318b310a21352a90af5844e37e4",
+  "old_overlap": {
+    "overlap_preview_status": 200,
+    "overlap_export_status": 200,
+    "preview_calls": 1,
+    "writer_calls": 2,
+    "iterator_calls": 2,
+    "temp_calls": 2,
+    "first_export_status": 200
+  },
+  "new_tests": {
+    "test_export_blocks_overlapping_preview_and_export_without_work": {
+      "pass_": true,
+      "seconds": 0.0044995729986112565
+    },
+    "test_preview_blocks_overlapping_preview_and_export_without_work": {
+      "pass_": true,
+      "seconds": 0.0023572479985887185
+    },
+    "test_slot_is_held_during_send_and_released_after_success": {
+      "pass_": true,
+      "seconds": 0.004973949999111937
+    },
+    "test_slot_released_after_encoder_exception_and_cleanup": {
+      "pass_": true,
+      "seconds": 0.002047728998149978
+    },
+    "test_slot_released_after_render_errors_and_disconnected_sender": {
+      "pass_": true,
+      "seconds": 0.002755615998466965
+    }
+  },
+  "existing_budget_tests": {
+    "test_export_animation_forwards_valid_settings_without_real_encoding_gif": {
+      "pass_": true,
+      "seconds": 0.0007312570014619268
+    },
+    "test_export_animation_forwards_valid_settings_without_real_encoding_mp4": {
+      "pass_": true,
+      "seconds": 0.0005813530005980283
+    },
+    "test_export_budget_counts_loop_fade_and_rejects_before_work": {
+      "pass_": true,
+      "seconds": 0.0005034349997004028
+    },
+    "test_export_defaults_and_useful_ui_settings": {
+      "pass_": true,
+      "seconds": 0.000037065001379232854
+    },
+    "test_export_png_does_not_charge_unused_animation_frames": {
+      "pass_": true,
+      "seconds": 0.0004351229981693905
+    },
+    "test_export_rejects_dimension_and_duration_bounds": {
+      "pass_": true,
+      "seconds": 0.0022385800002666656
+    },
+    "test_export_rejects_malformed_numbers_before_any_work": {
+      "pass_": true,
+      "seconds": 0.013778095002635382
+    },
+    "test_fixed_preview_and_budget_hint_remain_available": {
+      "pass_": true,
+      "seconds": 0.005358312002499588
+    }
+  },
+  "existing_safe_tests": {
+    "test_infer_format": {
+      "pass_": true,
+      "seconds": 0.00011381099830032326
+    },
+    "test_studio_query_parsing": {
+      "pass_": true,
+      "seconds": 0.00008262400297098793
+    },
+    "test_studio_index_and_presets": {
+      "pass_": true,
+      "seconds": 0.010521402000449598
+    },
+    "test_studio_errors": {
+      "pass_": true,
+      "seconds": 0.0008583180024288595
+    },
+    "test_studio_frame_and_png_export": {
+      "pass_": true,
+      "seconds": 15.970065204001003
+    }
+  },
+  "seconds": 16.059001713001635
+}

@@ -8,6 +8,8 @@ import math
 import tempfile
 import threading
 import webbrowser
+from collections.abc import Iterator
+from contextlib import contextmanager
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -247,6 +249,8 @@ class _SimCache:
 
 
 _CACHE = _SimCache()
+# One process-local heavy render/export at once, without queuing request threads.
+_RENDER_SLOT = threading.BoundedSemaphore(1)
 
 
 def spec_from_query(q: dict[str, list[str]], preview: bool) -> tuple[RenderSpec, float]:
@@ -330,6 +334,23 @@ class StudioHandler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    @contextmanager
+    def _render_slot(self) -> Iterator[bool]:
+        """Protect the full expensive request, including cleanup and send."""
+        if not _RENDER_SLOT.acquire(blocking=False):
+            self._send(
+                HTTPStatus.SERVICE_UNAVAILABLE,
+                b"Studio is busy rendering or exporting; retry in a moment",
+                "text/plain",
+                {"Retry-After": "1"},
+            )
+            yield False
+            return
+        try:
+            yield True
+        finally:
+            _RENDER_SLOT.release()
+
     def do_GET(self) -> None:  # noqa: N802 - stdlib naming
         url = urlparse(self.path)
         # Explicit empty export settings are invalid, not omitted/defaulted.
@@ -348,10 +369,13 @@ class StudioHandler(BaseHTTPRequestHandler):
                 self._send(HTTPStatus.OK, json.dumps(data).encode(), "application/json")
             elif url.path == "/api/frame":
                 spec, t = spec_from_query(q, preview=True)
-                frame = _CACHE.frame(spec, t)
-                buf = io.BytesIO()
-                Image.fromarray((np.clip(frame, 0, 1) * 255 + 0.5).astype(np.uint8)).save(buf, "JPEG", quality=90)
-                self._send(HTTPStatus.OK, buf.getvalue(), "image/jpeg")
+                with self._render_slot() as acquired:
+                    if not acquired:
+                        return
+                    frame = _CACHE.frame(spec, t)
+                    buf = io.BytesIO()
+                    Image.fromarray((np.clip(frame, 0, 1) * 255 + 0.5).astype(np.uint8)).save(buf, "JPEG", quality=90)
+                    self._send(HTTPStatus.OK, buf.getvalue(), "image/jpeg")
             elif url.path == "/api/export":
                 self._export(q)
             else:
@@ -367,19 +391,22 @@ class StudioHandler(BaseHTTPRequestHandler):
         width, height, fps, duration = _export_settings(q, fmt)
         spec, t = spec_from_query(q, preview=False)
         spec.width, spec.height, spec.fps, spec.duration = width, height, fps, duration
-        name = f"loomcloth-{spec.preset}.{fmt}"
-        disp = {"Content-Disposition": f'attachment; filename="{name}"'}
-        if fmt == "png":
-            sc = Scene(spec)
-            sc.warm(t)
-            buf = io.BytesIO()
-            Image.fromarray((np.clip(sc.render(), 0, 1) * 255 + 0.5).astype(np.uint8)).save(buf, "PNG")
-            self._send(HTTPStatus.OK, buf.getvalue(), "image/png", disp)
-            return
-        with tempfile.TemporaryDirectory(prefix="loomcloth-studio-") as tmp:
-            path = write_animation(iter_animation(spec), Path(tmp) / name, spec.fps, fmt)
-            data = path.read_bytes()
-        self._send(HTTPStatus.OK, data, "image/gif" if fmt == "gif" else "video/mp4", disp)
+        with self._render_slot() as acquired:
+            if not acquired:
+                return
+            name = f"loomcloth-{spec.preset}.{fmt}"
+            disp = {"Content-Disposition": f'attachment; filename="{name}"'}
+            if fmt == "png":
+                sc = Scene(spec)
+                sc.warm(t)
+                buf = io.BytesIO()
+                Image.fromarray((np.clip(sc.render(), 0, 1) * 255 + 0.5).astype(np.uint8)).save(buf, "PNG")
+                self._send(HTTPStatus.OK, buf.getvalue(), "image/png", disp)
+                return
+            with tempfile.TemporaryDirectory(prefix="loomcloth-studio-") as tmp:
+                path = write_animation(iter_animation(spec), Path(tmp) / name, spec.fps, fmt)
+                data = path.read_bytes()
+            self._send(HTTPStatus.OK, data, "image/gif" if fmt == "gif" else "video/mp4", disp)
 
 
 def make_server(host: str = "127.0.0.1", port: int = 8765) -> ThreadingHTTPServer:
