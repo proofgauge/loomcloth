@@ -157,3 +157,118 @@ def test_box_collider():
     for _ in range(60):
         c.step(1 / 30)
     assert np.isfinite(c.pos).all()
+
+
+def _trace_wind_times(cloth):
+    """Observe the real wind-field inputs, without changing the field."""
+    seen = []
+    original = cloth.wind_field
+
+    def trace(pos, t):
+        seen.append(t)
+        return original(pos, t)
+
+    cloth.wind_field = trace
+    return seen
+
+
+def _clock_starts(start, h, count):
+    times = []
+    for _ in range(count):
+        times.append(start)
+        start += h
+    return times, start
+
+
+def _assert_same_state(a, b):
+    for name in ("pos", "prev", "vel"):
+        assert np.array_equal(getattr(a, name), getattr(b, name)), name
+    assert a.time == b.time
+
+
+def test_wind_samples_each_physical_substep_start():
+    c = make(cols=8, rows=10, wind=(0, 0, 3), turbulence=0.6, substeps=6)
+    seen = _trace_wind_times(c)
+    dt = 1 / 30
+    h = dt / 6
+    expected, final = _clock_starts(0.0, h, 12)
+    c.step(dt)
+    c.step(dt)
+    assert seen == expected
+    assert c.time == final
+
+
+def test_equal_internal_steps_are_outer_partition_invariant():
+    settings = dict(cols=8, rows=10, wind=(0.4, 0.1, 3), turbulence=0.6, gravity=0.0, seed=3)
+    a = make(substeps=6, **settings)
+    b = make(substeps=3, **settings)
+    at, bt = _trace_wind_times(a), _trace_wind_times(b)
+    h = (1 / 30) / 6
+    assert h == (1 / 60) / 3
+    for _ in range(4):
+        a.step(1 / 30)
+        b.step(1 / 60)
+        b.step(1 / 60)
+        _assert_same_state(a, b)
+    expected, final = _clock_starts(0.0, h, 24)
+    assert at == bt == expected
+    assert a.time == b.time == final
+
+
+def test_constant_wind_is_partition_control():
+    # This is the negative control: without time-varying wind, even the old
+    # frozen-time sampling gave equal coordinates for these same substeps.
+    settings = dict(cols=8, rows=10, wind=(0, 0, 3), turbulence=0.0, gravity=0.0)
+    a = make(substeps=6, **settings)
+    b = make(substeps=3, **settings)
+    a.step(1 / 30)
+    b.step(1 / 60)
+    b.step(1 / 60)
+    for name in ("pos", "prev", "vel"):
+        assert np.array_equal(getattr(a, name), getattr(b, name)), name
+
+
+def _assert_rejected_step_preserves_state(cloth, dt):
+    time0 = cloth.time
+    data = {key: getattr(cloth, key).copy() for key in ("pos", "prev", "vel")}
+    with pytest.raises(ValueError):
+        cloth.step(dt)
+    assert cloth.time == time0
+    for key, value in data.items():
+        assert np.array_equal(getattr(cloth, key), value), key
+
+
+def test_bad_duration_rejected_before_state_change():
+    c = make(cols=4, rows=4)
+    c.step(1 / 30)  # reject while state is nontrivial, not only initial rest
+    for dt in (0, -1, float("nan"), float("inf"), -float("inf"), True, "0.01",
+               np.array(0.01), np.nextafter(0.0, 1.0), 1e200, 10**400):
+        _assert_rejected_step_preserves_state(c, dt)
+
+
+def test_bad_substep_type_rejected_before_state_change():
+    c = make(cols=4, rows=4)
+    for bad in (True, np.bool_(True), 1.5, np.float64(2), float("nan"), "6", 10**400):
+        c.params.substeps = bad
+        _assert_rejected_step_preserves_state(c, 1 / 30)
+
+
+def test_clock_rounding_cannot_leave_partly_advanced_state():
+    c = make(cols=4, rows=4, substeps=2)
+    c.time = float(2**53 - 1)
+    assert c.time + 1 > c.time and (c.time + 1) + 1 == c.time + 1
+    # The first tick is representable, but the second rounds away. Reject
+    # the complete input before solving either tick.
+    _assert_rejected_step_preserves_state(c, 2.0)
+
+
+def test_integer_substep_minimum_and_numpy_numeric_inputs():
+    c = make(cols=4, rows=4, substeps=np.int64(0))
+    seen = _trace_wind_times(c)
+    c.step(np.float64(1 / 60))
+    assert seen == [0.0]
+    assert c.time == 1 / 60
+    c.params.substeps = -2
+    c.step(1 / 60)
+    assert seen == [0.0, 1 / 60]
+    assert c.time == 1 / 30

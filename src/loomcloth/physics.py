@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass
 
 import numpy as np
@@ -198,11 +199,41 @@ class Cloth:
         return w
 
     def step(self, dt: float) -> None:
-        n_sub = max(1, self.params.substeps)
-        h = dt / n_sub
+        """Advance an ordered sequence of physical substeps.
+
+        Wind at each substep is sampled at its starting simulation time.
+        Equal sequences of representable h values therefore have the same
+        clock regardless of how callers group them into outer frames.
+        """
+        if isinstance(dt, (bool, np.bool_)) or not isinstance(dt, (int, float, np.integer, np.floating)):
+            raise ValueError("dt must be a finite positive number")
+        substeps = self.params.substeps
+        if isinstance(substeps, (bool, np.bool_)) or not isinstance(substeps, (int, np.integer)):
+            raise ValueError("substeps must be an integer")
+        n_sub = max(1, int(substeps))  # retain the existing minimum of one
+        try:
+            duration = float(dt)
+            h = duration / n_sub
+            start = float(self.time)
+        except (OverflowError, TypeError, ValueError):
+            raise ValueError("invalid or unrepresentable simulation step") from None
+        h2 = h * h
+        if not math.isfinite(duration) or duration <= 0 or not math.isfinite(h2) or h2 <= 0:
+            raise ValueError("dt and the squared substep must be finite and positive")
+        if not math.isfinite(start) or start < 0:
+            raise ValueError("simulation time must be finite and nonnegative")
+        # Validate the complete clock schedule before changing cloth state.
+        # A positive h may still round away at a large absolute timestamp.
+        end = start
+        for _ in range(n_sub):
+            following = end + h
+            if not math.isfinite(following) or following <= end:
+                raise ValueError("substep does not advance the simulation clock")
+            end = following
+        self.time = start
         for _ in range(n_sub):
             self._substep(h)
-        self.time += dt
+            self.time += h
 
     def _substep(self, h: float) -> None:
         prm = self.params
