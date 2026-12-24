@@ -1,5 +1,7 @@
 # Physical substep clock: scoped corrective candidate (2026-12-25 JST)
 
+> Follow-up independent QA found that a finite, positive subnormal h² alone does not guarantee finite XPBD scaled compliance. The [alpha preflight correction and new evidence](substep-alpha-preflight-20261225.md) supersedes that incomplete input boundary. The original timing evidence below remains the historical test of the first candidate.
+
 Original fixed source [e5ef9ea53d57106ec90fda76b560c4fb88263f38](https://github.com/proofgauge/loomcloth/tree/e5ef9ea53d57106ec90fda76b560c4fb88263f38), MIT. This change addresses exactly one defect discovered in the [read-only cross-repository audit](https://github.com/proofgauge/morphstage/blob/cf471b017a05f011def846ce0841902be617bf6f/docs/loomcloth-asset-audit-20261225.md): the integrator used the outer-frame start timestamp for all its internal wind evaluations. It does **not** change the wind formula, damping, constraints, materials, collision resolver, topology, presets, shading, CLI interface, studio, exports, dependencies or workflow; no Morphstage import or production merge.
 
 ## Clock contract and input boundary

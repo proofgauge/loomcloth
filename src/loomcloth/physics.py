@@ -222,6 +222,18 @@ class Cloth:
             raise ValueError("dt and the squared substep must be finite and positive")
         if not math.isfinite(start) or start < 0:
             raise ValueError("simulation time must be finite and nonnegative")
+        # A positive, finite h² can be subnormal. Check the actual XPBD
+        # alpha values used by _substep before any solver state is mutated:
+        # compliance / h² may overflow even though both operands are finite.
+        try:
+            scaled = tuple(
+                compliance(stiffness) / h2
+                for stiffness in (self.params.structural, self.params.shear, self.params.bending)
+            )
+        except (OverflowError, TypeError, ValueError):
+            raise ValueError("XPBD scaled compliance must be finite and nonnegative") from None
+        if not all(math.isfinite(alpha) and alpha >= 0 for alpha in scaled):
+            raise ValueError("XPBD scaled compliance must be finite and nonnegative")
         # Validate the complete clock schedule before changing cloth state.
         # A positive h may still round away at a large absolute timestamp.
         end = start

@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from loomcloth.physics import PIN_MODES, Cloth, ClothParams, Collider, pin_mask
+from loomcloth.physics import PIN_MODES, Cloth, ClothParams, Collider, compliance, pin_mask
 
 
 def grid(cols=12, rows=16, w=1.0, h=1.4):
@@ -228,10 +228,10 @@ def test_constant_wind_is_partition_control():
         assert np.array_equal(getattr(a, name), getattr(b, name)), name
 
 
-def _assert_rejected_step_preserves_state(cloth, dt):
+def _assert_rejected_step_preserves_state(cloth, dt, match=None):
     time0 = cloth.time
     data = {key: getattr(cloth, key).copy() for key in ("pos", "prev", "vel")}
-    with pytest.raises(ValueError):
+    with pytest.raises(ValueError, match=match):
         cloth.step(dt)
     assert cloth.time == time0
     for key, value in data.items():
@@ -272,3 +272,38 @@ def test_integer_substep_minimum_and_numpy_numeric_inputs():
     c.step(1 / 60)
     assert seen == [0.0, 1 / 60]
     assert c.time == 1 / 30
+
+
+def test_scaled_compliance_overflow_rejected_before_state_change():
+    # h² is representable but subnormal, while default bending/shear / h²
+    # overflows. This previously reached _solve and wrote NaN positions.
+    dt = 1e-160
+    assert 0 < dt * dt < np.finfo(float).tiny
+    c = make(cols=4, rows=4, gravity=0.0, wind=(0.4, 0.1, 3), turbulence=0.6, substeps=1)
+    assert not np.isfinite(compliance(c.params.bending) / (dt * dt))
+    _assert_rejected_step_preserves_state(c, dt, match="XPBD scaled compliance")
+    c.step(1 / 30)
+    assert np.isfinite(c.vel).all() and np.any(c.vel != 0)
+    _assert_rejected_step_preserves_state(c, dt, match="XPBD scaled compliance")
+
+
+def test_subnormal_squared_substep_can_be_valid_with_finite_alpha():
+    # Reject the unrepresentable alpha, not the entire subnormal h² range.
+    for dt, stiffness in ((1e-155, {}), (1e-160, dict(structural=1.0, shear=1.0, bending=1.0))):
+        assert 0 < dt * dt < np.finfo(float).tiny
+        c = make(cols=4, rows=4, gravity=0.0, wind=(0.4, 0.1, 3), turbulence=0.6, substeps=1, **stiffness)
+        assert all(np.isfinite(compliance(s) / (dt * dt)) for s in
+                   (c.params.structural, c.params.shear, c.params.bending))
+        with np.errstate(over="raise", invalid="raise", divide="raise"):
+            c.step(dt)
+        assert c.time == dt
+        for key in ("pos", "prev", "vel"):
+            assert np.isfinite(getattr(c, key)).all(), key
+
+
+def test_nonfinite_scaled_compliance_in_each_group_is_atomic():
+    for name in ("structural", "shear", "bending"):
+        c = make(cols=4, rows=4)
+        c.step(1 / 30)
+        setattr(c.params, name, float("nan"))
+        _assert_rejected_step_preserves_state(c, 1 / 30, match="XPBD scaled compliance")

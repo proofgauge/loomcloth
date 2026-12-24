@@ -1,0 +1,199 @@
+{
+  "old_blob": "dc970e2ebe0d55c0c7e19f70de90ceaa10a2309c",
+  "candidate_blob": "b53626c48916892ac1e4e824d09d5ef33b216280",
+  "test_blob": "aa8ead5475c65e61a7eef8b17595026d6174348a",
+  "old_tiny": {
+    "h": 1e-160,
+    "h2": 1e-320,
+    "alpha_struct": 0,
+    "alpha_shear_is_finite": false,
+    "alpha_bend_is_finite": false,
+    "advanced_time": 1e-160,
+    "finite_pos": false,
+    "finite_vel": false,
+    "warning_count": 6,
+    "warning_messages": [
+      "invalid value encountered in multiply"
+    ]
+  },
+  "new_tiny": {
+    "default_bad": {
+      "duration": 1e-160,
+      "h2": 1e-320,
+      "alpha": [
+        0,
+        null,
+        null
+      ],
+      "alpha_is_finite": [
+        true,
+        false,
+        false
+      ],
+      "error": "ValueError('XPBD scaled compliance must be finite and nonnegative')",
+      "time": 0,
+      "finite_pos": true,
+      "finite_vel": true,
+      "exact_no_change": true
+    },
+    "default_valid": {
+      "duration": 1e-155,
+      "h2": 1e-310,
+      "alpha": [
+        0,
+        8.571428571428598e+303,
+        3.80000000000001e+305
+      ],
+      "alpha_is_finite": [
+        true,
+        true,
+        true
+      ],
+      "error": null,
+      "time": 1e-155,
+      "finite_pos": true,
+      "finite_vel": true,
+      "exact_no_change": false
+    },
+    "hard_valid": {
+      "duration": 1e-160,
+      "h2": 1e-320,
+      "alpha": [
+        0,
+        0,
+        0
+      ],
+      "alpha_is_finite": [
+        true,
+        true,
+        true
+      ],
+      "error": null,
+      "time": 1e-160,
+      "finite_pos": true,
+      "finite_vel": true,
+      "exact_no_change": false
+    }
+  },
+  "candidate_tests": {
+    "test_bad_duration_rejected_before_state_change": {
+      "pass_": true,
+      "seconds": 0.06734788500034483
+    },
+    "test_bad_substep_type_rejected_before_state_change": {
+      "pass_": true,
+      "seconds": 0.0009134480023931246
+    },
+    "test_box_collider": {
+      "pass_": true,
+      "seconds": 3.092931449999014
+    },
+    "test_clock_rounding_cannot_leave_partly_advanced_state": {
+      "pass_": true,
+      "seconds": 0.0011009589979948942
+    },
+    "test_constant_wind_is_partition_control": {
+      "pass_": true,
+      "seconds": 0.05739609699958237
+    },
+    "test_constraint_groups_exist": {
+      "pass_": true,
+      "seconds": 0.04175687400129391
+    },
+    "test_cylinder_collider_pushes_out": {
+      "pass_": true,
+      "seconds": 1.5351523919998726
+    },
+    "test_deterministic_with_seed": {
+      "pass_": true,
+      "seconds": 2.318656835999718
+    },
+    "test_equal_internal_steps_are_outer_partition_invariant": {
+      "pass_": true,
+      "seconds": 0.6347505960002309
+    },
+    "test_gravity_makes_free_cloth_fall": {
+      "pass_": true,
+      "seconds": 0.3590863419995003
+    },
+    "test_integer_substep_minimum_and_numpy_numeric_inputs": {
+      "pass_": true,
+      "seconds": 0.004565367999020964
+    },
+    "test_left_edge_pins_hold": {
+      "pass_": true,
+      "seconds": 1.5712593860007473
+    },
+    "test_masked_outline_skips_inactive_vertices": {
+      "pass_": true,
+      "seconds": 0.002724640999076655
+    },
+    "test_nonfinite_scaled_compliance_in_each_group_is_atomic": {
+      "pass_": true,
+      "seconds": 0.08754901800057269
+    },
+    "test_pin_modes_shapes": {
+      "pass_": true,
+      "seconds": 0.00009766700168256648
+    },
+    "test_pinned_vertices_do_not_move": {
+      "pass_": true,
+      "seconds": 1.396533785999054
+    },
+    "test_scaled_compliance_overflow_rejected_before_state_change": {
+      "pass_": true,
+      "seconds": 0.009242242998880101
+    },
+    "test_seed_changes_turbulence": {
+      "pass_": true,
+      "seconds": 4.2255296680014
+    },
+    "test_structural_constraints_limit_stretch": {
+      "pass_": true,
+      "seconds": 3.2006169220003358
+    },
+    "test_subnormal_squared_substep_can_be_valid_with_finite_alpha": {
+      "pass_": true,
+      "seconds": 0.029671681997569976
+    },
+    "test_triangle_count_full_grid": {
+      "pass_": true,
+      "seconds": 0.0047227040013240185
+    },
+    "test_unknown_pin_mode": {
+      "pass_": true,
+      "seconds": 0.00005340999996406026
+    },
+    "test_vertex_normals_unit_length": {
+      "pass_": true,
+      "seconds": 0.005012287998397369
+    },
+    "test_wind_field_is_finite_and_varies": {
+      "pass_": true,
+      "seconds": 0.005882689998543356
+    },
+    "test_wind_pushes_cloth_downwind": {
+      "pass_": true,
+      "seconds": 3.612069115999475
+    },
+    "test_wind_samples_each_physical_substep_start": {
+      "pass_": true,
+      "seconds": 0.1381185430000187
+    },
+    "test_zero_gravity_still_air_is_static": {
+      "pass_": true,
+      "seconds": 0.6441063919992303
+    }
+  },
+  "equal_ordinary_dt": {
+    "pos_exact": true,
+    "prev_exact": true,
+    "vel_exact": true,
+    "time_exact": true
+  },
+  "civilian_render": {
+    "pass_": true,
+    "seconds": 12.989844450999954
+  },
+  "seconds": 36.356573129000026
+}
