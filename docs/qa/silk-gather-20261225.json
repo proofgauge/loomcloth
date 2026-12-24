@@ -1,0 +1,745 @@
+{
+  "source_main": "8623f1b6772808634964056b372ac1b46167c596",
+  "old_blob": "00a99eed7dbed271359dc2d916ebd20a4bccf088",
+  "candidate_blob": "85a51fc9b81e91f4c5c1f4327aa88b88fd0c892c",
+  "test_blob": "fba481c1fffe4d9d0086a176a9430496fbce9d09",
+  "base_dependency_blobs": {
+    "src/loomcloth/__init__.py": "216b971f076fec4b98165bd8ec7e2041c76cae16",
+    "src/loomcloth/fabrics.py": "fdc8002b7edc5e6b672d04b3f2c970b828eac720",
+    "src/loomcloth/physics.py": "b53626c48916892ac1e4e824d09d5ef33b216280",
+    "src/loomcloth/props.py": "fdeebc65562f7c79be65f84c79964e56652a6278",
+    "src/loomcloth/render.py": "f2f06d381c181184d4fb7e6d879d52c3f5aa3f1d",
+    "src/loomcloth/scene.py": "00a99eed7dbed271359dc2d916ebd20a4bccf088"
+  },
+  "old": {
+    "high_initial": {
+      "vertices": 3840,
+      "faces": 7434,
+      "pins": 64,
+      "colliders": 0,
+      "time": 0,
+      "finite": true,
+      "top_arc_mm": 2736.9280212082404,
+      "top_width_mm": 1656,
+      "top_depth_mm": 147.7211629518313,
+      "top_x_monotone": true,
+      "rod_y_lower_bound_mm": 8,
+      "struct": {
+        "min": 0.7602275236640158,
+        "max": 1.5789700202940873,
+        "p95_abs_log": 0.45677274857905525,
+        "max_abs_log": 0.45677274857906464,
+        "pinned_pairs": 63,
+        "pinned_metric": {
+          "min": 0.7602275236640158,
+          "max": 1.5789700202940873,
+          "p95_abs_log": 0.4567727485790582,
+          "max_abs_log": 0.45677274857906464
+        },
+        "pinned_gt_1e_5": 63
+      },
+      "shear": {
+        "min": 0.8732903040143319,
+        "max": 1.3563732401152468,
+        "p95_abs_log": 0.3048144024660921,
+        "max_abs_log": 0.3048144024660995,
+        "pinned_pairs": 0
+      },
+      "bend": {
+        "min": 0.7556324120057694,
+        "max": 1.5040428474305116,
+        "p95_abs_log": 0.36090752211132127,
+        "max_abs_log": 0.4081567141048977,
+        "pinned_pairs": 62,
+        "pinned_metric": {
+          "min": 0.7556324120057694,
+          "max": 1.5040428474305116,
+          "p95_abs_log": 0.40815671410489607,
+          "max_abs_log": 0.4081567141048977
+        },
+        "pinned_gt_1e_5": 62
+      },
+      "area": {
+        "min": 0.7602275236640158,
+        "max": 1.5789700202940873,
+        "p95_abs_log": 0.4567727485790582,
+        "max_abs_log": 0.45677274857906464
+      },
+      "true_triangle_edges": {
+        "min": 0.7602275236640158,
+        "max": 1.5789700202940873,
+        "p95_abs_log": 0.40815671410489734,
+        "max_abs_log": 0.45677274857906464
+      }
+    },
+    "preview": {
+      "0": {
+        "vertices": 1848,
+        "faces": 3526,
+        "pins": 44,
+        "colliders": 0,
+        "time": 0,
+        "finite": true,
+        "top_arc_mm": 2698.355959745312,
+        "top_width_mm": 1656,
+        "top_depth_mm": 149.8999272555359,
+        "top_x_monotone": true,
+        "rod_y_lower_bound_mm": 8,
+        "struct": {
+          "min": 0.7217427906739418,
+          "max": 1.5498872294134685,
+          "p95_abs_log": 0.4297999706832832,
+          "max_abs_log": 0.43818217306724894,
+          "pinned_pairs": 43,
+          "pinned_metric": {
+            "min": 0.7217427906739418,
+            "max": 1.5498872294134685,
+            "p95_abs_log": 0.4354597200034438,
+            "max_abs_log": 0.43818217306724894
+          },
+          "pinned_gt_1e_5": 43
+        },
+        "shear": {
+          "min": 0.8522516768660489,
+          "max": 1.3419927642051028,
+          "p95_abs_log": 0.292561298886009,
+          "max_abs_log": 0.29415564673547795,
+          "pinned_pairs": 0
+        },
+        "bend": {
+          "min": 0.7213257238254374,
+          "max": 1.3940240317492292,
+          "p95_abs_log": 0.3263101420638873,
+          "max_abs_log": 0.33219455160812045,
+          "pinned_pairs": 42,
+          "pinned_metric": {
+            "min": 0.7213257238254374,
+            "max": 1.3940240317492292,
+            "p95_abs_log": 0.32666447696488216,
+            "max_abs_log": 0.33219455160812045
+          },
+          "pinned_gt_1e_5": 42
+        },
+        "area": {
+          "min": 0.7217427906739416,
+          "max": 1.5498872294134687,
+          "p95_abs_log": 0.4360885810390171,
+          "max_abs_log": 0.4381821730672491
+        },
+        "true_triangle_edges": {
+          "min": 0.7217427906739418,
+          "max": 1.5498872294134685,
+          "p95_abs_log": 0.4192931111271903,
+          "max_abs_log": 0.43818217306724894
+        },
+        "pins_exact": true,
+        "strict_nonadjacent_self_pairs": 0
+      },
+      "10": {
+        "vertices": 1848,
+        "faces": 3526,
+        "pins": 44,
+        "colliders": 0,
+        "time": 0.33333333333333354,
+        "finite": true,
+        "top_arc_mm": 2698.355959745312,
+        "top_width_mm": 1656,
+        "top_depth_mm": 149.8999272555359,
+        "top_x_monotone": true,
+        "rod_y_lower_bound_mm": 8,
+        "struct": {
+          "min": 0.7004768090229789,
+          "max": 1.5498872294134685,
+          "p95_abs_log": 0.10216441081527496,
+          "max_abs_log": 0.43818217306724894,
+          "pinned_pairs": 43,
+          "pinned_metric": {
+            "min": 0.7217427906739418,
+            "max": 1.5498872294134685,
+            "p95_abs_log": 0.4354597200034438,
+            "max_abs_log": 0.43818217306724894
+          },
+          "pinned_gt_1e_5": 43
+        },
+        "shear": {
+          "min": 0.8850967304934768,
+          "max": 1.34148774193387,
+          "p95_abs_log": 0.06785334371091951,
+          "max_abs_log": 0.2937792532598855,
+          "pinned_pairs": 0
+        },
+        "bend": {
+          "min": 0.7213257238254374,
+          "max": 1.3940240317492292,
+          "p95_abs_log": 0.04189495994085021,
+          "max_abs_log": 0.33219455160812045,
+          "pinned_pairs": 42,
+          "pinned_metric": {
+            "min": 0.7213257238254374,
+            "max": 1.3940240317492292,
+            "p95_abs_log": 0.32666447696488216,
+            "max_abs_log": 0.33219455160812045
+          },
+          "pinned_gt_1e_5": 42
+        },
+        "area": {
+          "min": 0.624326408993133,
+          "max": 1.6533463585202344,
+          "p95_abs_log": 0.14322515676096115,
+          "max_abs_log": 0.5028013301749326
+        },
+        "true_triangle_edges": {
+          "min": 0.7004768090229789,
+          "max": 1.5498872294134685,
+          "p95_abs_log": 0.0935883155395915,
+          "max_abs_log": 0.43818217306724894
+        },
+        "pins_exact": true,
+        "strict_nonadjacent_self_pairs": 0
+      },
+      "20": {
+        "vertices": 1848,
+        "faces": 3526,
+        "pins": 44,
+        "colliders": 0,
+        "time": 0.6666666666666667,
+        "finite": true,
+        "top_arc_mm": 2698.355959745312,
+        "top_width_mm": 1656,
+        "top_depth_mm": 149.8999272555359,
+        "top_x_monotone": true,
+        "rod_y_lower_bound_mm": 8,
+        "struct": {
+          "min": 0.703435598237207,
+          "max": 1.5498872294134685,
+          "p95_abs_log": 0.09795207336304873,
+          "max_abs_log": 0.43818217306724894,
+          "pinned_pairs": 43,
+          "pinned_metric": {
+            "min": 0.7217427906739418,
+            "max": 1.5498872294134685,
+            "p95_abs_log": 0.4354597200034438,
+            "max_abs_log": 0.43818217306724894
+          },
+          "pinned_gt_1e_5": 43
+        },
+        "shear": {
+          "min": 0.875845360711766,
+          "max": 1.3443391099881858,
+          "p95_abs_log": 0.06929622161544335,
+          "max_abs_log": 0.29590252425444397,
+          "pinned_pairs": 0
+        },
+        "bend": {
+          "min": 0.7213257238254374,
+          "max": 1.3940240317492292,
+          "p95_abs_log": 0.04618746416712773,
+          "max_abs_log": 0.33219455160812045,
+          "pinned_pairs": 42,
+          "pinned_metric": {
+            "min": 0.7213257238254374,
+            "max": 1.3940240317492292,
+            "p95_abs_log": 0.32666447696488216,
+            "max_abs_log": 0.33219455160812045
+          },
+          "pinned_gt_1e_5": 42
+        },
+        "area": {
+          "min": 0.6296667457724229,
+          "max": 1.6285560406017379,
+          "p95_abs_log": 0.1441715071110093,
+          "max_abs_log": 0.48769375754717786
+        },
+        "true_triangle_edges": {
+          "min": 0.703435598237207,
+          "max": 1.5498872294134685,
+          "p95_abs_log": 0.09047999161745007,
+          "max_abs_log": 0.43818217306724894
+        },
+        "pins_exact": true,
+        "strict_nonadjacent_self_pairs": 0
+      },
+      "30": {
+        "vertices": 1848,
+        "faces": 3526,
+        "pins": 44,
+        "colliders": 0,
+        "time": 0.9999999999999989,
+        "finite": true,
+        "top_arc_mm": 2698.355959745312,
+        "top_width_mm": 1656,
+        "top_depth_mm": 149.8999272555359,
+        "top_x_monotone": true,
+        "rod_y_lower_bound_mm": 8,
+        "struct": {
+          "min": 0.7059773031703891,
+          "max": 1.5498872294134685,
+          "p95_abs_log": 0.10502021831991844,
+          "max_abs_log": 0.43818217306724894,
+          "pinned_pairs": 43,
+          "pinned_metric": {
+            "min": 0.7217427906739418,
+            "max": 1.5498872294134685,
+            "p95_abs_log": 0.4354597200034438,
+            "max_abs_log": 0.43818217306724894
+          },
+          "pinned_gt_1e_5": 43
+        },
+        "shear": {
+          "min": 0.8500138663309543,
+          "max": 1.352845346574276,
+          "p95_abs_log": 0.074365705547083,
+          "max_abs_log": 0.3022100385713881,
+          "pinned_pairs": 0
+        },
+        "bend": {
+          "min": 0.7213257238254374,
+          "max": 1.3940240317492292,
+          "p95_abs_log": 0.04893493379875528,
+          "max_abs_log": 0.33219455160812045,
+          "pinned_pairs": 42,
+          "pinned_metric": {
+            "min": 0.7213257238254374,
+            "max": 1.3940240317492292,
+            "p95_abs_log": 0.32666447696488216,
+            "max_abs_log": 0.33219455160812045
+          },
+          "pinned_gt_1e_5": 42
+        },
+        "area": {
+          "min": 0.631182868860712,
+          "max": 1.6214046254462084,
+          "p95_abs_log": 0.14573359585851045,
+          "max_abs_log": 0.4832928263157715
+        },
+        "true_triangle_edges": {
+          "min": 0.7059773031703891,
+          "max": 1.5498872294134685,
+          "p95_abs_log": 0.09699185760535023,
+          "max_abs_log": 0.43818217306724894
+        },
+        "pins_exact": true,
+        "strict_nonadjacent_self_pairs": 0
+      }
+    },
+    "image_shape": [
+      360,
+      480,
+      3
+    ],
+    "image_std": 0.3087158799171448
+  },
+  "new": {
+    "high_initial": {
+      "vertices": 3840,
+      "faces": 7434,
+      "pins": 64,
+      "colliders": 0,
+      "time": 0,
+      "finite": true,
+      "top_arc_mm": 2300,
+      "top_width_mm": 1655.9999999999993,
+      "top_depth_mm": 99.08394065906734,
+      "top_x_monotone": true,
+      "rod_y_lower_bound_mm": 8,
+      "struct": {
+        "min": 0.9999999999999981,
+        "max": 1.0000000000000018,
+        "p95_abs_log": 1.554312234475218e-15,
+        "max_abs_log": 1.887379141862768e-15,
+        "pinned_pairs": 63,
+        "pinned_metric": {
+          "min": 0.9999999999999981,
+          "max": 1.0000000000000018,
+          "p95_abs_log": 1.6542323066914843e-15,
+          "max_abs_log": 1.887379141862768e-15
+        },
+        "pinned_gt_1e_5": 0
+      },
+      "shear": {
+        "min": 0.9999999999999989,
+        "max": 1.000000000000001,
+        "p95_abs_log": 8.881784197001256e-16,
+        "max_abs_log": 1.1102230246251571e-15,
+        "pinned_pairs": 0
+      },
+      "bend": {
+        "min": 0.9301601395977728,
+        "max": 1,
+        "p95_abs_log": 0.0637445578153208,
+        "max_abs_log": 0.07239851454248365,
+        "pinned_pairs": 62,
+        "pinned_metric": {
+          "min": 0.9301601395977728,
+          "max": 0.9978698472070845,
+          "p95_abs_log": 0.07239851454248186,
+          "max_abs_log": 0.07239851454248365
+        },
+        "pinned_gt_1e_5": 62
+      },
+      "area": {
+        "min": 0.999999999999998,
+        "max": 1.0000000000000018,
+        "p95_abs_log": 1.554312234475218e-15,
+        "max_abs_log": 1.9984014443252837e-15
+      },
+      "true_triangle_edges": {
+        "min": 0.9999999999999981,
+        "max": 1.0000000000000018,
+        "p95_abs_log": 1.3322676295501886e-15,
+        "max_abs_log": 1.887379141862768e-15
+      }
+    },
+    "preview": {
+      "0": {
+        "vertices": 1848,
+        "faces": 3526,
+        "pins": 44,
+        "colliders": 0,
+        "time": 0,
+        "finite": true,
+        "top_arc_mm": 2300.0000000000005,
+        "top_width_mm": 1655.9999999999989,
+        "top_depth_mm": 105.52704184214542,
+        "top_x_monotone": true,
+        "rod_y_lower_bound_mm": 8,
+        "struct": {
+          "min": 0.9999999999999986,
+          "max": 1.0000000000000013,
+          "p95_abs_log": 1.110223024625156e-15,
+          "max_abs_log": 1.4432899320127045e-15,
+          "pinned_pairs": 43,
+          "pinned_metric": {
+            "min": 0.9999999999999986,
+            "max": 1.0000000000000013,
+            "p95_abs_log": 1.332267629550187e-15,
+            "max_abs_log": 1.4432899320127045e-15
+          },
+          "pinned_gt_1e_5": 0
+        },
+        "shear": {
+          "min": 0.9999999999999992,
+          "max": 1.0000000000000009,
+          "p95_abs_log": 8.881784197001248e-16,
+          "max_abs_log": 8.881784197001248e-16,
+          "pinned_pairs": 0
+        },
+        "bend": {
+          "min": 0.859486774097263,
+          "max": 1,
+          "p95_abs_log": 0.14470713436845994,
+          "max_abs_log": 0.1514198421807543,
+          "pinned_pairs": 42,
+          "pinned_metric": {
+            "min": 0.859486774097263,
+            "max": 0.9998069914891414,
+            "p95_abs_log": 0.1488763327974118,
+            "max_abs_log": 0.1514198421807543
+          },
+          "pinned_gt_1e_5": 42
+        },
+        "area": {
+          "min": 0.9999999999999986,
+          "max": 1.0000000000000016,
+          "p95_abs_log": 1.332267629550187e-15,
+          "max_abs_log": 1.554312234475218e-15
+        },
+        "true_triangle_edges": {
+          "min": 0.9999999999999986,
+          "max": 1.0000000000000013,
+          "p95_abs_log": 1.110223024625156e-15,
+          "max_abs_log": 1.4432899320127045e-15
+        },
+        "pins_exact": true,
+        "strict_nonadjacent_self_pairs": 0
+      },
+      "10": {
+        "vertices": 1848,
+        "faces": 3526,
+        "pins": 44,
+        "colliders": 0,
+        "time": 0.33333333333333354,
+        "finite": true,
+        "top_arc_mm": 2300.0000000000005,
+        "top_width_mm": 1655.9999999999989,
+        "top_depth_mm": 105.52704184214542,
+        "top_x_monotone": true,
+        "rod_y_lower_bound_mm": 8,
+        "struct": {
+          "min": 0.8382978088899018,
+          "max": 1.238429468484394,
+          "p95_abs_log": 0.07345802298366595,
+          "max_abs_log": 0.2138440191809978,
+          "pinned_pairs": 43,
+          "pinned_metric": {
+            "min": 0.9999999999999986,
+            "max": 1.0000000000000013,
+            "p95_abs_log": 1.332267629550187e-15,
+            "max_abs_log": 1.4432899320127045e-15
+          },
+          "pinned_gt_1e_5": 0
+        },
+        "shear": {
+          "min": 0.9124829983704394,
+          "max": 1.1942474214547634,
+          "p95_abs_log": 0.06158094783557733,
+          "max_abs_log": 0.17751621415205782,
+          "pinned_pairs": 0
+        },
+        "bend": {
+          "min": 0.859486774097263,
+          "max": 1.1333000002872142,
+          "p95_abs_log": 0.03859798454146993,
+          "max_abs_log": 0.1514198421807543,
+          "pinned_pairs": 42,
+          "pinned_metric": {
+            "min": 0.859486774097263,
+            "max": 0.9998069914891414,
+            "p95_abs_log": 0.1488763327974118,
+            "max_abs_log": 0.1514198421807543
+          },
+          "pinned_gt_1e_5": 42
+        },
+        "area": {
+          "min": 0.8455347571292012,
+          "max": 1.3915472284824748,
+          "p95_abs_log": 0.11809551552977768,
+          "max_abs_log": 0.3304162421067039
+        },
+        "true_triangle_edges": {
+          "min": 0.8382978088899018,
+          "max": 1.238429468484394,
+          "p95_abs_log": 0.0696314380325104,
+          "max_abs_log": 0.2138440191809978
+        },
+        "pins_exact": true,
+        "strict_nonadjacent_self_pairs": 0
+      },
+      "20": {
+        "vertices": 1848,
+        "faces": 3526,
+        "pins": 44,
+        "colliders": 0,
+        "time": 0.6666666666666667,
+        "finite": true,
+        "top_arc_mm": 2300.0000000000005,
+        "top_width_mm": 1655.9999999999989,
+        "top_depth_mm": 105.52704184214542,
+        "top_x_monotone": true,
+        "rod_y_lower_bound_mm": 8,
+        "struct": {
+          "min": 0.8327379265831218,
+          "max": 1.245854784477693,
+          "p95_abs_log": 0.07810094825080942,
+          "max_abs_log": 0.21982186821031569,
+          "pinned_pairs": 43,
+          "pinned_metric": {
+            "min": 0.9999999999999986,
+            "max": 1.0000000000000013,
+            "p95_abs_log": 1.332267629550187e-15,
+            "max_abs_log": 1.4432899320127045e-15
+          },
+          "pinned_gt_1e_5": 0
+        },
+        "shear": {
+          "min": 0.9381642798552772,
+          "max": 1.1848984014046622,
+          "p95_abs_log": 0.06460692617003824,
+          "max_abs_log": 0.16965703370019417,
+          "pinned_pairs": 0
+        },
+        "bend": {
+          "min": 0.859486774097263,
+          "max": 1.1400287984519566,
+          "p95_abs_log": 0.04165458055021735,
+          "max_abs_log": 0.1514198421807543,
+          "pinned_pairs": 42,
+          "pinned_metric": {
+            "min": 0.859486774097263,
+            "max": 0.9998069914891414,
+            "p95_abs_log": 0.1488763327974118,
+            "max_abs_log": 0.1514198421807543
+          },
+          "pinned_gt_1e_5": 42
+        },
+        "area": {
+          "min": 0.8455816205308803,
+          "max": 1.3976795214244138,
+          "p95_abs_log": 0.12221299400013409,
+          "max_abs_log": 0.33481337677687145
+        },
+        "true_triangle_edges": {
+          "min": 0.8327379265831218,
+          "max": 1.245854784477693,
+          "p95_abs_log": 0.0734604925726318,
+          "max_abs_log": 0.21982186821031569
+        },
+        "pins_exact": true,
+        "strict_nonadjacent_self_pairs": 0
+      },
+      "30": {
+        "vertices": 1848,
+        "faces": 3526,
+        "pins": 44,
+        "colliders": 0,
+        "time": 0.9999999999999989,
+        "finite": true,
+        "top_arc_mm": 2300.0000000000005,
+        "top_width_mm": 1655.9999999999989,
+        "top_depth_mm": 105.52704184214542,
+        "top_x_monotone": true,
+        "rod_y_lower_bound_mm": 8,
+        "struct": {
+          "min": 0.8195037946605245,
+          "max": 1.2722486864590519,
+          "p95_abs_log": 0.07868532039938134,
+          "max_abs_log": 0.24078595403121356,
+          "pinned_pairs": 43,
+          "pinned_metric": {
+            "min": 0.9999999999999986,
+            "max": 1.0000000000000013,
+            "p95_abs_log": 1.332267629550187e-15,
+            "max_abs_log": 1.4432899320127045e-15
+          },
+          "pinned_gt_1e_5": 0
+        },
+        "shear": {
+          "min": 0.9261009703129314,
+          "max": 1.1874533041728983,
+          "p95_abs_log": 0.06602043750918785,
+          "max_abs_log": 0.17181093335172773,
+          "pinned_pairs": 0
+        },
+        "bend": {
+          "min": 0.859486774097263,
+          "max": 1.1525675605990076,
+          "p95_abs_log": 0.04567460576571348,
+          "max_abs_log": 0.1514198421807543,
+          "pinned_pairs": 42,
+          "pinned_metric": {
+            "min": 0.859486774097263,
+            "max": 0.9998069914891414,
+            "p95_abs_log": 0.1488763327974118,
+            "max_abs_log": 0.1514198421807543
+          },
+          "pinned_gt_1e_5": 42
+        },
+        "area": {
+          "min": 0.8262898726032724,
+          "max": 1.4112560528407798,
+          "p95_abs_log": 0.12576202009792414,
+          "max_abs_log": 0.3444801254651179
+        },
+        "true_triangle_edges": {
+          "min": 0.8195037946605245,
+          "max": 1.2722486864590519,
+          "p95_abs_log": 0.07575155552523578,
+          "max_abs_log": 0.24078595403121356
+        },
+        "pins_exact": true,
+        "strict_nonadjacent_self_pairs": 0
+      }
+    },
+    "image_shape": [
+      360,
+      480,
+      3
+    ],
+    "image_std": 0.3099626898765564
+  },
+  "new_tests": {
+    "test_default_silk_gather_preserves_original_material_metric_preview": {
+      "pass_": true,
+      "seconds": 0.23199854400081676
+    },
+    "test_default_silk_gather_preserves_original_material_metric_high": {
+      "pass_": true,
+      "seconds": 0.4727955669986841
+    },
+    "test_explicit_top_pin_matches_default_and_other_modes_preserved": {
+      "pass_": true,
+      "seconds": 1.7441561699997692
+    },
+    "test_fixed_top_keeps_material_edge_lengths_through_actual_steps": {
+      "pass_": true,
+      "seconds": 1.5011374690002413
+    },
+    "test_isometric_helper_does_not_squash_invalid_or_overfolded_grid": {
+      "pass_": true,
+      "seconds": 0.004659654998249607
+    }
+  },
+  "gates": {
+    "0": {
+      "new_self_pair_ids": 0,
+      "top_exact_metric": true,
+      "pins_exact": true,
+      "finite": true,
+      "rod_projected_y_separation_nonworse": true,
+      "struct_p95_abs_log_nonworse": true,
+      "struct_max_abs_log_nonworse": true,
+      "shear_p95_abs_log_nonworse": true,
+      "shear_max_abs_log_nonworse": true,
+      "area_p95_abs_log_nonworse": true,
+      "area_max_abs_log_nonworse": true,
+      "true_triangle_edges_p95_abs_log_nonworse": true,
+      "true_triangle_edges_max_abs_log_nonworse": true
+    },
+    "10": {
+      "new_self_pair_ids": 0,
+      "top_exact_metric": true,
+      "pins_exact": true,
+      "finite": true,
+      "rod_projected_y_separation_nonworse": true,
+      "struct_p95_abs_log_nonworse": true,
+      "struct_max_abs_log_nonworse": true,
+      "shear_p95_abs_log_nonworse": true,
+      "shear_max_abs_log_nonworse": true,
+      "area_p95_abs_log_nonworse": true,
+      "area_max_abs_log_nonworse": true,
+      "true_triangle_edges_p95_abs_log_nonworse": true,
+      "true_triangle_edges_max_abs_log_nonworse": true
+    },
+    "20": {
+      "new_self_pair_ids": 0,
+      "top_exact_metric": true,
+      "pins_exact": true,
+      "finite": true,
+      "rod_projected_y_separation_nonworse": true,
+      "struct_p95_abs_log_nonworse": true,
+      "struct_max_abs_log_nonworse": true,
+      "shear_p95_abs_log_nonworse": true,
+      "shear_max_abs_log_nonworse": true,
+      "area_p95_abs_log_nonworse": true,
+      "area_max_abs_log_nonworse": true,
+      "true_triangle_edges_p95_abs_log_nonworse": true,
+      "true_triangle_edges_max_abs_log_nonworse": true
+    },
+    "30": {
+      "new_self_pair_ids": 0,
+      "top_exact_metric": true,
+      "pins_exact": true,
+      "finite": true,
+      "rod_projected_y_separation_nonworse": true,
+      "struct_p95_abs_log_nonworse": true,
+      "struct_max_abs_log_nonworse": true,
+      "shear_p95_abs_log_nonworse": true,
+      "shear_max_abs_log_nonworse": true,
+      "area_p95_abs_log_nonworse": true,
+      "area_max_abs_log_nonworse": true,
+      "true_triangle_edges_p95_abs_log_nonworse": true,
+      "true_triangle_edges_max_abs_log_nonworse": true
+    }
+  },
+  "gates_pass": true,
+  "existing_civilian_render": {
+    "pass_": true,
+    "seconds": 8.855457261000993
+  },
+  "seconds": 49.40225245599868,
+  "verified_latest_branch_base": "d1f25c5a78f393d4da83f779344475adae922efd",
+  "generated_image_blob_shas": {
+    "old": "d238e2f42bf21a51c6412caee3b13506353f6722",
+    "candidate": "53f6fcab1650196d027bd2a92cd2249bae54ee6d"
+  }
+}

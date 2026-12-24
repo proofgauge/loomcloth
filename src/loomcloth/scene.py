@@ -103,6 +103,54 @@ def _pleats(rest: np.ndarray, count: float, amp: float, gather: float) -> np.nda
     return p
 
 
+def _isometric_gather(rest: np.ndarray, cols: int, rows: int, count: int, gather: float) -> np.ndarray:
+    """Bend a flat rectangular grid into a ruled strip without metric change.
+
+    Each transverse grid edge keeps its original length; the vertical
+    ruling stays fixed. Solve only the tangent angle amplitude for the
+    requested projected width, never scale the material coordinates.
+    """
+    grid = np.asarray(rest, dtype=np.float64).reshape(rows, cols, 3)
+    if cols < 2 or rows < 2 or count < 1 or not 0 < gather <= 1 or not np.isfinite(grid).all():
+        raise ValueError("isometric gather requires a finite rectangular grid and positive fullness")
+    x = grid[0, :, 0]
+    dx = np.diff(x)
+    if (
+        not np.all(dx > 0)
+        or not np.all(grid[..., 0] == x[None, :])
+        or not np.all(grid[..., 1] == grid[:, :1, 1])
+        or not np.all(np.diff(grid[:, 0, 1]) < 0)
+        or not np.all(grid[..., 2] == grid[0, 0, 2])
+    ):
+        raise ValueError("isometric gather requires an ordered flat XY grid")
+    if gather == 1:
+        return grid.copy().reshape(-1, 3)
+    span = float(x[-1] - x[0])
+    phase = ((x[1:] + x[:-1]) * 0.5 - x[0]) / span
+    wave = np.sin(2 * np.pi * count * phase)
+    goal = span * gather
+    lo, hi = 0.0, np.pi / 2
+    if float(dx @ np.cos(hi * wave)) > goal:
+        raise ValueError("gather too tight for a single monotone strip")
+    for _ in range(48):
+        mid = 0.5 * (lo + hi)
+        if float(dx @ np.cos(mid * wave)) > goal:
+            lo = mid
+        else:
+            hi = mid
+    theta = 0.5 * (lo + hi) * wave
+    xx = np.r_[0.0, np.cumsum(dx * np.cos(theta))]
+    zz = np.r_[0.0, np.cumsum(dx * np.sin(theta))]
+    xx += 0.5 * (x[0] + x[-1] - xx[-1])
+    zz += float(grid[0, 0, 2]) - 0.5 * (float(zz.min()) + float(zz.max()))
+    if not np.all(np.diff(xx) > 0):
+        raise ValueError("gather does not give a monotone strip")
+    posed = grid.copy()
+    posed[..., 0] = xx
+    posed[..., 2] = zz
+    return posed.reshape(-1, 3)
+
+
 def _build_royal(spec: RenderSpec) -> tuple[list[Panel], list[Prop]]:
     cols, rows = _res(spec, 40, 60)
     w = 1.15
@@ -127,12 +175,15 @@ def _build_silk(spec: RenderSpec) -> tuple[list[Panel], list[Prop]]:
     cols, rows = _res(spec, 64, 60)
     w = 2.3
     rest = _grid_rest(cols, rows, w, 1.9)
-    pos = _pleats(rest, 7, 0.075, 0.72)
+    mode = spec.pin or "top-edge"
+    # A continuous pinned heading must consume width in folds, not stretch
+    # or shrink the same immutable material edges. Other pin modes unchanged.
+    pos = _isometric_gather(rest, cols, rows, 7, 0.72) if mode == "top-edge" else _pleats(rest, 7, 0.075, 0.72)
     prm = _params(
         ClothParams(wind=(0.5, 0.1, 1.1), turbulence=0.4, mass=0.22, bending=0.03, damping=1.8),
         spec,
     )
-    cloth = Cloth(rest, cols, rows, prm, pinned=pin_mask(cols, rows, spec.pin or "top-edge"))
+    cloth = Cloth(rest, cols, rows, prm, pinned=pin_mask(cols, rows, mode))
     cloth.pos = pos.copy()
     cloth.prev = pos.copy()
     rod, rn, rt = cylinder_mesh((-w / 2 - 0.1, 0.03, 0), (w / 2 + 0.1, 0.03, 0), 0.022)
