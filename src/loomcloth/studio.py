@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import io
 import json
+import math
 import tempfile
 import threading
 import webbrowser
@@ -21,6 +22,16 @@ from loomcloth.scene import PRESET_NAMES, PRESETS, RenderSpec, Scene, iter_anima
 
 PREVIEW_W, PREVIEW_H = 640, 480
 PIN_CHOICES = ("preset", *PIN_MODES, "corners4")
+
+# Local HTTP export policy, separate from CLI and fixed-size preview.
+# iter_animation retains float32 RGB frames and renders extra loop-blend frames.
+EXPORT_MIN_SIDE = 16
+EXPORT_MAX_SIDE = 1920
+EXPORT_MAX_PIXELS = 1920 * 1080
+EXPORT_MIN_FPS = 1.0
+EXPORT_MAX_FPS = 30.0
+EXPORT_MAX_DURATION = 8.0
+EXPORT_MAX_PIXEL_FRAMES = 180_000_000
 
 _STUDIO_HTML = r"""<!doctype html>
 <html lang="en">
@@ -94,7 +105,7 @@ _STUDIO_HTML = r"""<!doctype html>
       <div class="control"><label>FPS</label><select id="fps"><option>12</option><option>20</option><option selected>24</option><option>30</option></select></div>
     </div>
     <div class="control"><label>Duration <strong id="v_dur">3.0 s</strong></label><input type="range" id="dur" min="1" max="8" step="0.5" value="3"></div>
-    <p class="hint">Sliders marked “preset” use the fabric’s tuned defaults until you move them.</p>
+    <p class="hint">Sliders marked “preset” use the fabric’s tuned defaults until you move them. For longer animations select 960x720 or smaller; 1080p at 24 FPS for 3 s fits the local export budget.</p>
   </aside>
   <section class="stage">
     <div class="viewport"><img id="view" alt="cloth preview" /><div class="status" id="status">ready</div></div>
@@ -111,6 +122,7 @@ _STUDIO_HTML = r"""<!doctype html>
 <script>
 const PRESETS = __PRESETS__;
 const PINS = __PINS__;
+const EXPORT_MAX_PIXEL_FRAMES = __EXPORT_PIXEL_FRAMES__;
 let state = { preset: PRESETS[0].name, wind: 1.0, turb: null, stiff: null, grav: null, light: 1.0, pin: "preset", t: 3.0 };
 let playing = false, timer = null, pending = false, dirty = false;
 const $ = (id) => document.getElementById(id);
@@ -178,7 +190,15 @@ $("play").onclick = () => {
 };
 function exportAs(fmt) {
   const [w, h] = $("res").value.split("x");
-  const q = query({ format: fmt, width: w, height: h, fps: $("fps").value, duration: $("dur").value });
+  const fps = Number($("fps").value), duration = Number($("dur").value);
+  // UI selections produce whole frame counts; server validation remains authoritative.
+  const n = Math.max(1, Math.round(duration * fps));
+  const fade = Math.min(Math.floor(n / 3), Math.round(fps * 0.6));
+  if (fmt !== "png" && Number(w) * Number(h) * (n + fade) > EXPORT_MAX_PIXEL_FRAMES) {
+    $("status").textContent = "Export too large. Reduce resolution, FPS or duration.";
+    return;
+  }
+  const q = query({ format: fmt, width: w, height: h, fps, duration });
   $("status").textContent = "exporting " + fmt.toUpperCase() + "… (this can take a minute)";
   window.location.href = "/api/export?" + q;
 }
@@ -251,6 +271,49 @@ def spec_from_query(q: dict[str, list[str]], preview: bool) -> tuple[RenderSpec,
     return spec, float(np.clip(0.0 if t is None else t, 0.0, 30.0))
 
 
+def _export_number(q: dict[str, list[str]], key: str, default: float) -> float:
+    values = q.get(key)
+    if values is None:
+        return default
+    if len(values) != 1:
+        raise ValueError(f"{key} must be supplied at most once")
+    try:
+        value = float(values[0])
+    except (ValueError, TypeError, OverflowError):
+        raise ValueError(f"{key} must be a finite number") from None
+    if not math.isfinite(value):
+        raise ValueError(f"{key} must be a finite number")
+    return value
+
+
+def _export_settings(q: dict[str, list[str]], fmt: str) -> tuple[int, int, float, float]:
+    """Bound one local export before creating a scene, iterator or files."""
+    sides = (_export_number(q, "width", 960.0), _export_number(q, "height", 720.0))
+    if not all(EXPORT_MIN_SIDE <= v <= EXPORT_MAX_SIDE and v.is_integer() for v in sides):
+        raise ValueError(f"width and height must be whole pixels from {EXPORT_MIN_SIDE} to {EXPORT_MAX_SIDE}")
+    width, height = map(int, sides)
+    pixels = width * height
+    if pixels > EXPORT_MAX_PIXELS:
+        raise ValueError(f"export resolution exceeds {EXPORT_MAX_PIXELS:,} pixels")
+    fps = _export_number(q, "fps", 24.0)
+    duration = _export_number(q, "duration", 3.0)
+    if not EXPORT_MIN_FPS <= fps <= EXPORT_MAX_FPS:
+        raise ValueError(f"fps must be from {EXPORT_MIN_FPS:g} to {EXPORT_MAX_FPS:g}")
+    if not 0 < duration <= EXPORT_MAX_DURATION:
+        raise ValueError(f"duration must be positive and at most {EXPORT_MAX_DURATION:g} seconds")
+    if fmt != "png":
+        # Match RenderSpec.frames and iter_animation(loop=True), including
+        # its additional rendered crossfade frames. Both factors are already bounded.
+        frames = max(1, int(round(duration * fps)))
+        fade = min(frames // 3, int(round(fps * 0.6)))
+        if pixels * (frames + fade) > EXPORT_MAX_PIXEL_FRAMES:
+            raise ValueError(
+                f"animation exceeds the {EXPORT_MAX_PIXEL_FRAMES:,} local pixel-frame budget; "
+                "reduce resolution, fps or duration"
+            )
+    return width, height, fps, duration
+
+
 class StudioHandler(BaseHTTPRequestHandler):
     server_version = "loomcloth-studio/1.0"
 
@@ -269,12 +332,15 @@ class StudioHandler(BaseHTTPRequestHandler):
 
     def do_GET(self) -> None:  # noqa: N802 - stdlib naming
         url = urlparse(self.path)
-        q = parse_qs(url.query)
+        # Explicit empty export settings are invalid, not omitted/defaulted.
+        q = parse_qs(url.query, keep_blank_values=url.path == "/api/export")
         try:
             if url.path in ("/", "/index.html"):
                 presets = [{"name": p.name, "title": p.title, "subtitle": p.subtitle} for p in PRESETS.values()]
-                html = _STUDIO_HTML.replace("__PRESETS__", json.dumps(presets)).replace(
-                    "__PINS__", json.dumps(list(PIN_CHOICES))
+                html = (
+                    _STUDIO_HTML.replace("__PRESETS__", json.dumps(presets))
+                    .replace("__PINS__", json.dumps(list(PIN_CHOICES)))
+                    .replace("__EXPORT_PIXEL_FRAMES__", str(EXPORT_MAX_PIXEL_FRAMES))
                 )
                 self._send(HTTPStatus.OK, html.encode(), "text/html; charset=utf-8")
             elif url.path == "/api/presets":
@@ -294,14 +360,13 @@ class StudioHandler(BaseHTTPRequestHandler):
             self._send(HTTPStatus.BAD_REQUEST, str(exc).encode(), "text/plain")
 
     def _export(self, q: dict[str, list[str]]) -> None:
+        formats = q.get("format", ["mp4"])
+        if len(formats) != 1 or formats[0] not in ("png", "gif", "mp4"):
+            raise ValueError("format must be one of png, gif or mp4")
+        fmt = formats[0]
+        width, height, fps, duration = _export_settings(q, fmt)
         spec, t = spec_from_query(q, preview=False)
-        fmt = q.get("format", ["mp4"])[0]
-        if fmt not in ("png", "gif", "mp4"):
-            raise ValueError("format must be png, gif or mp4")
-        spec.width = int(_float(q, "width", 960) or 960)
-        spec.height = int(_float(q, "height", 720) or 720)
-        spec.fps = float(_float(q, "fps", 24) or 24)
-        spec.duration = float(_float(q, "duration", 3) or 3)
+        spec.width, spec.height, spec.fps, spec.duration = width, height, fps, duration
         name = f"loomcloth-{spec.preset}.{fmt}"
         disp = {"Content-Disposition": f'attachment; filename="{name}"'}
         if fmt == "png":

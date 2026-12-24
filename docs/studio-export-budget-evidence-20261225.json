@@ -1,0 +1,106 @@
+{
+  "source_main": "8623f1b6772808634964056b372ac1b46167c596",
+  "old_blob": "91f253fcc77d5e4bf6e8de1af3cdff8550f604c4",
+  "candidate_blob": "95cd714813384c6bbbc340e3a16eaad565941858",
+  "new_tests_blob": "124d3d29c5c815acee5e2c372c778a0b45e550dc",
+  "base_dependency_blobs": {
+    "src/loomcloth/__init__.py": "216b971f076fec4b98165bd8ec7e2041c76cae16",
+    "src/loomcloth/fabrics.py": "fdc8002b7edc5e6b672d04b3f2c970b828eac720",
+    "src/loomcloth/physics.py": "b53626c48916892ac1e4e824d09d5ef33b216280",
+    "src/loomcloth/props.py": "fdeebc65562f7c79be65f84c79964e56652a6278",
+    "src/loomcloth/render.py": "f2f06d381c181184d4fb7e6d879d52c3f5aa3f1d",
+    "src/loomcloth/scene.py": "00a99eed7dbed271359dc2d916ebd20a4bccf088"
+  },
+  "old_counterexamples": {
+    "format=mp4&width=": {
+      "exception": "AssertionError('old reached forbidden work')",
+      "scene_calls": 0,
+      "iterator_calls": 0,
+      "writer_calls": 0,
+      "tempdir_calls": 1
+    },
+    "format=png&width=120.5": {
+      "exception": "AssertionError('old reached forbidden work')",
+      "scene_calls": 1,
+      "iterator_calls": 0,
+      "writer_calls": 0,
+      "tempdir_calls": 0
+    },
+    "format=mp4&width=1920&height=1080&fps=30&duration=8": {
+      "exception": "AssertionError('old reached forbidden work')",
+      "scene_calls": 0,
+      "iterator_calls": 0,
+      "writer_calls": 0,
+      "tempdir_calls": 1
+    },
+    "format=png&width=1e309": {
+      "exception": "OverflowError('cannot convert float infinity to integer')",
+      "scene_calls": 0,
+      "iterator_calls": 0,
+      "writer_calls": 0,
+      "tempdir_calls": 0
+    }
+  },
+  "new_tests": {
+    "test_export_animation_forwards_valid_settings_without_real_encoding_gif": {
+      "pass_": true,
+      "seconds": 0.0011253960001340602
+    },
+    "test_export_animation_forwards_valid_settings_without_real_encoding_mp4": {
+      "pass_": true,
+      "seconds": 0.005031626998970751
+    },
+    "test_export_budget_counts_loop_fade_and_rejects_before_work": {
+      "pass_": true,
+      "seconds": 0.0032986320002237335
+    },
+    "test_export_defaults_and_useful_ui_settings": {
+      "pass_": true,
+      "seconds": 0.00005121700087329373
+    },
+    "test_export_png_does_not_charge_unused_animation_frames": {
+      "pass_": true,
+      "seconds": 0.029307166001672158
+    },
+    "test_export_rejects_dimension_and_duration_bounds": {
+      "pass_": true,
+      "seconds": 0.007400156999210594
+    },
+    "test_export_rejects_malformed_numbers_before_any_work": {
+      "pass_": true,
+      "seconds": 0.052056296000955626
+    },
+    "test_fixed_preview_and_budget_hint_remain_available": {
+      "pass_": true,
+      "seconds": 0.002898711998568615
+    }
+  },
+  "existing_safe_tests": {
+    "test_infer_format": {
+      "pass_": true,
+      "seconds": 0.00016176300050574355
+    },
+    "test_studio_query_parsing": {
+      "pass_": true,
+      "seconds": 0.00013178799781599082
+    },
+    "test_studio_index_and_presets": {
+      "pass_": true,
+      "seconds": 0.0010014710023824591
+    },
+    "test_studio_errors": {
+      "pass_": true,
+      "seconds": 0.0002774049971776549
+    },
+    "test_studio_frame_and_png_export": {
+      "pass_": true,
+      "seconds": 24.597631275999447
+    }
+  },
+  "ui_combinations": {
+    "animation_allowed": 190,
+    "animation_rejected": 50,
+    "all_png_allowed": 240
+  },
+  "seconds": 24.764328026998555
+}
