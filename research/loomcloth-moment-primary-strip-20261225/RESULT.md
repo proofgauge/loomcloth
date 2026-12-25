@@ -1,0 +1,17 @@
+# One moment-primary reference: full-domain strong moment certificate PASS; overall raw run HOLD.
+2026-12-25. Fixed PLAN and source, no previous BVP/shoot rerun, same frozen cubic mu. 4.510867s wall/4.450883 CPU, RSS84,568KiB. Preflight passed. Moment-primary exact angular rate law and whole-domain force residual independently evaluated via rational interval: 4171 intervals, upper relative1.0117228187486773e-8 <1e-7, outward rational12230978378785675/1208925819614629174706176, worst [1/1024,5/4096]. Ell bounds [.9999999053689113,1.0000000642380646], theta upper .18575142258294672, Picard contraction3.8034224068327194e-7. This strong proof applies to defined IVP chart under the frozen symmetric proxy, not geometry/contact or general stability.
+Root-prefix saved actual comparisons (read-only arithmetic, no new solver): independent DOP/RK angular state max1.0796918914479647e-14, Picard difference1.1379786002407855e-14, actual physical raw Rtheta normalized2.1675965054330598e-14, Cell/Ys1.10738997571499e-16. Stretch .9999999056524941–1.0000000219575704. Old independent shooting geometry max difference1.3287981825982342e-15m, new IVP geometric max diff2.1076890233118206e-16m. New vs same-load inextensible max displacement .62429669nm. Actual curvature moment3.543610835269867e-7Nm/gravity torque3.543610835269989e-7Nm. 
+Overall HOLD. Independent FD moment derivative interior-only branch called scipy DenseOutput.sol([]) for empty endpoint-mask, ValueError ("need at least one array to concatenate"). Prior synthetic/whole-report preflight did not exercise this specific branch (harness failure, not physical failure). First h angle-to-moment check reached and passed before error (numeric scalar not separately saved; do not infer actual value); remaining FD derivative, geometry/full weak/modal Hessian/reaction tests NOT executed. No code correction or re-execution, old HOLD unchanged. Need independent continuation only from saved fields without solving old/new IVP again; explicit all-interior / left-only / right-only / mixed / empty preflight and staged raw preservation. 
+Exact records:
+PLAN 3b70dcdd07898fb36ef6725f7d4aeb8484db711a8dc7fe1318830b2f1ba51788
+moment.py 01c3b94cb632ee4ea47967fa89a49f410a1cc3131b0974594501c1418d66d176
+preflight849030b50e792a94ce981b787cfa381af100b0d6ee086297ca8f9c6d4cb32c8a
+mu raw26ffef286371e2e2f1d0325dba0f1a126ff0b882733391c7839336149171ed0c receipt82c1ebf686f86e80f9438e9bcd4408024a5901a6293022d7f366de2dd12661b0
+strong raw44762698882ce0b8b1421dc3e3535c9c8b5aacbda29f76061394f26c2536afa7 receipt51e36a13301d0f4f989e1d72c063ee381bec4031dab33b7ed0b9610c53ea35be
+strong certificate39170182c98c17854ca3c7bf557ee5c3d3d463baea30dbc314eff531b12dbb71
+angle IVP raw93bd50aef0ff479018a35b6a3f03311f1a7e93a64046ad55ac915e663a3445af receipt75fd76131681c6196131ba44816e804020a226e2356b7a2bb27908fb89da6c9c
+angle comparison raw31d69b293ff49b94cdb5ff4ad6be69bf302ffd486012894f558f540557f7b6d8 receipt4c6e88d6c2c43a482578975a95283be417171a7178613a55612d006e8c6e10ee
+picard raw8d872d58bef84edd39ba61cbddf73ee41f79ea4d42cf36ddfc037c4820585958 receipt9c207bbabda0c8d5b31d23d62e1ccfec5b3b3cb729b54746122b15776afb4203
+root prefix raw e17dfb09e2bd67be3d45c5061e80fff4f0af9541ca98745a11e2f3c18733070b receipt7ee49d50919779726704a7f56a0b46557d1eccc02c41199d4108db33a1423d9a
+failure b601413748b82a84a18a113f4e59205f44766842da1544da05dc1c020e368f91
+Private local only. Independent QA pending.
