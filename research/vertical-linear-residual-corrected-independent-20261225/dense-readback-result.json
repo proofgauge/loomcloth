@@ -1,0 +1,122 @@
+{
+  "dense_SHA": "63aa1a760c737d06afa16728deacf1f0a56a2ce5c63b48adb30eac79500a376f",
+  "dense_product_modulation_peak_Hz": 8433.313695174547,
+  "dense_y_formula_error": 2.117582368135751e-22,
+  "endpoint_dense_modal_difference": 1.738260685564541e-15,
+  "manifest": "78ea2fa7a7321158d1f5756e616c52bbd1cf9514d36628b69b0c46707e60964d",
+  "result": {
+    "11": {
+      "coherent_band_correlation_product_y64_times_y0": 0.9999999994222651,
+      "coherent_band_correlation_y64": 0.7226472835624386,
+      "decimated_peak_Hz": {
+        "1536": 753.0195058517555,
+        "384": 17.90673575129534,
+        "768": 17.953246753246756
+      },
+      "dense_band8432pm6_power_fraction": 0.47941431566050485,
+      "dense_top_Hz": [
+        8433.313695174547,
+        8431.31385792172,
+        8429.314020668891,
+        8435.313532427374,
+        2345.8090975669297
+      ],
+      "frequency_Hz": 14.848453273817253
+    },
+    "12": {
+      "coherent_band_correlation_product_y64_times_y0": 0.9999999994211808,
+      "coherent_band_correlation_y64": 0.7226472385142603,
+      "decimated_peak_Hz": {
+        "1536": 751.0221066319896,
+        "384": 17.90673575129534,
+        "768": 17.953246753246756
+      },
+      "dense_band8432pm6_power_fraction": 0.5200184596213882,
+      "dense_top_Hz": [
+        8433.313695174547,
+        8431.31385792172,
+        8429.314020668891,
+        8435.313532427374,
+        2345.8090975669297
+      ],
+      "frequency_Hz": 16.414868532593403
+    },
+    "13": {
+      "coherent_band_correlation_product_y64_times_y0": 0.9999999994214532,
+      "coherent_band_correlation_y64": 0.7226471858366658,
+      "decimated_peak_Hz": {
+        "1536": 751.0221066319896,
+        "384": 17.90673575129534,
+        "768": 17.953246753246756
+      },
+      "dense_band8432pm6_power_fraction": 0.5632592717181047,
+      "dense_top_Hz": [
+        8433.313695174547,
+        8431.31385792172,
+        8429.314020668891,
+        8435.313532427374,
+        2693.780779558955
+      ],
+      "frequency_Hz": 17.968172583591336
+    },
+    "26": {
+      "coherent_band_correlation_product_y64_times_y0": 0.9999999996979901,
+      "coherent_band_correlation_y64": 0.7226449429195306,
+      "decimated_peak_Hz": {
+        "1536": 751.0221066319896,
+        "384": 17.90673575129534,
+        "768": 13.963636363636365
+      },
+      "dense_band8432pm6_power_fraction": 0.977450633184022,
+      "dense_top_Hz": [
+        8433.313695174547,
+        8431.31385792172,
+        8429.314020668891,
+        8435.313532427374,
+        5053.5887378956795
+      ],
+      "frequency_Hz": 48.06285529176796
+    },
+    "27": {
+      "coherent_band_correlation_product_y64_times_y0": 0.9999999997168494,
+      "coherent_band_correlation_y64": 0.7226447548530589,
+      "decimated_peak_Hz": {
+        "1536": 751.0221066319896,
+        "384": 17.90673575129534,
+        "768": 13.963636363636365
+      },
+      "dense_band8432pm6_power_fraction": 0.9926351390405745,
+      "dense_top_Hz": [
+        8433.313695174547,
+        8431.31385792172,
+        8429.314020668891,
+        8435.313532427374,
+        5469.554886483847
+      ],
+      "frequency_Hz": 49.6527712642311
+    },
+    "64": {
+      "coherent_band_correlation_product_y64_times_y0": 0.9189356638040804,
+      "coherent_band_correlation_y64": 0.6959597525291626,
+      "decimated_peak_Hz": {
+        "1536": 1.9973992197659298,
+        "384": 1.989637305699482,
+        "768": 1.994805194805195
+      },
+      "dense_band8432pm6_power_fraction": 2.8305879089601288e-15,
+      "dense_top_Hz": [
+        1.9998372528277322,
+        3.9996745056554643,
+        5.999511758483196,
+        7.999349011310929,
+        9.999186264138661
+      ],
+      "frequency_Hz": 8432.041029924745
+    }
+  },
+  "scope": "Saved path and force samples only. Nyquist for sampled dense path 12288Hz, not universal true nonlinear spectrum; correlation not causation or time-converged mechanical dynamics.",
+  "selected_force_sample_count": 32,
+  "selected_independent_force_error": 1.7374560042646495e-15,
+  "source": "1e1db9dc28c9c36c2e28e888f224f4091c6e49c90526239c025bcb826221bdaa",
+  "wall_s": 0.4527208210056415
+}
