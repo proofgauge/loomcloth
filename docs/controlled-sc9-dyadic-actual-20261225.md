@@ -47,3 +47,13 @@ Data:
 - cache-report.json 17f999977b141302d5cce5f33170bf82c26742a2ee3b9aae6c06b79fcc0af0a2
 - evidence gz concatenate part00..02 7a5565550bffb66f1f6cb032412d4082847e2402c50a6b299f40f171b2f0471b
 - all prior Dykstra traces byte identical, recover from SC5C/SC6 archive.
+Independent final t17 audit confirmed all four actual subchords and outer:
+210/190/190/190/292 eligible VF/EE lower bounds mm 2.0017192686,
+2.0019465744, 2.0200907343, 2.0022664700, 2.0022668132 (>2.001).
+1060/1060 adjacent thin pairs CLEAR, strict nonincident0, all 86 edge
+proof dict/rational strings x5 equal original Fraction oracle, edge range
+.991037859–1.078837206, true face .992203552–1.078913734, endpoint total
+1.00991287659. Legacy projected t17 true, finite static0, outer step
+5.0841mm, integral1.3661e-17m, pin bits exact, clock error2.78e-17s.
+Original SC8 outer/subchord arrays and all three trace SHAs exact.
+Physical comparator 6/6 complete; old projected and natural motion HOLD.
