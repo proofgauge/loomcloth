@@ -1,0 +1,6 @@
+# V2c actual video independent visual review — improvement, HOLD
+MP4 SHA256 0627dc871f11b620a7818315eaf80b1b672ee4dc1ce6f1b11433abfc5da0afac, 164489 B. Actual source renderer 260.314s. 144 decoded 320x360, 24fps 6.000s, PTS 0..5.958333, continuous; all 144 sequential decoded-frame images inspected in 6 sheets; no direct realtime playback interface.
+Six exactly repeated decoded neighboring pictures at frame 2,3,6,7,10,11, all in first 0.46s. Raw source PNGs each different and source pose max displacement .147–5.386mm (subpixel at this 18m view). No input pose omitted or time gap. Later all adjacent decoded pictures distinct.
+No obvious jumps/crossings. Compared to V1, uneven curved folds and left-side shape lag 1–4s, delayed hem opening at 4–5.3s, retained irregularity of both final panel outlines, brighter background separate hem. Shape+stage changes were combined.
+Worst: 1. Broad red-brown vertical stripes still flatten the cloth/material appearance. 2. Central opening descends smoothly, localized diagonal tension and torn fibres too subtle. 3. Both halves settle almost simultaneously; weight/inertia and damped rebound remain weak.
+Subjective 6/10 (V1 5.5/10), genuine incremental improvement, art HOLD. V3 local tip preview direction promising, exact Blender comparison not yet reviewed. No proof of thick/fibre/continuous collision or physical rupture.

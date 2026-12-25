@@ -1,0 +1,57 @@
+{
+  "path": "loomcloth-heavy-tear-visual-20261225/render-visual/actual-v2c-shell-stage-v3-preview-144/curtain-v2c-6s-preview.mp4",
+  "sha256": "0627dc871f11b620a7818315eaf80b1b672ee4dc1ce6f1b11433abfc5da0afac",
+  "bytes": 164489,
+  "decoded_frames": 144,
+  "width": 320,
+  "height": 360,
+  "fps": 24,
+  "duration_s": 6.0,
+  "unique_exact_decoded_frames": 138,
+  "exact_adjacent_duplicate_info": [
+    {
+      "frame": 2,
+      "raw_png_pixel_different": true,
+      "raw_MAD": 0.00017361111111111112,
+      "max_pose_step_mm": 0.14658369316742798
+    },
+    {
+      "frame": 3,
+      "raw_png_pixel_different": true,
+      "raw_MAD": 0.00026041666666666666,
+      "max_pose_step_mm": 0.20748580655402324
+    },
+    {
+      "frame": 6,
+      "raw_png_pixel_different": true,
+      "raw_MAD": 0.0010474537037037037,
+      "max_pose_step_mm": 1.0547102533446289
+    },
+    {
+      "frame": 7,
+      "raw_png_pixel_different": true,
+      "raw_MAD": 0.0013194444444444445,
+      "max_pose_step_mm": 1.6401037983328284
+    },
+    {
+      "frame": 10,
+      "raw_png_pixel_different": true,
+      "raw_MAD": 0.004079861111111111,
+      "max_pose_step_mm": 4.181436260288786
+    },
+    {
+      "frame": 11,
+      "raw_png_pixel_different": true,
+      "raw_MAD": 0.005309606481481481,
+      "max_pose_step_mm": 5.386087090730769
+    }
+  ],
+  "pts_first": 0.0,
+  "pts_last": 5.958333,
+  "max_pts_error_s": 3.33333333379926e-07,
+  "adjacent_mean_abs_RGB_min": 0.0,
+  "median": 0.2773234953703704,
+  "max": 0.39912905092592593,
+  "max_frame": 88,
+  "scope": "full decoded video in chronological contact sheets; frame uniqueness alone does not prove physical motion because render noise can differ"
+}

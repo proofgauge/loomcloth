@@ -1,0 +1,11 @@
+{
+  "frames": 144,
+  "max_frame_step_m": 0.23556973869256723,
+  "max_frame_step_frame": 79,
+  "p95_frame_max_step_m": 0.23063539786258525,
+  "final_step_m": 0.0003480101751684399,
+  "largest_local_delta_step_m": 0.1979515490103941,
+  "unchanged_xy": true,
+  "unchanged_seam": true,
+  "same_release": true
+}
