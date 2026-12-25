@@ -21,3 +21,24 @@ For reproduction, the source modules use the preceding cusick_n10
 geometry/energy/static_run and trust folder via PYTHONPATH. Preserve
 sibling working directory structure and canonical uncompressed evidence
 on extraction.
+
+Independent verification completed without a second simulation:
+66 represented paths (16 predictor, 38 inner incl. discarded trials,
+12 whole-chord), exact 15,840 edge, 9,900 face, 66 total endpoints,
+projected orientation/boundary and pins; VF0/EE3156 with exact dyadic
+separating-axis path proof. Queried minimum lower bounds per path kind
+19.8654/20.6060/20.1969 mm, exact chord max 11.317721/1.802823/4.884657
+mm below 12.5 mm. The predictor rejected for too-large step was not
+saved/proven; it was not accepted. The proof covers nonincident finite
+shell .440mm clearance on represented straight chords, not adjoining
+shell thickness, finite physical support, or real dynamic time.
+Independent analytic reconstruction of all 13 outer gradients and
+energy differed by at most 3.81e-11 in recorded normalized residual
+and 9.22e-19 J. Last membrane 5.18319865e-6, bend 3.51053521e-5,
+gravity -.000462973649 J; vertical residual dominated by membrane.
+Energy decreased strictly, but force equilibrium worsened; no stable
+static stage. Preserve result and prioritize Propmesh now. In a future
+bounded alternative, an independently solved nonlinear planar
+cantilever master-curve reference at F4 warp parameters could isolate
+gravity vs bending before another 2D model (not a cloth DC result).
+Romero et al. 2021 source: https://rcharron.github.io/Papers/Siggraph2021.pdf#page=4
