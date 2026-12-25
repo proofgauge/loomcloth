@@ -1,0 +1,49 @@
+{
+  "scope": "Rigid translation of original V4 stable fibre strands to their same-side V18 material rows; old helper and renderer unmodified; sample geometry only",
+  "source_sha": "5a9e8a2a7a804829b75abbda88e68242a4a32054c2b0a914d6a0179d253dd22e",
+  "base_pose_sha": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32",
+  "old_renderer_sha": "d78cd35fa4b34963e2d979205ef170bbcc072d023ebe8fcdc1d33a95fede7dee",
+  "old_fray_sha": "a6185d20de03eaf7e0dba4288b0b2ec13a6d31f27c20fdb42a9dfd783f907274",
+  "candidate_pose_sha": "b0e3e2cf03ce415a16fe0a7958b3c652de60c913214d97a0fce04f28c10950e6",
+  "rows": [
+    {
+      "frame": 113,
+      "count_strands": 621,
+      "fibre_vertices": 13662,
+      "fibre_faces": 24840,
+      "rigid_translation_per_strand": true,
+      "root_max_rounding_error_m": 1.7519744804577987e-06,
+      "max_edge_length_rounding_error_m": 4.47012483250752e-08,
+      "min_own_seam_projected_gap_m": -5.293554915519749e-07,
+      "max_opposite_seam_projected_penetration_m": -1.1742763924004382,
+      "max_physical_gap_fraction": 0.06871699212972247,
+      "screen": true
+    },
+    {
+      "frame": 124,
+      "count_strands": 621,
+      "fibre_vertices": 13662,
+      "fibre_faces": 24840,
+      "rigid_translation_per_strand": true,
+      "root_max_rounding_error_m": 1.7012375558003882e-06,
+      "max_edge_length_rounding_error_m": 1.4900272855833396e-08,
+      "min_own_seam_projected_gap_m": -2.1905033820157627e-07,
+      "max_opposite_seam_projected_penetration_m": -1.4925404103051236,
+      "max_physical_gap_fraction": 0.05461108937820354,
+      "screen": true
+    },
+    {
+      "frame": 143,
+      "count_strands": 621,
+      "fibre_vertices": 13662,
+      "fibre_faces": 24840,
+      "rigid_translation_per_strand": true,
+      "root_max_rounding_error_m": 9.402052712471492e-07,
+      "max_edge_length_rounding_error_m": 0.0,
+      "min_own_seam_projected_gap_m": -2.0683064338999912e-07,
+      "max_opposite_seam_projected_penetration_m": -1.743545114660667,
+      "max_physical_gap_fraction": 0.05135148693378206,
+      "screen": true
+    }
+  ]
+}

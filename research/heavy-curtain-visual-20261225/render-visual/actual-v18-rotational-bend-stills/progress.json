@@ -1,0 +1,14 @@
+{
+  "rows": [
+    {
+      "index": 96,
+      "source_pose": "9fe7c4b430e2fcc1f1225f8e4b4bffe81f48f96eadaa0d3be25dca6154e17801",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24480,
+      "file": "frame_096.png",
+      "sha256": "9e968d7fb04a635112e3b3bb132667f032755079a51911db0f9c00774bf75fab",
+      "seconds": 4.084759560995735
+    }
+  ]
+}
