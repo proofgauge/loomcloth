@@ -1,0 +1,49 @@
+{
+  "status": "One original continuous closed surface-envelope appearance coupon; not actual hidden yarn volumes or historical textile",
+  "reference": {
+    "url": "https://eprints.gla.ac.uk/218051/7/218051.pdf#page=7",
+    "read": "2026-12-25 JST",
+    "scope": "later wool analogue Fig4 visually referenced by reference reviewer; pitch only, no image or pattern copied"
+  },
+  "author_parameters": {
+    "width_m": 0.056,
+    "height_m": 0.059,
+    "source_weft_pitch_m": 0.000714,
+    "source_warp_pitch_m": 0.0025,
+    "own_height_peak_nominal_m": 8.5e-05,
+    "actual_height_min_max_m": [
+      7.278971364827596e-15,
+      8.754176516133675e-05
+    ],
+    "own_micro_bump_distance_m": 1.2e-05,
+    "own_micro_direction_m": [
+      0.0016666666666666668,
+      6.666666666666667e-05
+    ],
+    "closed_back_z_m": -0.00072,
+    "seed": 20261225
+  },
+  "actual_mesh": {
+    "vertices": 426301,
+    "faces": 425001,
+    "top_grid": [
+      641,
+      661
+    ],
+    "top_dx_dy_m": [
+      8.75e-05,
+      8.939393939393939e-05
+    ],
+    "scope": "positive closed thickness, top piecewise-linear surface-envelope; no yarn crossing/penetration model"
+  },
+  "shader": "existing V4 material graph + micro directional height-to-normal only, no baked light",
+  "camera_distance_m": 0.419880944852147,
+  "lens_mm": 205.0,
+  "width": 640,
+  "height": 640,
+  "renderer": "Blender Cycles CPU3 20spp offline",
+  "wall_s": 24.527716032011085,
+  "image_sha": "fe1980aaca93fd51957a6b3cdba7fd9d185b418498acc1cab075716ecd6cff6e",
+  "source_sha": "848a9fef13bbada1265a407b498b671eb8e7fc257cb5b19c8e30f2e817c3aceb",
+  "v4_base_shader_source_sha": "dd7a1aebbf572cf475d2329f633bc8cb4d9226047e1a209db6c899691f5f0910"
+}
