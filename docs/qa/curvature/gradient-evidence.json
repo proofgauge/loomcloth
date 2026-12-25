@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "fd_relative_error": 2.6456717845087292e-11,
+  "net_force_N": 3.4737810535209724e-17,
+  "net_torque_Nm": 4.336808689942018e-19,
+  "rigid_energy_difference_J": 9.75781955236954e-19,
+  "rigid_gradient_error": 1.987993103469421e-15,
+  "flat_energy_J": 5.885696258807571e-35,
+  "records": [
+    {
+      "n": 8,
+      "irregular_relative_error": 0.00267296317824528,
+      "max_condition": 18.21017459791048,
+      "ideal_sharp_fold_energy_J": 0.0183174323169674
+    },
+    {
+      "n": 16,
+      "irregular_relative_error": 0.000666455649116493,
+      "max_condition": 17.589990859706084,
+      "ideal_sharp_fold_energy_J": 0.036593832525106854
+    },
+    {
+      "n": 32,
+      "irregular_relative_error": 0.0001665275544777689,
+      "max_condition": 19.252998501656823,
+      "ideal_sharp_fold_energy_J": 0.07314663294138585
+    }
+  ],
+  "scope": "synthetic tensor math gradient and structured irregular rest only; not measured mixed cloth or dynamics"
+}
