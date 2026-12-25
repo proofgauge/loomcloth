@@ -1,0 +1,1459 @@
+{
+  "input": "loomcloth-heavy-tear-visual-20261225/actual-v4-full/poses.npz",
+  "input_sha": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32",
+  "source_sha": "d78cd35fa4b34963e2d979205ef170bbcc072d023ebe8fcdc1d33a95fede7dee",
+  "frames": [
+    {
+      "index": 0,
+      "source_pose": "9fa707c5f937927fd2f2a3b7d1f0309d494f079f87fe367f0f1c485db0f59ea6",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_000.png",
+      "sha256": "65a2c967d6e7ee3c699860bc4c7a69e994f9b424d5374f18ad0e519f03e8b8fb",
+      "seconds": 1.9511780149914557
+    },
+    {
+      "index": 1,
+      "source_pose": "5e6249fcc11b8ccd862520d49dbeedfc5c5f88708630b960b82fdb901df02b10",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_001.png",
+      "sha256": "8ed5c7bc2c79a16aa071a06855c0509bab1e5332d84f0519fb1f2cd69ec71dca",
+      "seconds": 1.3836481259932043
+    },
+    {
+      "index": 2,
+      "source_pose": "c2945f1a83baee745737796ee916c4aef2ccb0e6e8c0672133754b85bedec0d5",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_002.png",
+      "sha256": "e17214cda3f2e44d254d025db2ce43f1e2209e4f04a3226f5c932b650deac994",
+      "seconds": 1.0923227710009087
+    },
+    {
+      "index": 3,
+      "source_pose": "a742778d22a0eb4e06b730298b7a940be858d7e2ae1c2be9f05e67072400d923",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_003.png",
+      "sha256": "de55499f36addfbb532b5da22dd4780e104bd706533eec381994e149833d68eb",
+      "seconds": 0.8752649450034369
+    },
+    {
+      "index": 4,
+      "source_pose": "e81fce49784f7e7aea98f402bd2df5a466dd8dd9fb7ca7fbd98e1c78f9ba2874",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_004.png",
+      "sha256": "05518fe68c7ed044d15b89669ed9d1395ad565472139a99e821bbb38946693d4",
+      "seconds": 1.1077610560023459
+    },
+    {
+      "index": 5,
+      "source_pose": "4abad65c7a65e13931ef852972961f60fdebf84c4b44a703731b3842fd6f1bdb",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_005.png",
+      "sha256": "9df9791738178ac92982ad9be4250d13561ac85bba660ffd5979d1abe143dba6",
+      "seconds": 0.8417984129919205
+    },
+    {
+      "index": 6,
+      "source_pose": "c64989e062a98ff4c25fd8081a0b8db91c3e078c113ddc77a906403d44f49c49",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_006.png",
+      "sha256": "e11e90cd1991cdede8df13b2b90cb0f1c40d3ce1321dfd2a75bf84ec926c23d1",
+      "seconds": 1.1678953469963744
+    },
+    {
+      "index": 7,
+      "source_pose": "920610c2e5c51a88668af251e3a078055727e34995aa73859109ad1cfd5f672a",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_007.png",
+      "sha256": "a76508f95777988869f01fb7f16a6bc5179042dadc1071e464e7ed392c7ee104",
+      "seconds": 1.9281478799966862
+    },
+    {
+      "index": 8,
+      "source_pose": "2f1bbaec8e36e837dbeb8c4ac028950876c8fec9796ef221faef5d5b7c1df4e1",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_008.png",
+      "sha256": "3630254d08965d0ec46b31f6662303870be18d6a6ab5c765698c352d656c7c59",
+      "seconds": 2.005835431002197
+    },
+    {
+      "index": 9,
+      "source_pose": "3f5b77e3b206e134bb96aa4c2d68b792d823c3ecca60093e6f250972923ab356",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_009.png",
+      "sha256": "8afae805f898923dab5810aac7e100b584f75a2f62a5dd318f76e057b7dd36b1",
+      "seconds": 1.1763662730081705
+    },
+    {
+      "index": 10,
+      "source_pose": "3d8fd123e0e0716284611c13e2059fe75bbaad9a610cf11ebd425a2a22686b2e",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_010.png",
+      "sha256": "77fb26a44dcc6f0125ea4a68e79e18474278926be69ddbb24515d61b1b853db7",
+      "seconds": 1.0456800020037917
+    },
+    {
+      "index": 11,
+      "source_pose": "f9a0d1c3197bb4a60b439843891b99a8133aea487c490d0459ceea2124fbde4d",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_011.png",
+      "sha256": "ab5b582c99f39e67ac61cc34e455cd0f31344640a34340b6a3257d7e2c700af1",
+      "seconds": 1.0290684149949811
+    },
+    {
+      "index": 12,
+      "source_pose": "e893b15486981e87e57e3ff46d39dade94eabc16a5f335337965f41bcae91c5a",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24564,
+      "exposed_fibre_faces": 0,
+      "file": "frame_012.png",
+      "sha256": "84cf8ab406c5b586ccfb4d684d7bca7a570b9abccfe593432f205a8242ac807e",
+      "seconds": 1.183830879002926
+    },
+    {
+      "index": 13,
+      "source_pose": "ca075b3690dc45a8fb9095a18a20e85babdb995d5170a193a79a68c865795608",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24568,
+      "exposed_fibre_faces": 0,
+      "file": "frame_013.png",
+      "sha256": "b4e5503f991e6523169d9e9408979faff35a06d646d2693a7683413ae184cfd2",
+      "seconds": 1.1860176570044132
+    },
+    {
+      "index": 14,
+      "source_pose": "95b2b25457664225a9f52bba0cf8ab5750ff3734b65c847111c9e779ffcbe369",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24568,
+      "exposed_fibre_faces": 0,
+      "file": "frame_014.png",
+      "sha256": "0f61e29268d31310df9be096706851b07e7c8670b9ae6335005427320a107a6b",
+      "seconds": 0.653561875995365
+    },
+    {
+      "index": 15,
+      "source_pose": "1a1981da878444c205deb8c2874b8cb3ca658cce3b7cc9882c630f8d83f62ffa",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24572,
+      "exposed_fibre_faces": 0,
+      "file": "frame_015.png",
+      "sha256": "ccb545ce6258657cad44579a11fb84064c009fc779b34a71dc6239748a6acdce",
+      "seconds": 0.7808323549979832
+    },
+    {
+      "index": 16,
+      "source_pose": "c2a3417942de7efc97d67e399c304cba6be677e92a820ebd80a4d7e6bcd2658f",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24576,
+      "exposed_fibre_faces": 480,
+      "file": "frame_016.png",
+      "sha256": "3112ff28db72ea30e706217bfaf933939db96029a8b6d23b29f051b5a46ec910",
+      "seconds": 1.3992177339969203
+    },
+    {
+      "index": 17,
+      "source_pose": "9474100170e92e8723229ef36a9bd96d62ff7ff2ef6a06ca33dea90ad3577c11",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24580,
+      "exposed_fibre_faces": 480,
+      "file": "frame_017.png",
+      "sha256": "d294c005fca9ad1394ad931dedc65a7fbb0b0aff11fae1200a28051ae00f9376",
+      "seconds": 0.8615797719976399
+    },
+    {
+      "index": 18,
+      "source_pose": "e9e27cbba8368ce6817b90e181289319530906924b16c486c6a3452570cbb6a2",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24580,
+      "exposed_fibre_faces": 920,
+      "file": "frame_018.png",
+      "sha256": "5b754fee419fb05495bac7d1adb69fddf750564eafe5f177747fccd7e6e4cf5d",
+      "seconds": 1.5230137649923563
+    },
+    {
+      "index": 19,
+      "source_pose": "d31d41edf7290be0197e8115b3d4c862e0bfadbe50043673e139afcdb04710eb",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24584,
+      "exposed_fibre_faces": 1200,
+      "file": "frame_019.png",
+      "sha256": "0d7b0d20efa3a181ca46fb6f15a77b06633d1adae0a3cd267616101f80e62a49",
+      "seconds": 1.4714092549984343
+    },
+    {
+      "index": 20,
+      "source_pose": "75692cfebc06a785c663cbe501d6abb49080fb48e493b555cdf6be66e0ad0029",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24588,
+      "exposed_fibre_faces": 1760,
+      "file": "frame_020.png",
+      "sha256": "dc2118df1e9e45acd7c95296a0441b651f62b94452f8e82f3f5a0034f4065b02",
+      "seconds": 0.994327512991731
+    },
+    {
+      "index": 21,
+      "source_pose": "73381f6272a269afa962a6385fcbc82f74792ecde7834f2424793bcad43cd04b",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24588,
+      "exposed_fibre_faces": 1760,
+      "file": "frame_021.png",
+      "sha256": "aad2e88e0741e51d2f8bba45390c33de0305a912858759ba802ffef14ccbe78e",
+      "seconds": 0.7453802640084177
+    },
+    {
+      "index": 22,
+      "source_pose": "d57314d1d42e5b310140e9d0eabe58c9cb274127342c4442e84d0fb5497e632a",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24592,
+      "exposed_fibre_faces": 2240,
+      "file": "frame_022.png",
+      "sha256": "1781ff0d2288fdc976c2f38e24f673115cb4a19d304639a633f352530ca0b25d",
+      "seconds": 0.8649580990022514
+    },
+    {
+      "index": 23,
+      "source_pose": "bd38521bc5a170bcea530c950c932833b07d5fa1f7f86c0f2994b5690e6cde40",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24596,
+      "exposed_fibre_faces": 2800,
+      "file": "frame_023.png",
+      "sha256": "06cb4eea40674acb5ab5435846511deba3f537e07f9334973e4e9be65fb43e08",
+      "seconds": 0.9477447230019607
+    },
+    {
+      "index": 24,
+      "source_pose": "6ec649094029af8205308ee152abbb4c5fc4b0d176b74b5ed6be72555bd6da24",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24600,
+      "exposed_fibre_faces": 3040,
+      "file": "frame_024.png",
+      "sha256": "e6f60e4c8f1b9684f39aad063cf4b21d0f3afd9e75de66a286e9a6e021a7448a",
+      "seconds": 0.7404004659911152
+    },
+    {
+      "index": 25,
+      "source_pose": "311447a29d0d92eefd5d71f86011d428f77bacadba61e5737a7cd8883fed2d91",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24600,
+      "exposed_fibre_faces": 3080,
+      "file": "frame_025.png",
+      "sha256": "17f32e55e79aefd021f440d934740308b98b66d5f173f1172f4e28922e4b8f2d",
+      "seconds": 1.1211523929960094
+    },
+    {
+      "index": 26,
+      "source_pose": "90348b0dfeadfa9e779962b0d7dfe1d889fa42719d7324871dccc36f9463908d",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24604,
+      "exposed_fibre_faces": 3400,
+      "file": "frame_026.png",
+      "sha256": "f8344f177880ecaa3cf6613acd2e2cefb694708232ec76b471e6436de82826b1",
+      "seconds": 0.9795728360040812
+    },
+    {
+      "index": 27,
+      "source_pose": "4832f09fac067063b24630fee9c027b0eead8154117e0888589bc10a4eed95a3",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24608,
+      "exposed_fibre_faces": 3960,
+      "file": "frame_027.png",
+      "sha256": "a825aba9893f9ee25ccba2775e82838a82dd617e291ad6a171d042efa1e0e932",
+      "seconds": 1.3529813589993864
+    },
+    {
+      "index": 28,
+      "source_pose": "33f8700e4d0a0f02eac33c94db2c0a11f0e5f6f4cb07c7e63d81535316b6921b",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24612,
+      "exposed_fibre_faces": 4000,
+      "file": "frame_028.png",
+      "sha256": "a62d7e1476d109b09a02df973940d405d863b02dacc2ee33c09fa7cea8e643f4",
+      "seconds": 1.179772193005192
+    },
+    {
+      "index": 29,
+      "source_pose": "766cbd91e5211824f06cc29f8ec7205e1db4d71cf1ed90cff0c9581b73873115",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24612,
+      "exposed_fibre_faces": 4240,
+      "file": "frame_029.png",
+      "sha256": "10a18f2bbab6c326a76ef3eee31e90cdfe7fb279945da39d775e367247eb535a",
+      "seconds": 1.0739960509963566
+    },
+    {
+      "index": 30,
+      "source_pose": "067ebbee12a48dce9e15efe9e80a56771f99deef28782310214cd01a3ff2fe13",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24616,
+      "exposed_fibre_faces": 4720,
+      "file": "frame_030.png",
+      "sha256": "fc144df3815fb94827c4250a78c052fbd0e98deb6eb4a0ef1ad78bc7fe3fe0c4",
+      "seconds": 1.0011543940054253
+    },
+    {
+      "index": 31,
+      "source_pose": "37962ac05af6bdd3f07e5843c5d234a39034357dc257f2a8bbe261cac60081b2",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24620,
+      "exposed_fibre_faces": 5280,
+      "file": "frame_031.png",
+      "sha256": "3411f0b633b779d967a9d0da6dcb34441fd85b7b3f9b8b28099149d7b69e2c71",
+      "seconds": 0.6734449060022598
+    },
+    {
+      "index": 32,
+      "source_pose": "1c1f036d18cf17b85dfc6171a0ff6ae682afe48198a76f6083ec527376c8960d",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24624,
+      "exposed_fibre_faces": 5280,
+      "file": "frame_032.png",
+      "sha256": "f9cc4aa80a5f3eb36bd98e98e8f7d85c25e4942a75956f115e8c7b3c4fecd65d",
+      "seconds": 1.5004928109992761
+    },
+    {
+      "index": 33,
+      "source_pose": "28104f2e367f27a9d8be288488cc94f72535f9f5ae647198d8f16367f095da25",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24624,
+      "exposed_fibre_faces": 5640,
+      "file": "frame_033.png",
+      "sha256": "51c21889568bc415a8638aab299938ed1e9e9fcbc6228bee9003d1fc2e834cc8",
+      "seconds": 1.0702271329937503
+    },
+    {
+      "index": 34,
+      "source_pose": "31c49d0adf014483688b675acb6e28c33e972335df84af89f808f67cfc8da7bf",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24628,
+      "exposed_fibre_faces": 6000,
+      "file": "frame_034.png",
+      "sha256": "3cdf158b57c81ce71b4852adb890a528b05788596f8ac57873ad913d4244006c",
+      "seconds": 0.8728524829930393
+    },
+    {
+      "index": 35,
+      "source_pose": "32808f457856ccfbced634c53da4fe136ef8aaa61e2e90a19692b589b08a9d25",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24632,
+      "exposed_fibre_faces": 6360,
+      "file": "frame_035.png",
+      "sha256": "5f14e1705d84556f732cd2a6e702cd0be1d90225dcf2e1fe8bc4e5a2391a5324",
+      "seconds": 1.0562552519986639
+    },
+    {
+      "index": 36,
+      "source_pose": "d458cef36a63f0673bb163b0abf04b06f183f9aac5302c94000ffa04876df215",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24632,
+      "exposed_fibre_faces": 6360,
+      "file": "frame_036.png",
+      "sha256": "e522df039f3d92c8dd109f57e48e9216bd13d724414be8fc3701fa02920b9551",
+      "seconds": 1.2220429169974523
+    },
+    {
+      "index": 37,
+      "source_pose": "b44d05e8668e0c34df3e58896ad583fef7b32dca215cc6b8eaa2a9b7525cccf1",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24636,
+      "exposed_fibre_faces": 6640,
+      "file": "frame_037.png",
+      "sha256": "7085e571c22541c96c88d3f58641011b0a7d4a14b9e8ccc3ea7cdf8343e10632",
+      "seconds": 1.5770452169963391
+    },
+    {
+      "index": 38,
+      "source_pose": "3fb8a09bba664f40b91b79c57fa430eca50db436cfcd278c3550d53889580709",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24640,
+      "exposed_fibre_faces": 6880,
+      "file": "frame_038.png",
+      "sha256": "812ebcdbf960ec8a12681b05dc69da6de3da67d7e0cee5d2807723b800714536",
+      "seconds": 1.4030866420071106
+    },
+    {
+      "index": 39,
+      "source_pose": "e780f4957c97762cbe3e7cce5e5d9c59beda5b3a8342581cab97eac9d5fe718c",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24644,
+      "exposed_fibre_faces": 7360,
+      "file": "frame_039.png",
+      "sha256": "c9c1cff7ecf3d164486ae062a8d573e7e6c68e8533341c7e9341e84507910d7b",
+      "seconds": 1.4892511939979158
+    },
+    {
+      "index": 40,
+      "source_pose": "bee8a1c06f2baae36cf4f90efc19cc40beee00223dd3e50835f0544c79c34f10",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24644,
+      "exposed_fibre_faces": 7360,
+      "file": "frame_040.png",
+      "sha256": "00822b8e8fa290fcb9239744f99e85fa35471a5906579c773cefae3bee6dd3da",
+      "seconds": 1.1077831410075305
+    },
+    {
+      "index": 41,
+      "source_pose": "9e6584e7ee979d9bf3f752794770e1c4d59171e8a741348e03ec755e10f5ba56",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24648,
+      "exposed_fibre_faces": 7920,
+      "file": "frame_041.png",
+      "sha256": "cda9a440fb22b2caadbd71220f6301f41924a788c184bf09a214a172e08d6628",
+      "seconds": 1.2858096870040754
+    },
+    {
+      "index": 42,
+      "source_pose": "5044858ec86b9a5d1e456c60da5adeffd01ea3b32094484121fc0b3aed281951",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24652,
+      "exposed_fibre_faces": 8280,
+      "file": "frame_042.png",
+      "sha256": "3eccce7d6372c03d21bae06b870dd2b2e11e4628a5b1a51ff46ab0550438bdc0",
+      "seconds": 1.2895062050083652
+    },
+    {
+      "index": 43,
+      "source_pose": "10b2c892fb064b9ac708ee7f223e61df9928cc12a317849c972e333e38cc971e",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24656,
+      "exposed_fibre_faces": 8680,
+      "file": "frame_043.png",
+      "sha256": "a9548c8d1d6452fb4f5552277b4608f2b0b2df6c40e920cf1387e09f3f5d74cc",
+      "seconds": 1.3150232990010409
+    },
+    {
+      "index": 44,
+      "source_pose": "8be66eb635af0d08b8cdd602ada5e766652cc8940886003fb92384a3a7ddf6d7",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24656,
+      "exposed_fibre_faces": 8800,
+      "file": "frame_044.png",
+      "sha256": "c2b5c7dfae2b0ff5dae137a8c811326e3fdff380dad2d1262c8c9f05f2b671e7",
+      "seconds": 1.0383068279916188
+    },
+    {
+      "index": 45,
+      "source_pose": "5d300d208d3c901af8e015d9d7166de8e1425d44aae8d67ba38a326e349c49bd",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24660,
+      "exposed_fibre_faces": 9160,
+      "file": "frame_045.png",
+      "sha256": "8da3dbd494079e9e783243f65b6246bc0c4c758d3a91d0aae611fd6ad5b5eec9",
+      "seconds": 0.9205418519995874
+    },
+    {
+      "index": 46,
+      "source_pose": "a6e70ef514f39de67307dc44150514d137a8161a63703f3055a52f74c7a1514b",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24664,
+      "exposed_fibre_faces": 9560,
+      "file": "frame_046.png",
+      "sha256": "dda0c1058fb76e0d0568e731e2b122f096db5fe58497ebf4a0d86e64ab991b8f",
+      "seconds": 1.3656424960063305
+    },
+    {
+      "index": 47,
+      "source_pose": "cc0b458870c967e82609cb12086cc2d1d27635978c34624ee01453f75a4ffd5b",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24668,
+      "exposed_fibre_faces": 9560,
+      "file": "frame_047.png",
+      "sha256": "f8c535807b557a8b6bb35fc7db2b978d55bc350202d5dec7f9647bf94d1574bf",
+      "seconds": 0.9091747860074975
+    },
+    {
+      "index": 48,
+      "source_pose": "aa808b3b009936be8f73edb0615474e2e9c7dd954fae0ec2610c85635628c5e8",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24668,
+      "exposed_fibre_faces": 10000,
+      "file": "frame_048.png",
+      "sha256": "a1104a12cb705e406215074f5a495c2ce8b7708e38f3479e7270df47dab3ebbf",
+      "seconds": 1.4305274309881497
+    },
+    {
+      "index": 49,
+      "source_pose": "378e84280e7b05437302db42e61bbd3d5a3f03e57733a975063c4ebe4748f221",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24672,
+      "exposed_fibre_faces": 10440,
+      "file": "frame_049.png",
+      "sha256": "53911bdacca0b2c518d826dc26da0ac8cb3721e91b5da73e9227235df5d16451",
+      "seconds": 1.5327373710024403
+    },
+    {
+      "index": 50,
+      "source_pose": "2da84fcb5f516b83c02fca2cd3c04880c5729cff1e5a50d29a19c18202ee3113",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24676,
+      "exposed_fibre_faces": 10720,
+      "file": "frame_050.png",
+      "sha256": "386910f234d2ccaefd198b32777dd2830c5422fc52540e6f519e2ccb2817df33",
+      "seconds": 1.1480696749931667
+    },
+    {
+      "index": 51,
+      "source_pose": "9c5bcabf4c51a369f0352b50df5a0191afd1d814bd21c22c93fe6b1491494c4e",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24680,
+      "exposed_fibre_faces": 10720,
+      "file": "frame_051.png",
+      "sha256": "18f67bbea1a901238827e1d37b40fcf529146e3d3d2b9a6c1ef2f69046b69147",
+      "seconds": 1.1634058589988854
+    },
+    {
+      "index": 52,
+      "source_pose": "0ddc2a921c8293afb9a3cce983bdf334ce29190bd277d2891dfac1043a50926a",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24680,
+      "exposed_fibre_faces": 11240,
+      "file": "frame_052.png",
+      "sha256": "dae3daeb4bc5198420123192ea092266a32c0e5969761c1004b660149a9fc4ba",
+      "seconds": 1.1010955489909975
+    },
+    {
+      "index": 53,
+      "source_pose": "65e3cd402dfa0c16b2929e91008b9aa649e949525c67f2197d3cccbb932b0bfb",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24684,
+      "exposed_fibre_faces": 11560,
+      "file": "frame_053.png",
+      "sha256": "beff9aef0dba757ae29f2778677446d8ee81a5bc34094e68828caece6c535dd4",
+      "seconds": 1.01883404799446
+    },
+    {
+      "index": 54,
+      "source_pose": "ee341053e0ed97b9f2d58f4cd8bb10daaf303c036ffa6e0733086b38f640dcbb",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24688,
+      "exposed_fibre_faces": 11960,
+      "file": "frame_054.png",
+      "sha256": "42576dc5fbe61102c9a8072a129059927d13e836caba1ba2496f8815ff322f59",
+      "seconds": 1.085271931005991
+    },
+    {
+      "index": 55,
+      "source_pose": "ffde72a43d451318a61cc5c066228ff27133c5747c64b7275e2c9016cbd3c261",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24688,
+      "exposed_fibre_faces": 11960,
+      "file": "frame_055.png",
+      "sha256": "6d0fb92edfb350e39a451c9ae326e95b136a08b8900a5bf4c6da230085839ca6",
+      "seconds": 0.8981047340057557
+    },
+    {
+      "index": 56,
+      "source_pose": "84e1db2d46701aa856c90219d8cdd46241b1376ce7a5d8bad092d25aae41d167",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24692,
+      "exposed_fibre_faces": 12480,
+      "file": "frame_056.png",
+      "sha256": "e8fbadbaebd48514c73c2b6a04f130a44de604217ae4e2580c498722c703b97f",
+      "seconds": 1.009252365998691
+    },
+    {
+      "index": 57,
+      "source_pose": "d8e932bff2f18c8c3114aca576fe0c9bd8445d896dcc23ba48868e41d44654fa",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24696,
+      "exposed_fibre_faces": 12920,
+      "file": "frame_057.png",
+      "sha256": "ddfa01b10793e4e6087d380b6eda3492520260568b8323102da36d5a6cf5d09a",
+      "seconds": 1.526556658995105
+    },
+    {
+      "index": 58,
+      "source_pose": "f513d08513b07c1b0a8fece71607f838e53d748cd3e8717a368f5a54662c4098",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24700,
+      "exposed_fibre_faces": 13280,
+      "file": "frame_058.png",
+      "sha256": "33ef8b1f585e2f32fba48b95dae3dbf51e10024b64a94bbed165b4babef20ff7",
+      "seconds": 1.1390857869992033
+    },
+    {
+      "index": 59,
+      "source_pose": "0b90201afe155ee1727e4be5591ab8b8b62db8d8d3aa72a443feb01f84bd8561",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24700,
+      "exposed_fibre_faces": 13320,
+      "file": "frame_059.png",
+      "sha256": "de50b26825f56b94ee4341f16736adf10b3d39ef209b20407c271f5c2eb9ffa2",
+      "seconds": 1.3027587859978667
+    },
+    {
+      "index": 60,
+      "source_pose": "10812ccdbabcf19c16c76fe48c45360ae26d9fa6b89555fb7fa58c2df7e67aba",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24704,
+      "exposed_fibre_faces": 13680,
+      "file": "frame_060.png",
+      "sha256": "5463aba9cb1b5b1ce2a168172d4728740bea350e9852811749be0fbafb52c01d",
+      "seconds": 1.2558350670005893
+    },
+    {
+      "index": 61,
+      "source_pose": "8d97978924ea6dcd02971aefbe3480e1730ecdf68dec322b4e73b503dd9bd115",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24708,
+      "exposed_fibre_faces": 14000,
+      "file": "frame_061.png",
+      "sha256": "5435e07e9aee20b9b738db5679a3001f449429f2f0c2e894df459146f64a29fe",
+      "seconds": 1.3675616859982256
+    },
+    {
+      "index": 62,
+      "source_pose": "0f79782094b327616c33d6cd650e5bd15de38fffa97d4f21f8740d6a2a312a87",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24712,
+      "exposed_fibre_faces": 14200,
+      "file": "frame_062.png",
+      "sha256": "8d92131058082cce8c053d073db2e535343830677c42b7b95bd5c8bd08ccb90c",
+      "seconds": 1.7005913739994867
+    },
+    {
+      "index": 63,
+      "source_pose": "4ce27e9a4cd4dec4798a67506726e6095ecdfcfbba8b9b5483e4f03786941577",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24712,
+      "exposed_fibre_faces": 14400,
+      "file": "frame_063.png",
+      "sha256": "2d5f082f2141d8bd50e945edb3590d22e24da08e8802199e85e69f46d69fb696",
+      "seconds": 2.000657915006741
+    },
+    {
+      "index": 64,
+      "source_pose": "ebee23791ae407fd89e02e62614aef6d225c5e4273d30dc95fea6746072e69d2",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24716,
+      "exposed_fibre_faces": 14920,
+      "file": "frame_064.png",
+      "sha256": "0b4619023858bd1389a9701c46bcce0ba6c8e08cc76066305795d2dde8786db5",
+      "seconds": 1.4888032950111665
+    },
+    {
+      "index": 65,
+      "source_pose": "fde03fe8664ef33a6d72ed45bf20abed101cd68daddbe480fcda95c636a4083f",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24720,
+      "exposed_fibre_faces": 15400,
+      "file": "frame_065.png",
+      "sha256": "464f27090057ac326eb27ca0979aa4ed42c5a9d9fa3edcbaf36853f12c85b4de",
+      "seconds": 1.6281264669960365
+    },
+    {
+      "index": 66,
+      "source_pose": "3cf3173e7cf0514a959c572c949a52fd4f7aeed6592f1e14ba3df280d855eabb",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24724,
+      "exposed_fibre_faces": 15520,
+      "file": "frame_066.png",
+      "sha256": "786e850d6dfd0babd7fe5a89950c06e07f5a5543f6923aec27e67d7c7f3ff809",
+      "seconds": 2.4114618729945505
+    },
+    {
+      "index": 67,
+      "source_pose": "de6bc53068679b7b80102b2780e95de573a586b46dabc4a42ef53ca686be80b9",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24724,
+      "exposed_fibre_faces": 15840,
+      "file": "frame_067.png",
+      "sha256": "04e8c0e9d229ba13df51d723aa7caae7e159c1106ae883dc2f2a50e88aea7890",
+      "seconds": 1.7223191170050995
+    },
+    {
+      "index": 68,
+      "source_pose": "3131b8173d599f1cd2179b1496f9c7eb166c87daecfcf4f0dd08d5776c4017fd",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24728,
+      "exposed_fibre_faces": 16320,
+      "file": "frame_068.png",
+      "sha256": "f865d4e35f4cea323664804e7b133d75634a71d75253a0bf197fb318e9c7f765",
+      "seconds": 2.935685899996315
+    },
+    {
+      "index": 69,
+      "source_pose": "2857ecc9ce19569a38532f7c5b2c3bf7353872e37ac761335657d6afa73209ed",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24732,
+      "exposed_fibre_faces": 16880,
+      "file": "frame_069.png",
+      "sha256": "bc2718b1b0a4f63d56f0d221015c9eeee2206f7b95178aa141ea5a3aa1c2b073",
+      "seconds": 3.100955084999441
+    },
+    {
+      "index": 70,
+      "source_pose": "285359d307c5a68574ef2d28142027e9935925eda964e7ba359a95f0551dea14",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24732,
+      "exposed_fibre_faces": 16880,
+      "file": "frame_070.png",
+      "sha256": "dbd69f8db8acad0ec2c3ec6cedd3edfbd8013ae6f45338949f6824bb1e302c9e",
+      "seconds": 2.040888190997066
+    },
+    {
+      "index": 71,
+      "source_pose": "2ec43045899eb65131a3f4fdbc6c970c831ec238c1c7c9308766344aa2d0d8aa",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24736,
+      "exposed_fibre_faces": 17320,
+      "file": "frame_071.png",
+      "sha256": "df3aaa82d61983a1e66df46e6ce523f6e0a484ac9a375c6cceb2e3fdba029789",
+      "seconds": 1.9900055350008188
+    },
+    {
+      "index": 72,
+      "source_pose": "b52f803972b638de72c3327a5992df83e8e4c83e5ca5c0fa1a933161190d08d2",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24740,
+      "exposed_fibre_faces": 17800,
+      "file": "frame_072.png",
+      "sha256": "d16662d421a71aa689fe407d7fa2e8fa312e91c5104138e398110b5fb427a85c",
+      "seconds": 3.566204332993948
+    },
+    {
+      "index": 73,
+      "source_pose": "22a63b36e41b2e4d87446d069e33ce7bb1562b5bf67505584909a205318a7e4a",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24744,
+      "exposed_fibre_faces": 18120,
+      "file": "frame_073.png",
+      "sha256": "5f98ce824f2a851c2fc6870e487770fc230114ce0947ae12c50b515ff8a82351",
+      "seconds": 2.493172689995845
+    },
+    {
+      "index": 74,
+      "source_pose": "9fd34e8813dcda14b0373f4733112eba4a276b8c1267b4127ed66223760c5708",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24744,
+      "exposed_fibre_faces": 18160,
+      "file": "frame_074.png",
+      "sha256": "72246c0f9a3707b9c93cbd0a65fd3a73797731382e402078078c3fc7741f9e26",
+      "seconds": 3.3706900580000365
+    },
+    {
+      "index": 75,
+      "source_pose": "a66bb394c328ca16c670f47a5592490e44055ee1e40d12a43701c5d3ba19c5c5",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24748,
+      "exposed_fibre_faces": 18680,
+      "file": "frame_075.png",
+      "sha256": "b2f145140c74a48f3eb1a86eaa983182bdfdea9b7c77e2a8356f6c6c77c12d79",
+      "seconds": 3.0965260789962485
+    },
+    {
+      "index": 76,
+      "source_pose": "9094d891c0e7a9a3f6edd6113974fc7d1c8cbc72bfb426246cee913cb471559a",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24752,
+      "exposed_fibre_faces": 19040,
+      "file": "frame_076.png",
+      "sha256": "bebac6c74849451f89ef836bd7151aa77430f7cfe8d0fe838c343a40dde66d38",
+      "seconds": 1.9336982679960784
+    },
+    {
+      "index": 77,
+      "source_pose": "3216a844c1330bebf47025a6c5b1cd30907ecaf2c72312624d6555f830b4f120",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24756,
+      "exposed_fibre_faces": 19360,
+      "file": "frame_077.png",
+      "sha256": "20f6d5e38702c9ce15652e4d813064370ee8d35c6ca7be78483b2e2a022b7dd6",
+      "seconds": 2.0980472469964297
+    },
+    {
+      "index": 78,
+      "source_pose": "666f115f6f870b26fce279142a0a2cfc463551eb54db8e4d8b070cddcee323e2",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24756,
+      "exposed_fibre_faces": 19520,
+      "file": "frame_078.png",
+      "sha256": "203109750c24ca1f176be6aab4232b1427b0f16e6e105cd3c4074b1a44b364af",
+      "seconds": 5.47428311999829
+    },
+    {
+      "index": 79,
+      "source_pose": "45bf5f9da8c6e71b1f914b60d4705eeeb20737d60027d15a09da331e43837d90",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24760,
+      "exposed_fibre_faces": 19880,
+      "file": "frame_079.png",
+      "sha256": "81f1639a88b30038cf3ee07c4013c3f6e3c2259de9c797f2fbd3c9f1509e4283",
+      "seconds": 2.225368540006457
+    },
+    {
+      "index": 80,
+      "source_pose": "942162dbd403b6940599f2f120d0d6e782570d70b1984c697e421d88616cb9f3",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24764,
+      "exposed_fibre_faces": 20240,
+      "file": "frame_080.png",
+      "sha256": "c1a746828eb876059623c745c5b9eff0e279a4f5b6addade591195a7d2b12d7f",
+      "seconds": 1.686825119992136
+    },
+    {
+      "index": 81,
+      "source_pose": "2a16059b18ea823f45e5d5776cb8c569ff9f251d1df2d9d4802536c5898566ea",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24768,
+      "exposed_fibre_faces": 20320,
+      "file": "frame_081.png",
+      "sha256": "eca079790ff4a731d12f1e15de59f532fc68ffeb46559733c1ffcb80b7428f25",
+      "seconds": 1.8134247819980374
+    },
+    {
+      "index": 82,
+      "source_pose": "8e0d48185dd6ca799ad195c645e44e01744a527e4be86ab3cb8414897ba4a4a4",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24768,
+      "exposed_fibre_faces": 20640,
+      "file": "frame_082.png",
+      "sha256": "86b154fbe323e3d44366514e5d94ce11ea2c94feb47548da36c4933e4a390ed7",
+      "seconds": 2.515479673005757
+    },
+    {
+      "index": 83,
+      "source_pose": "7bef681b8116fc06a122fa5ddb74e9d183106fa3b087844d6b32a0e2f1664e0a",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24772,
+      "exposed_fibre_faces": 20920,
+      "file": "frame_083.png",
+      "sha256": "86037fb473709bfbb5a1c6fee0b21be4fa9ca894d9eef73ee5853199202de539",
+      "seconds": 3.09062040700519
+    },
+    {
+      "index": 84,
+      "source_pose": "188216a01e9c8bde02f15e6af6af162cd6b77c03a7d0c8d5be0b5694010a9056",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24776,
+      "exposed_fibre_faces": 21320,
+      "file": "frame_084.png",
+      "sha256": "d2f92c8fc8e65e5e46b5f807a19c5e06f3a731478671ac4887fa61af34931bb6",
+      "seconds": 3.4314343389996793
+    },
+    {
+      "index": 85,
+      "source_pose": "c1a3fa874608004745d40cff7f098b7c941b1571586c9b6313c7aadbccc7d760",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24780,
+      "exposed_fibre_faces": 21320,
+      "file": "frame_085.png",
+      "sha256": "a9da3541d43f9655dbb4b31a747864825e25a09d359dae82864f1649376147ca",
+      "seconds": 3.3069862260017544
+    },
+    {
+      "index": 86,
+      "source_pose": "7b8cd72efb8c3011179e443497aa1058ed80c51396be4614593ea957e2706779",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24780,
+      "exposed_fibre_faces": 21680,
+      "file": "frame_086.png",
+      "sha256": "4e7aecc733bcc8c3e1f758a6bda3ae667c2a589dc29d33b9b4ecc9cb0eafad01",
+      "seconds": 2.02565099200001
+    },
+    {
+      "index": 87,
+      "source_pose": "d40e846fcebb5dc404b0f38a964d6e70129b475ae189d000bcfeb9bd7b112bfe",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24784,
+      "exposed_fibre_faces": 22040,
+      "file": "frame_087.png",
+      "sha256": "bd7240905abb0ef4d071c3b07b4260dc3b880d8dba2cf51ea463902646e7186f",
+      "seconds": 2.7458745350013487
+    },
+    {
+      "index": 88,
+      "source_pose": "5dcdec6d685fbedcf7fb02199630b46c6d261f95d73a9f61250f06ac015d5705",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24788,
+      "exposed_fibre_faces": 22360,
+      "file": "frame_088.png",
+      "sha256": "ae26d6b139cfeda3ba52261edcae1ecff30f613c032c8b881393c04d435464e9",
+      "seconds": 1.7379704090126324
+    },
+    {
+      "index": 89,
+      "source_pose": "d9bba212df388cc112b1e3ce454faa8641711ba3ee8dde5a73de0c1b9d803dd1",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24788,
+      "exposed_fibre_faces": 22360,
+      "file": "frame_089.png",
+      "sha256": "da8bd96bab5f322f39711f5e7fba5502164081657c65dde6f79b355d3d9f6a43",
+      "seconds": 2.4119902470119996
+    },
+    {
+      "index": 90,
+      "source_pose": "63361e3506a6d6af5fbe8e7cfa65a518f198a101151598436776ecd5996467dd",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24792,
+      "exposed_fibre_faces": 22800,
+      "file": "frame_090.png",
+      "sha256": "d39394d8de7427f52ca1a05651ec2f25ffe74e84512229ceadc78cdc3b95b9ea",
+      "seconds": 3.226327273994684
+    },
+    {
+      "index": 91,
+      "source_pose": "2c32c0d6ce8e41b0cea6a95c9f055b7e256722034a25a4fd60bcecb07173b6a2",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24796,
+      "exposed_fibre_faces": 23080,
+      "file": "frame_091.png",
+      "sha256": "f98baab48e0336aef921f606478e1ef1b49dfe5da103a2138f60e0d5c15b0b94",
+      "seconds": 2.286491234001005
+    },
+    {
+      "index": 92,
+      "source_pose": "2fa8f16ece95ad48e81158bab4fc1843f27421db230fc834194bdc7561214de2",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24796,
+      "exposed_fibre_faces": 23480,
+      "file": "frame_092.png",
+      "sha256": "6df91e58e73571a6307933e5ca6e8bf899142b245c16c64ed079a1cc6d48dc26",
+      "seconds": 3.6892200430011144
+    },
+    {
+      "index": 93,
+      "source_pose": "b43c83fcd1192dc53cf94b4aeb861fb427b28bb35a6ee6080084be0a6beae613",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24796,
+      "exposed_fibre_faces": 23560,
+      "file": "frame_093.png",
+      "sha256": "2f9885cee91b24457d2f7542bf8d18b9eedbf3b898badc833e55740680610244",
+      "seconds": 2.1999778839963255
+    },
+    {
+      "index": 94,
+      "source_pose": "ff1d8a58732a5ba8809e205d9218ef682258905a308beeb17fa3fa6be5ce214d",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24080,
+      "file": "frame_094.png",
+      "sha256": "5c5cc38149e7523c9a2007740c7590845ba06ede13ade0b193ea10d3009dec19",
+      "seconds": 1.6792672620067606
+    },
+    {
+      "index": 95,
+      "source_pose": "7f5209aa3f50c6453312d31cf45c9a160e842b971612b32e62955f342fcf06f4",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24080,
+      "file": "frame_095.png",
+      "sha256": "1e25cb8b3b4626ea9b5fbe108c1fbf01544aee888bbe8f27f2c47747aff29c6e",
+      "seconds": 2.168197510007303
+    },
+    {
+      "index": 96,
+      "source_pose": "9fe7c4b430e2fcc1f1225f8e4b4bffe81f48f96eadaa0d3be25dca6154e17801",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24480,
+      "file": "frame_096.png",
+      "sha256": "8218ad63d24d018629fb5f5ef89d41b07125299097d559ff403f4ec200ca8382",
+      "seconds": 2.7461820019962033
+    },
+    {
+      "index": 97,
+      "source_pose": "17c590fc3fd075a488666c847c9bffa58aa20fd392096d218bd381b1403ae96c",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_097.png",
+      "sha256": "def507325daa007bd47932bc84fee97b36d625bea62cb2c86642023abb2a8fd6",
+      "seconds": 3.1136301759979688
+    },
+    {
+      "index": 98,
+      "source_pose": "67cc56c32e21d63c575f718149da7d6cab1482f3103c1406cf5cd28261adefd6",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_098.png",
+      "sha256": "3153bd6f3ed695a7a1fa652f4af6c33bf6fbf08f64aac882f94edf3d48dc4e0c",
+      "seconds": 2.271595616999548
+    },
+    {
+      "index": 99,
+      "source_pose": "4262ea74441bac47b5b4b70031802bcc462f979eb347d63d542d67611c6f50a0",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_099.png",
+      "sha256": "30fd3eea110a342f5d3753f4713a01ffa89e048bb66af476b49767e524464875",
+      "seconds": 3.82564132999687
+    },
+    {
+      "index": 100,
+      "source_pose": "a3f53b231ec244f35d68d029a8f03e068ee172732ca37187c029df8654c0f65f",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_100.png",
+      "sha256": "b00a9b096b2d562dc8c6079e854314a4a7a04125df701f684d29a5b4e105c8f1",
+      "seconds": 3.034147821002989
+    },
+    {
+      "index": 101,
+      "source_pose": "6356f71607f8b6fffc9938d8d77c5aa8b70915c8fac7042ee0157c2dde07ac0e",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_101.png",
+      "sha256": "bfdc8a39bc1f2e0cc081bb138e8cd12c1792b63ca30b8de8f9ef06ee32221bf6",
+      "seconds": 3.5109535989904543
+    },
+    {
+      "index": 102,
+      "source_pose": "3f70ca8cbbef510ccc220c32029c0a224d7245bdc9d2459c0d22dde84f7c7fa0",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_102.png",
+      "sha256": "86020ab60418ce3108ce9855dee2e687414b97832446f6a652d6d9a8c1ff0f6b",
+      "seconds": 2.341425953010912
+    },
+    {
+      "index": 103,
+      "source_pose": "81a499408317197e25d56fc54b3f4f78e2fac47969854562f2a18d9615b94019",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_103.png",
+      "sha256": "067dc0fb66a0dd447bb04b4a0cbc883be62698c642562d78f54ada5a9bd46d13",
+      "seconds": 3.6820228790020337
+    },
+    {
+      "index": 104,
+      "source_pose": "2427f72d18b2e7d4fc8de39f55ea466f9acdcce4b4ece872272e2c944cc14d6b",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_104.png",
+      "sha256": "8b405f4ccc5e1b0942d97881b4a5b9a32c93756e59f99b99e97358ab452798d9",
+      "seconds": 3.122302538002259
+    },
+    {
+      "index": 105,
+      "source_pose": "7fbdd0eaf91c86decefed82d978406eaa2a5b4f316bb6be8fa89bfc1e0814663",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_105.png",
+      "sha256": "32f2118dfb12a4f7bb5303cbfa4c1a8dc901351affaa5a89d6fc4d71318c7ff9",
+      "seconds": 3.4489288839977235
+    },
+    {
+      "index": 106,
+      "source_pose": "e0486c110fb728f57d9dd311eb9fcc67abd937012c3f1b277f06d579c54ff97f",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_106.png",
+      "sha256": "9c7c2c9fd8ace0ce2547206d6518bd2a682ab032371c7e4c5924c85a3ae0629d",
+      "seconds": 1.3851999879989307
+    },
+    {
+      "index": 107,
+      "source_pose": "94d6662fb6193139beea852ef80869cda70cd5b32285a294358da9660f7bc6ca",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_107.png",
+      "sha256": "4e50886242a08e83389ec852d5a402a3fa74b49d750addd9f8b567b105702803",
+      "seconds": 2.5092504799977178
+    },
+    {
+      "index": 108,
+      "source_pose": "652ff75c5d8e32859d76f3040308797e30900700050af536ea2326261d604768",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_108.png",
+      "sha256": "9dbb49a163e1768adcae4da62505264e84d86d1314d8510b056e3ddc2235d909",
+      "seconds": 1.8992269440059317
+    },
+    {
+      "index": 109,
+      "source_pose": "6879bc95ad334c2294c210eab323b3494ab2fc736ac6d4b5d4b7d8f0a1087e5c",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_109.png",
+      "sha256": "fdee099234ca672e12cea94451459bff37de000ebf404d39611313ebd4a4bd43",
+      "seconds": 1.1961984240042511
+    },
+    {
+      "index": 110,
+      "source_pose": "aaeb35ceba18993433a6e2457392ae9c52436a4a548ef56d7c3fe0a82a0ebf7c",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_110.png",
+      "sha256": "9086ddd4ed429482d1b610d507df93ed2ca1ef3fdd60d61ae9f63c6c12a56255",
+      "seconds": 1.790516459994251
+    },
+    {
+      "index": 111,
+      "source_pose": "8f7308c50fd2e8d34d41d77bdfc0910c320908373e553beeb82993ca1e988d64",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_111.png",
+      "sha256": "2ff7fa8923192e70947cb25acf76ec90f58ec139b9d57dc74a8b315ced0c6f42",
+      "seconds": 2.5821310410101432
+    },
+    {
+      "index": 112,
+      "source_pose": "fbbeee31b7380091c69d0e74b65886df2639d3869885e42fe3d4b6096efc7ddb",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_112.png",
+      "sha256": "84399137798ea375b03fb58c73f66814a38977e8ea3fbe955c34762fe5a0a636",
+      "seconds": 1.7819634780025808
+    },
+    {
+      "index": 113,
+      "source_pose": "cb3125bf6f7e2d9033d3fee7007efafe1430f64d59414b0e9dc64daf76d5307c",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_113.png",
+      "sha256": "8f53f44efde1f2878c4c130d1fb96ef4982f1e86401caa16159f9273236e9f12",
+      "seconds": 2.456318343000021
+    },
+    {
+      "index": 114,
+      "source_pose": "807071a0c2cf82e621053676bc9f9d5c833ccb6561f082f9c2495f494d27b92f",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_114.png",
+      "sha256": "0e34261b08130598579a99bd95ba87927068eff2c015c6ed7191fc2fae4f5561",
+      "seconds": 1.5452958499954548
+    },
+    {
+      "index": 115,
+      "source_pose": "76761790fc7a1efa8ab3e30b5dbeeca8b8b93a12c3fa5f73b93bfa034c8a61cd",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_115.png",
+      "sha256": "4bea4ccbbc7d527341af0c3ad03f39ffde4f798a8d09cdabd621149e29a9bc75",
+      "seconds": 1.8885821490111994
+    },
+    {
+      "index": 116,
+      "source_pose": "547afbdcfdabf40b0da3d91efeabf8310f344aa570e2d41c2c1afc4ca48598e9",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_116.png",
+      "sha256": "e907919b82ceda89c8a9362331dfc5737888e659e15fda3fcf529af4475eade8",
+      "seconds": 1.7854948099993635
+    },
+    {
+      "index": 117,
+      "source_pose": "cab4618315533fab3afdff5e9ae6cdf491c61d0fbdbf606c1a23df760208c4b4",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_117.png",
+      "sha256": "2000e1b101dd250debf0111a7be3d9dea06643c15132976de5d55fde1bc74ab7",
+      "seconds": 2.3855211100017186
+    },
+    {
+      "index": 118,
+      "source_pose": "348b4d015952e857eb7135a2b6ffa07d233ca7fc322bfc253de2108217258f25",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_118.png",
+      "sha256": "3a23f26fdc0034ddbdde0f5e66e8221ea386e12cfdc7c3582648ff468b4a6994",
+      "seconds": 1.8327579189935932
+    },
+    {
+      "index": 119,
+      "source_pose": "b1e502934b265584239c6fb0ec2b3d010165e25fbeb195a76037d2a63c1168a7",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_119.png",
+      "sha256": "a937fcb66da87ba4b3161ff230b54186e5b168609533f852172d2aec4f486985",
+      "seconds": 1.856055522992392
+    },
+    {
+      "index": 120,
+      "source_pose": "8e1e53d179ac4fa1f624a0b1e6ee6476e44c29cb88bbd0fb50389ca9c4f192e7",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_120.png",
+      "sha256": "00a987384bdb2b1e17cf79eb483a9e7d7d9abbb8ff7804c310be2b401eb25903",
+      "seconds": 1.7962246230017627
+    },
+    {
+      "index": 121,
+      "source_pose": "1d54937a4e87d244e0335c3d7ae6be40ff0ba5ee43ce21c02530fd120a67035c",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_121.png",
+      "sha256": "ebe9d4fb6ee0fa2652822b6b84464f36ab83a81ed75b8cda7001bb7a75595ee4",
+      "seconds": 1.845335478996276
+    },
+    {
+      "index": 122,
+      "source_pose": "fd6c00757d7f901cd78c4b53de965b658fd73a437bb6abe04e708427b15ff1b7",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_122.png",
+      "sha256": "10fda7c2cd41412997565cdaea501f20236012bd8dff837ef81bf8b774fa27b6",
+      "seconds": 1.5596076840010937
+    },
+    {
+      "index": 123,
+      "source_pose": "19ca3a277a13a8cc3eda9e7cfe4f437468f67b796267f0b526e7e67a3f53d02b",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_123.png",
+      "sha256": "466743284ab9ae8b57c52eb5e070fadde1772768698bd285a55edc36edf4332f",
+      "seconds": 1.3929340010072337
+    },
+    {
+      "index": 124,
+      "source_pose": "4cf9a5ef2ffe10aa3b85c19fffc2e4e3a7c18083ca44e28b6762740ebed29a73",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_124.png",
+      "sha256": "ae40f4e5ad7e1f6d55c76f21de5e49a1b61312b040af08fb675f9988da8a580c",
+      "seconds": 2.246628902008524
+    },
+    {
+      "index": 125,
+      "source_pose": "8d196d904d33894b27081043e28d905c7fd612c99c367c9f7b357a13a8b6a007",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_125.png",
+      "sha256": "2ffde24468f503bad7193de56b22bab926826f82faaab7e6c8f88cdccd4cee17",
+      "seconds": 1.7126064529875293
+    },
+    {
+      "index": 126,
+      "source_pose": "04e012f60ad3fcb18dbab4b1967bfe38d3a49a0450e9793ec8ae74622c49d725",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_126.png",
+      "sha256": "f8f5d6c459153e749ae75845e1cb1a4ee64afd7b564d2a2503b08df16c194f23",
+      "seconds": 1.495691165997414
+    },
+    {
+      "index": 127,
+      "source_pose": "8af677b117f6bfeb8e0897f2fda0461d90a7c151db98f014ef1891e8f77ae5a3",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_127.png",
+      "sha256": "1647b116cf3f3eac0f32b44cf5ad4efb013d35ad3afc873504917466101fa88f",
+      "seconds": 1.7807904439978302
+    },
+    {
+      "index": 128,
+      "source_pose": "6f68403cbb990a06434d172d30c4b9470fc8bcbf1c5057605c3ab3d9d6029bb9",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_128.png",
+      "sha256": "78c45548b4b94a7aa7e816370dc19a83acd2c1d0a541dfe39b8b45752171aeaa",
+      "seconds": 2.0798209100030363
+    },
+    {
+      "index": 129,
+      "source_pose": "9ec8a3a9256aa5efa24d166da381a58563e67619275483c3fe2cf6485307c6fc",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_129.png",
+      "sha256": "a9c94211cb95f6592123de5d4b5a59632752294516c72dbb84f785f82af5c342",
+      "seconds": 2.153697749003186
+    },
+    {
+      "index": 130,
+      "source_pose": "8c12ebdc69a3a67d10e865ac5ea27a3117aa9c32acbb8777af0e587c577f8830",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_130.png",
+      "sha256": "c4b08ae0f7870a941c6739a3d422c8683b80a214eb80eab1c210a6dd1c4b4eb8",
+      "seconds": 3.1359600739961024
+    },
+    {
+      "index": 131,
+      "source_pose": "10a09e0e1ce7afc4ed11870cc253f652641b2e3cd7d4ba53d3b42243189cd101",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_131.png",
+      "sha256": "33ddcd7430665af12db8a984623df6cf77425e5f433b95ae70c35fb5e0686873",
+      "seconds": 2.083338439988438
+    },
+    {
+      "index": 132,
+      "source_pose": "a3b11805bcf73baa683882b9e9b43cf02a3ece658e3829246e9f114876c638b8",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_132.png",
+      "sha256": "c4487dd28e03d23f01bd65e7f5d6753ca609209e40fb7eec878f4594634d6ee1",
+      "seconds": 1.3235384409927065
+    },
+    {
+      "index": 133,
+      "source_pose": "1b21037864a500eebf49ef60a796f9f106c3bf69a23dd795f6f99f859f63f3e5",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_133.png",
+      "sha256": "51066aeec70a4caf243a64b0184c1cfe81784beb4728b8884e9fde5d4770acfc",
+      "seconds": 1.8034805479983333
+    },
+    {
+      "index": 134,
+      "source_pose": "5c12b67ae9879a01fd876b6c40411aab9ea04e6b7ef6ae4afb0f29dc64909eeb",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_134.png",
+      "sha256": "7fa6dba0acae94a6f68f1aea43378f9cba65946a8f02e495fca333b874c8b6f8",
+      "seconds": 2.0390954309987137
+    },
+    {
+      "index": 135,
+      "source_pose": "1a6ed0951792805070c4e6e20b363464b14c49050c7d4a5f02749830afb8b994",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_135.png",
+      "sha256": "48c8dad437c9fde06d820c79a7d152ed55080f370dfa8ea31cbff75cfe8a43c6",
+      "seconds": 3.2075264129962306
+    },
+    {
+      "index": 136,
+      "source_pose": "13e8d5e8e6f32e89ef805ac5a29f0cfc9ae34a5ad0ab0cf5caaac77e2e9365f1",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_136.png",
+      "sha256": "cf3e5d6a92cbed8c0ecb2cdeb3d4540531ffef34f0c120ee0310c72889b70119",
+      "seconds": 3.4268575410096673
+    },
+    {
+      "index": 137,
+      "source_pose": "ea4a8c3c375d10c46f21ecbb3f5db960de32aa32dd75a9b80c7cacba42ba0bf6",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_137.png",
+      "sha256": "ba2d5a10ee22a5c47c444995f845694b034e4f87abf8acffbfb11a3de55032ff",
+      "seconds": 1.7359195480094058
+    },
+    {
+      "index": 138,
+      "source_pose": "5a06307b39922b60f28c5e93f9b4b169d877425d3dc083a587c323041fcbc63d",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_138.png",
+      "sha256": "e4d860ed3b89952d80579c260cbe7cf15b7e57d3c924cf0ee5713b5c9f6e9a15",
+      "seconds": 2.3130458280065795
+    },
+    {
+      "index": 139,
+      "source_pose": "100aadfe05b102802338acd5e289c02e2c4e18f7b9de618c8419ac44e70e45c4",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_139.png",
+      "sha256": "720b862be7bba5c74d8df0f8d586284bb2bfa37e27fba9af882674b814103e40",
+      "seconds": 2.110762178999721
+    },
+    {
+      "index": 140,
+      "source_pose": "e41c2b18887f0cb85466f21e7a29ae768f8c5f59cb9317f54e63d4fb7b729d36",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_140.png",
+      "sha256": "7cfd4f6afa494c5243ba545dbdc8137219f60479ef8b6680aa319277ecf89d30",
+      "seconds": 1.7583699509996222
+    },
+    {
+      "index": 141,
+      "source_pose": "6eaa479e11b3db6932fa270896c810bb95ba9421f777bf9977f5aa5adbc00c01",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_141.png",
+      "sha256": "1faaa51c991f81f079f9af1b5658392afe1f8ffec26ee10b4b4e37348fd49e2f",
+      "seconds": 1.6864684049942298
+    },
+    {
+      "index": 142,
+      "source_pose": "2f0655354d2cff1c7bd42d503f27dbce8dedb24850ded7b77e4cae951967989c",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_142.png",
+      "sha256": "d3dc7aaeb014238cd1ddc0b585cc40c1dce1a6974393a93b2cf798d90af03a46",
+      "seconds": 1.8974258069938514
+    },
+    {
+      "index": 143,
+      "source_pose": "b55f651743195931b5b33741ea826d7f30da9631aa9e72b94c70916a84257b8f",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_143.png",
+      "sha256": "57371fda21639b9298354606bdf8ec48983f0cf659ac355be6d12b5916361734",
+      "seconds": 1.7029036190069746
+    }
+  ],
+  "resolution": [
+    320,
+    360
+  ],
+  "samples": 6,
+  "cpu_threads": 4,
+  "denoise": false,
+  "wall_seconds": 265.18699854199076,
+  "material": "authored natural undyed oat-gray heavy wool analog; not historical photometry; actual same 0.09m world-Z shell + stable fray",
+  "preview_support": true,
+  "camera": "42deg vertical FOV fixed view full; neutral background compositor and actual shadow-catcher floor, no historic architecture",
+  "scope": "actual provided positions only; no physics claim, no new geometry motion"
+}

@@ -1,0 +1,12 @@
+# V16 natural-grey cloth look: complete comparison preview (HOLD)
+
+This is a renderer-only alternate appearance for the exact V4 144-pose authored tear and independent late rebound. All 144 per-frame pose hashes agree with the red V4 source; same shell, staple fibres, UVs, camera, lighting, stage, resolution and sampling. No geometry or material-mechanics improvement, no historical dye or wool specification. The red V4 reference, source and 144-frame GLB geometry package remain unchanged; its exported material is not the alternate V16 render shader.
+
+- [Actual silent 6-second V16 MP4](render-visual/actual-v16-undyed-stage-v3-preview-144/curtain-v16-undyed-6s-preview.mp4), SHA-256 `f459d9b80fd3e879fa69266f6345e1f68ebf95850edb4d0bea491a5cf98f8740`, 226,737 bytes.
+- [Decoded contact sheet](render-visual/actual-v16-undyed-stage-v3-preview-144/decoded-contact-sheet.png)
+- [144-frame render receipt](render-visual/actual-v16-undyed-stage-v3-preview-144/evidence.json), [verified frame manifest](render-visual/actual-v16-undyed-stage-v3-preview-144/verified-frame-manifest.json), [FFprobe](render-visual/actual-v16-undyed-stage-v3-preview-144/ffprobe.json)
+- [Exact renderer](render-visual/render_heavy_v16_undyed.py), SHA-256 `d78cd35fa4b34963e2d979205ef170bbcc072d023ebe8fcdc1d33a95fede7dee`.
+- Source V4 poses SHA-256 `f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32` (raw poses retained privately; this branch documents the research, not a complete distribution).
+- 320×360, 6 samples/pixel, CPU4, elapsed render 265.187 s, 24 fps, 144 displayed frames, 6.000s. No audio. Raw frames and pose hashes all unique; H.264 has 142 unique decoded pictures due to subpixel near-static early frames 5–7. All 144 display timestamps are correct.
+
+Independent direct sequential decode assessment: V16 reads more like a soft textile than the previous rust/leather appearance; fold shape, local tear-tip Y crease and late asymmetric rebound remain legible, with no obvious visual pop/new hole/contact artifact. Remaining worst issues: (1) smooth felt/paper-like texture and long broad vertical bands, (2) frayed fibres barely readable at full-shot resolution, (3) muted foreground/background contrast and limited natural weight/deformation. Relative visual score approximately 6.8/10 versus red V4 6.5/10; the 7/10 twice acceptance criterion is **not reached**. No general thick-shell collision, continuous penetration-free proof, dynamics or commercially completed curtain claim.
