@@ -1,0 +1,4763 @@
+{
+  "source_sha256": "d3668848de5ab4dca773a6ec57398ac62b45ad8e2f8e8730ebae08c0bab4bf3a",
+  "view_source_sha256": "60598d4c537401b657ce2c15ce90ac5db97b98aa3c82c4628cf586d15237621e",
+  "source_v2_evidence_sha256": "dbdd62edec949a93dab63630ed2d94624deb6e048c6789261895e8a0cf64a057",
+  "moving_heading": false,
+  "post_release_view": true,
+  "final_internal_tick": 864,
+  "invalid": null,
+  "time_s": {
+    "audit_transform": 11.033388031937648,
+    "mesh": 5.243843754986301,
+    "topology": 13.214140108022548,
+    "obj": 14.750921549013583,
+    "glb": 0.47575459504150786,
+    "file_write": 1.3778722599818138,
+    "render": 17.600580590005848,
+    "png": 0.6056158339924878
+  },
+  "wall_s": 66.15486320399941,
+  "maxrss_KiB": 474208,
+  "material_hash": "3d43553bcb32b5005c6141be33a57cede09709936b6859bc129d2d5cc9a06151",
+  "initial_material_hash": "3d43553bcb32b5005c6141be33a57cede09709936b6859bc129d2d5cc9a06151",
+  "status": "GEOMETRIC/MATERIAL RESEARCH PASS; ART/PHYSICS HOLD; POST-CUT AUTHORING",
+  "inherited_release_instant_source_bytes_unchanged": true,
+  "tick_count": 865,
+  "frame_count": 144,
+  "material_hold_ticks": [],
+  "events": [
+    {
+      "tick": 72,
+      "weld_id": 0,
+      "before_motion_sha256": "3457f70a76c7c31804dbf70ce0b60421cf841f53fcb025cd796153edaac70d99",
+      "after_motion_sha256": "3457f70a76c7c31804dbf70ce0b60421cf841f53fcb025cd796153edaac70d99",
+      "node_pair": [
+        20,
+        1029
+      ]
+    },
+    {
+      "tick": 84,
+      "weld_id": 1,
+      "before_motion_sha256": "7b9b39aee499587b8668337b31e1d9aec8bf9f35d4c453c192a1baaf6f1d119a",
+      "after_motion_sha256": "7b9b39aee499587b8668337b31e1d9aec8bf9f35d4c453c192a1baaf6f1d119a",
+      "node_pair": [
+        41,
+        1050
+      ]
+    },
+    {
+      "tick": 96,
+      "weld_id": 2,
+      "before_motion_sha256": "d2e0239debcf24bb66d23a74e61ad1207bcb4e240f49195d9ec9d8113bcec7a4",
+      "after_motion_sha256": "d2e0239debcf24bb66d23a74e61ad1207bcb4e240f49195d9ec9d8113bcec7a4",
+      "node_pair": [
+        62,
+        1071
+      ]
+    },
+    {
+      "tick": 108,
+      "weld_id": 3,
+      "before_motion_sha256": "d202b022a1d8c38c9682f63204009e503c32561f55fc0ed221bc88096c20cfa8",
+      "after_motion_sha256": "d202b022a1d8c38c9682f63204009e503c32561f55fc0ed221bc88096c20cfa8",
+      "node_pair": [
+        83,
+        1092
+      ]
+    },
+    {
+      "tick": 120,
+      "weld_id": 4,
+      "before_motion_sha256": "3a3dd7dce604d2611ee4d55357d98b8ad4ba41b86760018d7cda088bc6d5bcbd",
+      "after_motion_sha256": "3a3dd7dce604d2611ee4d55357d98b8ad4ba41b86760018d7cda088bc6d5bcbd",
+      "node_pair": [
+        104,
+        1113
+      ]
+    },
+    {
+      "tick": 132,
+      "weld_id": 5,
+      "before_motion_sha256": "82b4f940c11212132156646a2108b65ab41961ac5e46eeb2f3dc7350c75ef0c1",
+      "after_motion_sha256": "82b4f940c11212132156646a2108b65ab41961ac5e46eeb2f3dc7350c75ef0c1",
+      "node_pair": [
+        125,
+        1134
+      ]
+    },
+    {
+      "tick": 144,
+      "weld_id": 6,
+      "before_motion_sha256": "aea572928c23aa0e68e090e6d53799853e4b778447892e139c79479d80b044b6",
+      "after_motion_sha256": "aea572928c23aa0e68e090e6d53799853e4b778447892e139c79479d80b044b6",
+      "node_pair": [
+        146,
+        1155
+      ]
+    },
+    {
+      "tick": 156,
+      "weld_id": 7,
+      "before_motion_sha256": "6db79db72a763b999277c0e1b6f491b717179d5a804a73e03b874a6eca9fe9da",
+      "after_motion_sha256": "6db79db72a763b999277c0e1b6f491b717179d5a804a73e03b874a6eca9fe9da",
+      "node_pair": [
+        167,
+        1176
+      ]
+    },
+    {
+      "tick": 168,
+      "weld_id": 8,
+      "before_motion_sha256": "7dfa6e45589b9e434697c2a049035b943769f9331e54dbb913c7418e11ae07b2",
+      "after_motion_sha256": "7dfa6e45589b9e434697c2a049035b943769f9331e54dbb913c7418e11ae07b2",
+      "node_pair": [
+        188,
+        1197
+      ]
+    },
+    {
+      "tick": 180,
+      "weld_id": 9,
+      "before_motion_sha256": "22fd73335ff499bcbb65925c620d6c3c413e1cbc5fbd112acbd5e5d2023ae27e",
+      "after_motion_sha256": "22fd73335ff499bcbb65925c620d6c3c413e1cbc5fbd112acbd5e5d2023ae27e",
+      "node_pair": [
+        209,
+        1218
+      ]
+    },
+    {
+      "tick": 192,
+      "weld_id": 10,
+      "before_motion_sha256": "6fa171cb40c348b87a73bfed95d35d6d151b1be1d99c84adc1117f9192a088aa",
+      "after_motion_sha256": "6fa171cb40c348b87a73bfed95d35d6d151b1be1d99c84adc1117f9192a088aa",
+      "node_pair": [
+        230,
+        1239
+      ]
+    },
+    {
+      "tick": 204,
+      "weld_id": 11,
+      "before_motion_sha256": "c6f4926759303affaf7028fd2a8d277612ef43ea10cc32a3db674f754904fe7e",
+      "after_motion_sha256": "c6f4926759303affaf7028fd2a8d277612ef43ea10cc32a3db674f754904fe7e",
+      "node_pair": [
+        251,
+        1260
+      ]
+    },
+    {
+      "tick": 216,
+      "weld_id": 12,
+      "before_motion_sha256": "48bded36e842ef8d77b580102849df970807b44d96250460ba37f42459b7df27",
+      "after_motion_sha256": "48bded36e842ef8d77b580102849df970807b44d96250460ba37f42459b7df27",
+      "node_pair": [
+        272,
+        1281
+      ]
+    },
+    {
+      "tick": 228,
+      "weld_id": 13,
+      "before_motion_sha256": "a32da8e849002d0c87c49f40412a7e10fe48ea8610ecd9b992f552a6984622fe",
+      "after_motion_sha256": "a32da8e849002d0c87c49f40412a7e10fe48ea8610ecd9b992f552a6984622fe",
+      "node_pair": [
+        293,
+        1302
+      ]
+    },
+    {
+      "tick": 240,
+      "weld_id": 14,
+      "before_motion_sha256": "536251d7821ff6cf0699edae51bda4738d87eed622b6059150ca461bf896071e",
+      "after_motion_sha256": "536251d7821ff6cf0699edae51bda4738d87eed622b6059150ca461bf896071e",
+      "node_pair": [
+        314,
+        1323
+      ]
+    },
+    {
+      "tick": 252,
+      "weld_id": 15,
+      "before_motion_sha256": "4e23495915ca6381abe7a736c9554e46170bc1a46b32bcb97ca8b8e32407e4e9",
+      "after_motion_sha256": "4e23495915ca6381abe7a736c9554e46170bc1a46b32bcb97ca8b8e32407e4e9",
+      "node_pair": [
+        335,
+        1344
+      ]
+    },
+    {
+      "tick": 264,
+      "weld_id": 16,
+      "before_motion_sha256": "6fc7e329abd3c879ce80dc2d93efde93e992f5a8700f6ec79212eaa4036699cb",
+      "after_motion_sha256": "6fc7e329abd3c879ce80dc2d93efde93e992f5a8700f6ec79212eaa4036699cb",
+      "node_pair": [
+        356,
+        1365
+      ]
+    },
+    {
+      "tick": 276,
+      "weld_id": 17,
+      "before_motion_sha256": "87650919655abb3a323ccdd7093178195093d0c640854dc318e390d5fb55e586",
+      "after_motion_sha256": "87650919655abb3a323ccdd7093178195093d0c640854dc318e390d5fb55e586",
+      "node_pair": [
+        377,
+        1386
+      ]
+    },
+    {
+      "tick": 288,
+      "weld_id": 18,
+      "before_motion_sha256": "319f4fb9c55b07c81218bb493dd612a56616a0d4b31a9b6d730febe4ba09a234",
+      "after_motion_sha256": "319f4fb9c55b07c81218bb493dd612a56616a0d4b31a9b6d730febe4ba09a234",
+      "node_pair": [
+        398,
+        1407
+      ]
+    },
+    {
+      "tick": 300,
+      "weld_id": 19,
+      "before_motion_sha256": "63895f4e708b4aa10d25c9988105ca2a6489ac6a028667d7a003026cd24bfe53",
+      "after_motion_sha256": "63895f4e708b4aa10d25c9988105ca2a6489ac6a028667d7a003026cd24bfe53",
+      "node_pair": [
+        419,
+        1428
+      ]
+    },
+    {
+      "tick": 312,
+      "weld_id": 20,
+      "before_motion_sha256": "05bbf2a4e8de513180c6509770a1b39556232e8b303204926f8bb0d6b00da1ed",
+      "after_motion_sha256": "05bbf2a4e8de513180c6509770a1b39556232e8b303204926f8bb0d6b00da1ed",
+      "node_pair": [
+        440,
+        1449
+      ]
+    },
+    {
+      "tick": 324,
+      "weld_id": 21,
+      "before_motion_sha256": "a0e62f37c1e7e249eece113998659bebce765342f48ee68edc837e91a1ed54be",
+      "after_motion_sha256": "a0e62f37c1e7e249eece113998659bebce765342f48ee68edc837e91a1ed54be",
+      "node_pair": [
+        461,
+        1470
+      ]
+    },
+    {
+      "tick": 336,
+      "weld_id": 22,
+      "before_motion_sha256": "cf5947349e9430aa06c681b176a28e516404e60460d8fa6f717822453abfc319",
+      "after_motion_sha256": "cf5947349e9430aa06c681b176a28e516404e60460d8fa6f717822453abfc319",
+      "node_pair": [
+        482,
+        1491
+      ]
+    },
+    {
+      "tick": 348,
+      "weld_id": 23,
+      "before_motion_sha256": "a8bc4a87f035e5280e604f9d7615fe75d2f5f407075f6a121e603c56255d3fcd",
+      "after_motion_sha256": "a8bc4a87f035e5280e604f9d7615fe75d2f5f407075f6a121e603c56255d3fcd",
+      "node_pair": [
+        503,
+        1512
+      ]
+    },
+    {
+      "tick": 360,
+      "weld_id": 24,
+      "before_motion_sha256": "744410d0cb264204dee1e155a6a4ac85af2797bc15741f2621c36f2f07a343b1",
+      "after_motion_sha256": "744410d0cb264204dee1e155a6a4ac85af2797bc15741f2621c36f2f07a343b1",
+      "node_pair": [
+        524,
+        1533
+      ]
+    },
+    {
+      "tick": 372,
+      "weld_id": 25,
+      "before_motion_sha256": "6d7aad8422520440c9579532c0d877159082df222814b1ec4684ef7cb8551e4e",
+      "after_motion_sha256": "6d7aad8422520440c9579532c0d877159082df222814b1ec4684ef7cb8551e4e",
+      "node_pair": [
+        545,
+        1554
+      ]
+    },
+    {
+      "tick": 384,
+      "weld_id": 26,
+      "before_motion_sha256": "b3be3e09801d5ca6abe518f19618265edc3a7cfe4a4695624b6d38ba59ca6cc5",
+      "after_motion_sha256": "b3be3e09801d5ca6abe518f19618265edc3a7cfe4a4695624b6d38ba59ca6cc5",
+      "node_pair": [
+        566,
+        1575
+      ]
+    },
+    {
+      "tick": 396,
+      "weld_id": 27,
+      "before_motion_sha256": "a26768a201951389b87718bf3ab5f0a3f07640b67b75ed326db2a49a8723a132",
+      "after_motion_sha256": "a26768a201951389b87718bf3ab5f0a3f07640b67b75ed326db2a49a8723a132",
+      "node_pair": [
+        587,
+        1596
+      ]
+    },
+    {
+      "tick": 408,
+      "weld_id": 28,
+      "before_motion_sha256": "c0125945095fb5919528c896f589f2ae9de02f92d3af8a82717c0af2d585110f",
+      "after_motion_sha256": "c0125945095fb5919528c896f589f2ae9de02f92d3af8a82717c0af2d585110f",
+      "node_pair": [
+        608,
+        1617
+      ]
+    },
+    {
+      "tick": 420,
+      "weld_id": 29,
+      "before_motion_sha256": "3fb7d41ea5134dac305a249f966421c3715302d1b3c0b5e1a9a21334f4f250e9",
+      "after_motion_sha256": "3fb7d41ea5134dac305a249f966421c3715302d1b3c0b5e1a9a21334f4f250e9",
+      "node_pair": [
+        629,
+        1638
+      ]
+    },
+    {
+      "tick": 432,
+      "weld_id": 30,
+      "before_motion_sha256": "5b82884579796fe644104811b086221703d73f0744c2fb7d46ec55dfadbe53c2",
+      "after_motion_sha256": "5b82884579796fe644104811b086221703d73f0744c2fb7d46ec55dfadbe53c2",
+      "node_pair": [
+        650,
+        1659
+      ]
+    },
+    {
+      "tick": 444,
+      "weld_id": 31,
+      "before_motion_sha256": "a73d3654cf7ea1dce2f3d8fab65912b3d8273a515f7c93525f99d2816b94a27b",
+      "after_motion_sha256": "a73d3654cf7ea1dce2f3d8fab65912b3d8273a515f7c93525f99d2816b94a27b",
+      "node_pair": [
+        671,
+        1680
+      ]
+    },
+    {
+      "tick": 456,
+      "weld_id": 32,
+      "before_motion_sha256": "f13c2362a084fa4455961d9ee2b55988a7937b5f7be458d1719034f129e21cb4",
+      "after_motion_sha256": "f13c2362a084fa4455961d9ee2b55988a7937b5f7be458d1719034f129e21cb4",
+      "node_pair": [
+        692,
+        1701
+      ]
+    },
+    {
+      "tick": 468,
+      "weld_id": 33,
+      "before_motion_sha256": "c751585204165f3c5a59a40511647b2a43bb20734258ff847aa25f4cee489ef8",
+      "after_motion_sha256": "c751585204165f3c5a59a40511647b2a43bb20734258ff847aa25f4cee489ef8",
+      "node_pair": [
+        713,
+        1722
+      ]
+    },
+    {
+      "tick": 480,
+      "weld_id": 34,
+      "before_motion_sha256": "59648eac0a37748ab781b72e67ba33038a61fe2b2c1bd90261b4c86ed473be4d",
+      "after_motion_sha256": "59648eac0a37748ab781b72e67ba33038a61fe2b2c1bd90261b4c86ed473be4d",
+      "node_pair": [
+        734,
+        1743
+      ]
+    },
+    {
+      "tick": 492,
+      "weld_id": 35,
+      "before_motion_sha256": "c0f3ca233ef8d939a32fde764f12bd27d5be5158fe3833a4278c86d290a18dc6",
+      "after_motion_sha256": "c0f3ca233ef8d939a32fde764f12bd27d5be5158fe3833a4278c86d290a18dc6",
+      "node_pair": [
+        755,
+        1764
+      ]
+    },
+    {
+      "tick": 504,
+      "weld_id": 36,
+      "before_motion_sha256": "6dac1f015412e38ad2bda48bfd782095c1a76b350975c1a4b61454365d558495",
+      "after_motion_sha256": "6dac1f015412e38ad2bda48bfd782095c1a76b350975c1a4b61454365d558495",
+      "node_pair": [
+        776,
+        1785
+      ]
+    },
+    {
+      "tick": 516,
+      "weld_id": 37,
+      "before_motion_sha256": "82661f3532b2e6410ab5ea0c7eda4dd4e87962f2cfdb0b643b22b78d9bf9d317",
+      "after_motion_sha256": "82661f3532b2e6410ab5ea0c7eda4dd4e87962f2cfdb0b643b22b78d9bf9d317",
+      "node_pair": [
+        797,
+        1806
+      ]
+    },
+    {
+      "tick": 528,
+      "weld_id": 38,
+      "before_motion_sha256": "0e70a8c5f9b90431255f455fa0cad0abeab5d06589f82562ddb78dd40680bbf4",
+      "after_motion_sha256": "0e70a8c5f9b90431255f455fa0cad0abeab5d06589f82562ddb78dd40680bbf4",
+      "node_pair": [
+        818,
+        1827
+      ]
+    },
+    {
+      "tick": 540,
+      "weld_id": 39,
+      "before_motion_sha256": "b6984c8a7d1ea4e2b6f6b296d345413c29d7fca86a2994ee69da7e6e30b81db7",
+      "after_motion_sha256": "b6984c8a7d1ea4e2b6f6b296d345413c29d7fca86a2994ee69da7e6e30b81db7",
+      "node_pair": [
+        839,
+        1848
+      ]
+    },
+    {
+      "tick": 552,
+      "weld_id": 40,
+      "before_motion_sha256": "419c15f0a8e9a367401bab0814246b7d593b7d3c35786ee499936a2b78a67a54",
+      "after_motion_sha256": "419c15f0a8e9a367401bab0814246b7d593b7d3c35786ee499936a2b78a67a54",
+      "node_pair": [
+        860,
+        1869
+      ]
+    },
+    {
+      "tick": 564,
+      "weld_id": 41,
+      "before_motion_sha256": "fc975fb5051705e926c6bdcc2a0a09cc321b11c06a1438fb0afc5c015cd93eb9",
+      "after_motion_sha256": "fc975fb5051705e926c6bdcc2a0a09cc321b11c06a1438fb0afc5c015cd93eb9",
+      "node_pair": [
+        881,
+        1890
+      ]
+    },
+    {
+      "tick": 576,
+      "weld_id": 42,
+      "before_motion_sha256": "28d0bdee8a3368a591e8114f516276363ae8a210db16e9bf832b9b35afc24a62",
+      "after_motion_sha256": "28d0bdee8a3368a591e8114f516276363ae8a210db16e9bf832b9b35afc24a62",
+      "node_pair": [
+        902,
+        1911
+      ]
+    },
+    {
+      "tick": 588,
+      "weld_id": 43,
+      "before_motion_sha256": "b6020e11e82eec95200d3c42590b581efc0c5615c8172e63ca46a4a0377d78cd",
+      "after_motion_sha256": "b6020e11e82eec95200d3c42590b581efc0c5615c8172e63ca46a4a0377d78cd",
+      "node_pair": [
+        923,
+        1932
+      ]
+    },
+    {
+      "tick": 600,
+      "weld_id": 44,
+      "before_motion_sha256": "8a638e5fa8e731dc1ae049ffb2cebdc7de435f2932e5bc52df7c97a2cecd48cc",
+      "after_motion_sha256": "8a638e5fa8e731dc1ae049ffb2cebdc7de435f2932e5bc52df7c97a2cecd48cc",
+      "node_pair": [
+        944,
+        1953
+      ]
+    },
+    {
+      "tick": 612,
+      "weld_id": 45,
+      "before_motion_sha256": "10e7d0b320772cef2d38ff094bf5aa22b89779cc421692fa5280e12bd7202690",
+      "after_motion_sha256": "10e7d0b320772cef2d38ff094bf5aa22b89779cc421692fa5280e12bd7202690",
+      "node_pair": [
+        965,
+        1974
+      ]
+    },
+    {
+      "tick": 624,
+      "weld_id": 46,
+      "before_motion_sha256": "83b353304d2c02194dbd11f02f2fd2963d546617fd6d6f4e25cdad9d4fdd65c2",
+      "after_motion_sha256": "83b353304d2c02194dbd11f02f2fd2963d546617fd6d6f4e25cdad9d4fdd65c2",
+      "node_pair": [
+        986,
+        1995
+      ]
+    },
+    {
+      "tick": 648,
+      "weld_id": 47,
+      "before_motion_sha256": "70d0771f1cb0fceda3923355d9e8f4fa443db293a9826e3a5943e00242cb3307",
+      "after_motion_sha256": "70d0771f1cb0fceda3923355d9e8f4fa443db293a9826e3a5943e00242cb3307",
+      "node_pair": [
+        1007,
+        2016
+      ]
+    },
+    {
+      "tick": 648,
+      "weld_id": 48,
+      "before_motion_sha256": "70d0771f1cb0fceda3923355d9e8f4fa443db293a9826e3a5943e00242cb3307",
+      "after_motion_sha256": "70d0771f1cb0fceda3923355d9e8f4fa443db293a9826e3a5943e00242cb3307",
+      "node_pair": [
+        1028,
+        2037
+      ]
+    }
+  ],
+  "release_groups": [
+    {
+      "tick": 72,
+      "ids": [
+        0
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 84,
+      "ids": [
+        1
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 96,
+      "ids": [
+        2
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 108,
+      "ids": [
+        3
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 120,
+      "ids": [
+        4
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 132,
+      "ids": [
+        5
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 144,
+      "ids": [
+        6
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 156,
+      "ids": [
+        7
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 168,
+      "ids": [
+        8
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 180,
+      "ids": [
+        9
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 192,
+      "ids": [
+        10
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 204,
+      "ids": [
+        11
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 216,
+      "ids": [
+        12
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 228,
+      "ids": [
+        13
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 240,
+      "ids": [
+        14
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 252,
+      "ids": [
+        15
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 264,
+      "ids": [
+        16
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 276,
+      "ids": [
+        17
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 288,
+      "ids": [
+        18
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 300,
+      "ids": [
+        19
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 312,
+      "ids": [
+        20
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 324,
+      "ids": [
+        21
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 336,
+      "ids": [
+        22
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 348,
+      "ids": [
+        23
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 360,
+      "ids": [
+        24
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 372,
+      "ids": [
+        25
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 384,
+      "ids": [
+        26
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 396,
+      "ids": [
+        27
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 408,
+      "ids": [
+        28
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 420,
+      "ids": [
+        29
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 432,
+      "ids": [
+        30
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 444,
+      "ids": [
+        31
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 456,
+      "ids": [
+        32
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 468,
+      "ids": [
+        33
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 480,
+      "ids": [
+        34
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 492,
+      "ids": [
+        35
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 504,
+      "ids": [
+        36
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 516,
+      "ids": [
+        37
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 528,
+      "ids": [
+        38
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 540,
+      "ids": [
+        39
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 552,
+      "ids": [
+        40
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 564,
+      "ids": [
+        41
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 576,
+      "ids": [
+        42
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 588,
+      "ids": [
+        43
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 600,
+      "ids": [
+        44
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 612,
+      "ids": [
+        45
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 624,
+      "ids": [
+        46
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    },
+    {
+      "tick": 648,
+      "ids": [
+        47,
+        48
+      ],
+      "before_after_pos_exact": true,
+      "before_after_vel_exact": true
+    }
+  ],
+  "max_release_gap_m": {
+    "min": 0,
+    "min_tick": 0,
+    "max": 1.5153191805384294,
+    "max_tick": 864
+  },
+  "material_chord_edge_min_bound": {
+    "min": 0.9901044161191328,
+    "min_tick": 22,
+    "max": 0.9999999999999983,
+    "max_tick": 0
+  },
+  "material_chord_edge_max_bound": {
+    "min": 1.000000000000001,
+    "min_tick": 0,
+    "max": 1.0070089614514999,
+    "max_tick": 22
+  },
+  "material_chord_face_min_bound": {
+    "min": 0.9927699384278356,
+    "min_tick": 22,
+    "max": 0.9999999999999981,
+    "max_tick": 0
+  },
+  "material_chord_face_max_bound": {
+    "min": 1.0000000000000009,
+    "min_tick": 0,
+    "max": 1.007490896945102,
+    "max_tick": 22
+  },
+  "total_area_ratio": {
+    "min": 0.9998966748311041,
+    "min_tick": 31,
+    "max": 1.000021761283701,
+    "max_tick": 10
+  },
+  "min_row_dx_m": {
+    "min": 0.14215481536504493,
+    "min_tick": 101,
+    "max": 0.14731108230900603,
+    "max_tick": 0
+  },
+  "min_row_dy_m": {
+    "min": 0.3749999950802092,
+    "min_tick": 1,
+    "max": 0.37505644938021376,
+    "max_tick": 26
+  },
+  "normal_thickness_min_m": {
+    "min": 0.047391804957486836,
+    "min_tick": 101,
+    "max": 0.049103694103002006,
+    "max_tick": 0
+  },
+  "max_step_m": {
+    "min": 0,
+    "min_tick": 0,
+    "max": 0.005222678547117394,
+    "max_tick": 757
+  },
+  "shift_each_m": {
+    "min": 0,
+    "min_tick": 0,
+    "max": 0.75,
+    "max_tick": 864
+  },
+  "authored_speed_increment_m_s": {
+    "min": 0,
+    "min_tick": 0,
+    "max": 0.7499785665294949,
+    "max_tick": 757
+  },
+  "edge_vector_delta_max_m": {
+    "min": 0,
+    "min_tick": 0,
+    "max": 8.881784197001252e-16,
+    "max_tick": 688
+  },
+  "area_delta_max_m2": {
+    "min": 0,
+    "min_tick": 0,
+    "max": 1.8041124150158794e-16,
+    "max_tick": 688
+  },
+  "last_display": {
+    "tick": 858,
+    "min_row_dx_m": 0.14569297882999743,
+    "min_row_dy_m": 0.37502940470847435,
+    "min_seam_gap_m": 1.4965920781893003,
+    "max_seam_gap_m": 1.5121170300594908,
+    "max_release_gap_m": 1.5121170300594908,
+    "material_edge_min": 0.9943706340813455,
+    "material_edge_max": 1.0042304669858322,
+    "worst_edge_max_sim_ids": [
+      61,
+      82
+    ],
+    "worst_face_max_material_id": 2351,
+    "edge_p95_log_abs": 0.003633320900184569,
+    "material_area_min": 0.9954485989702592,
+    "material_area_max": 1.0039994124653475,
+    "total_area_ratio": 0.9999670144964435,
+    "material_chord_edge_min_bound": 0.9943705666893287,
+    "material_chord_edge_max_bound": 1.0042304883195954,
+    "material_chord_face_min_bound": 0.9954484946849098,
+    "material_chord_face_max_bound": 1.0039994124653475,
+    "max_step_m": 0.0006083544576039394,
+    "finite": true,
+    "pins_exact": true,
+    "closed_weld_exact": true,
+    "projected_domain_chord_safe": true,
+    "normal_thickness_min_m": 0.04856730075582714,
+    "normal_thickness_max_m": 0.08999998811827299,
+    "material_gate": true,
+    "active_weld_count": 0,
+    "shift_each_m": 0.7482960390946501,
+    "base_position_unchanged": false,
+    "base_velocity_unchanged": false,
+    "edge_vector_delta_max_m": 4.440892098500626e-16,
+    "area_delta_max_m2": 9.020562075079397e-17,
+    "authored_rigid_translation": true,
+    "no_new_physical_force_or_tear_law": true,
+    "authored_speed_increment_m_s": 0.08755572702330561,
+    "state_sha256": "0be882013ddfc2e582aecc541c305d1a6dd9de84b30747cd678afcde37dccd72"
+  },
+  "final_internal": {
+    "tick": 864,
+    "min_row_dx_m": 0.1457078366561193,
+    "min_row_dy_m": 0.37502934168749036,
+    "min_seam_gap_m": 1.5,
+    "max_seam_gap_m": 1.5153191805384294,
+    "max_release_gap_m": 1.5153191805384294,
+    "material_edge_min": 0.9943708957749364,
+    "material_edge_max": 1.004230448642714,
+    "worst_edge_max_sim_ids": [
+      61,
+      82
+    ],
+    "worst_face_max_material_id": 2351,
+    "edge_p95_log_abs": 0.003633619832105034,
+    "material_area_min": 0.9954489844455306,
+    "material_area_max": 1.0040042906153166,
+    "total_area_ratio": 0.9999671262329087,
+    "material_chord_edge_min_bound": 0.9943708664705518,
+    "material_chord_edge_max_bound": 1.004230448642714,
+    "material_chord_face_min_bound": 0.9954489461723528,
+    "material_chord_face_max_bound": 1.0040042906153166,
+    "max_step_m": 0.00005063855117272833,
+    "finite": true,
+    "pins_exact": true,
+    "closed_weld_exact": true,
+    "projected_domain_chord_safe": true,
+    "normal_thickness_min_m": 0.048572235886710814,
+    "normal_thickness_max_m": 0.08999998586512056,
+    "material_gate": true,
+    "active_weld_count": 0,
+    "shift_each_m": 0.75,
+    "base_position_unchanged": false,
+    "base_velocity_unchanged": false,
+    "edge_vector_delta_max_m": 8.881784197001252e-16,
+    "area_delta_max_m2": 1.6653345369377348e-16,
+    "authored_rigid_translation": true,
+    "no_new_physical_force_or_tear_law": true,
+    "authored_speed_increment_m_s": 0.006923010973931554,
+    "state_sha256": "8075032db806d21f14444f78bc271d1277e30956c8b71524e80912b22498d0e6"
+  },
+  "all_before_release_pos_vel_exact": true,
+  "all_tick_material_pass": true,
+  "all_tick_domain_clear": true,
+  "all_frame_closed": true,
+  "obj_total_bytes": 149884672,
+  "glb_total_bytes": 38021624,
+  "tick_state_chain_sha256": "3010c74f187a151aad1a81d7c0df7dcde7a109a9cca8e478d43d6e7e4b492f2c",
+  "frame_geometry_chain_sha256": "99f895b2dcd33b8763dc3a1d4da301a54424699a763ba956f614bda479472d84",
+  "all_frame_export_manifest": [
+    {
+      "index": 0,
+      "tick": 0,
+      "time_s": 0,
+      "state_sha256": "0d953dfed64d8be4f2b0ec44b586fadf346283a295721fecc8f64605fa0174e8",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.580000000000032
+      },
+      "geometry_sha256": "f8c9752a71a1ac7eb49aa5c0f72253ed930a9ba2bd50eac19f2234e69dfee883",
+      "obj": {
+        "bytes": 901865,
+        "sha256": "1129e8e146104a66dfcaf92d19ac7b3d713d80a73c29ebd9200ae3d1088f5e25"
+      },
+      "glb": {
+        "bytes": 262636,
+        "sha256": "932338646b2d1acead5727bd761d29cd7d894dbe979143f0ccfe912f013960a9"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 1,
+      "tick": 6,
+      "time_s": 0.041666666666666664,
+      "state_sha256": "28552d845c1bd2a0bb43f36b6ed4841f32c0aa8de483ee734dfd81f176be0990",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.58926668894429
+      },
+      "geometry_sha256": "c736587a20f0c627018394f29a98d62a2d5ab0da077192b9b3c5ff6ecdb0b516",
+      "obj": {
+        "bytes": 1038321,
+        "sha256": "96c8917899a7c72bc81482da0808550dc71c54561bbb34bedfda733b5821caaa"
+      },
+      "glb": {
+        "bytes": 262680,
+        "sha256": "50bd5ac9d885dc9538cc69456ffb035ca8304bc5d349d173392fad32cda6c3ad"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 2,
+      "tick": 12,
+      "time_s": 0.08333333333333333,
+      "state_sha256": "0d8d1b3cef29d5945d37c628e37c7b288048c3b3e405611a41d2b10f0b7392c0",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.614650949106313
+      },
+      "geometry_sha256": "8b38862c27210cc057b33eb3804fd51fbfb50bb0d848c28e8583b239e5b0f803",
+      "obj": {
+        "bytes": 1038306,
+        "sha256": "a8627a2ce29ffc5088dc4f5419e4d414312a69ecf59996c046595d27d9257e77"
+      },
+      "glb": {
+        "bytes": 262680,
+        "sha256": "78a0d43d1b371c24c0b75e2bf3c09a641391e88896f7ab0003af157fef433134"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 3,
+      "tick": 18,
+      "time_s": 0.125,
+      "state_sha256": "8d88e028cf8ac8557a6343f9aba8377b58ac6dd85385b0e67438df3b781ab514",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.640159480969823
+      },
+      "geometry_sha256": "0c52e42bbab1dcf551b388a1ff72be928b584ce844b3b338a5df59121591655b",
+      "obj": {
+        "bytes": 1037998,
+        "sha256": "16809d48e6b4167cbad948f3b9a1cc687b5ed7524b94423b490a9af5e2e91400"
+      },
+      "glb": {
+        "bytes": 262680,
+        "sha256": "e59581928d19970ee8603478050f2c94d1540aeb67ebbeffac6b7896c95ef40f"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 4,
+      "tick": 24,
+      "time_s": 0.16666666666666666,
+      "state_sha256": "e97e09ccfed9bec51feac09974410c57fca057ccac24290441b4d1c19fbe8e62",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.65019728948287
+      },
+      "geometry_sha256": "dc7d2426eb3b594d314ca759734799ecd2bc8184d9569d9d780951f57462b17f",
+      "obj": {
+        "bytes": 1037717,
+        "sha256": "45423f454542bd1b9b4c0c0006bd7fc1aa6b42416a9eee1b6237cba12787ecca"
+      },
+      "glb": {
+        "bytes": 262680,
+        "sha256": "02569f2ef1a2539738c83d3c78eca07f3698afdb4e1a84b6fae43e8ad1182575"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 5,
+      "tick": 30,
+      "time_s": 0.20833333333333334,
+      "state_sha256": "11b0024c265728ce1d4dcd4f9b3dcd9cab8249491936a4384c857b65ccc720de",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.641270369456509
+      },
+      "geometry_sha256": "51a36b49cf6be652a87ea72ee2536a240f6527d253408019eadd38ae6c51860a",
+      "obj": {
+        "bytes": 1037630,
+        "sha256": "719ed63a23a2cb737f7a0200798e8969048c658eb809546c0c0c255fa2d927b4"
+      },
+      "glb": {
+        "bytes": 262680,
+        "sha256": "00db86f326f0630780dfb0fda7c63495ead22c91b17a64320f01127a390798b8"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 6,
+      "tick": 36,
+      "time_s": 0.25,
+      "state_sha256": "ebc405dd65ef0313fdd29913d6a8b62affd882f430c975265b5677b09326cfcd",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.621584668320265
+      },
+      "geometry_sha256": "c69e412e987d8b8f08f12c74160e78939c629e8c26d260e07331d1fdad7d2919",
+      "obj": {
+        "bytes": 1037464,
+        "sha256": "893f28cad1d04b36db0f9aea8dc2408035989cf0640c12b3be1224b963693e19"
+      },
+      "glb": {
+        "bytes": 262680,
+        "sha256": "69bffe5cc788e4fd3a599e2627400135aab7271769589f902d7fabb1ec9115ad"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 7,
+      "tick": 42,
+      "time_s": 0.2916666666666667,
+      "state_sha256": "e57f346b9e462107ec5524341df6334369758949bdae2d23a0832fd5e60959c7",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.606359879935875
+      },
+      "geometry_sha256": "ee099ff15b33faa1cf36e7a62d9b754a8a951ecf3a160e1a4e2baba5a0b4e898",
+      "obj": {
+        "bytes": 1037523,
+        "sha256": "d7690185947dde7fffcd2a16b941a28983ba96b8c06c85d4a9f2bcc467fd769e"
+      },
+      "glb": {
+        "bytes": 262680,
+        "sha256": "d1d12e3d152ddf82ac8303b7a8eb7a5a56c517fc829a6f1668819aaab9e719f4"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 8,
+      "tick": 48,
+      "time_s": 0.3333333333333333,
+      "state_sha256": "2c5716117c765cf878c444da24e1dcad6123609c30cf10d1b107738296f477e1",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.603439927483299
+      },
+      "geometry_sha256": "374d6dabe4b34b3da1847ca02316120e64b1e8e980e69ca033b7e0d5fbf451da",
+      "obj": {
+        "bytes": 1037001,
+        "sha256": "0ce73cd1cc69c5be1d1168a29385b0b3e4ff3a5ba0f7da45d18c0fa018c941f2"
+      },
+      "glb": {
+        "bytes": 262676,
+        "sha256": "6aa74aa17c5acbd412e1eff1ba410b847259731135319ed059cc76cfe4728fb0"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 9,
+      "tick": 54,
+      "time_s": 0.375,
+      "state_sha256": "d01953ed368bb8e22e1a50efae4da7ef857534a81f017be0a453130921d2391a",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.61116006008549
+      },
+      "geometry_sha256": "3e029d4eb9e584320787b58fcfb6d68c3287cb01586692ba645c10a77e09cb6a",
+      "obj": {
+        "bytes": 1037117,
+        "sha256": "7f258b762f0a6628f522adaa12bf6e94c42d95f939ac4d19d82b2e91f96e660c"
+      },
+      "glb": {
+        "bytes": 262680,
+        "sha256": "b825a9bb43bbc1c2f74b8f2685262af9720f8ba2365980054c2b336083913e75"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 10,
+      "tick": 60,
+      "time_s": 0.4166666666666667,
+      "state_sha256": "58a2c3c52f87c652aad1aa5a62a72aa31ac4d1add1b9b740dd6033167d12b388",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623411640472844
+      },
+      "geometry_sha256": "49956136ca1019c20f536de60392e4ec63ec636d2305978eafe62e105955816d",
+      "obj": {
+        "bytes": 1036884,
+        "sha256": "84f2eb815857c990f0f031779f8e81d56ede3d006196354d2b101be46dde3292"
+      },
+      "glb": {
+        "bytes": 262676,
+        "sha256": "edf87b7480025cef7ed4941101eedc8fe47daab072660a5ba0c8fd9c616e5bd6"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 11,
+      "tick": 66,
+      "time_s": 0.4583333333333333,
+      "state_sha256": "0a18378688ea5fd44cf22a9dfc8590cca72d99a35a303bda48393e94ad009589",
+      "active_welds": 49,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4018,
+        "triangles": 8032,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.632680498635048
+      },
+      "geometry_sha256": "04daf4fbaa7abffa9190e0509c44b4fcc27f67cb5ff0b5efd88dfa01af7a64fd",
+      "obj": {
+        "bytes": 1036872,
+        "sha256": "897f83ca551117696006fcd4a49d1832cb9bab3c6c5c18e00633c86847578222"
+      },
+      "glb": {
+        "bytes": 262680,
+        "sha256": "8ab5609a20d5c933d918fca368ace754a442abe350fc791283d36e8fda6c3db0"
+      },
+      "material_face_ids_sha256": "9a0f669352bb62883a4d661ff3e7ae635b1ead3ddefc6f0983b69161a5f5fd6a"
+    },
+    {
+      "index": 12,
+      "tick": 72,
+      "time_s": 0.5,
+      "state_sha256": "f5a6f3a530ff9c89ddf2503de8a942ee63044bca035de0d53530ac2658d436db",
+      "active_welds": 48,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4020,
+        "triangles": 8036,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.634220337364019
+      },
+      "geometry_sha256": "8c55464c9baeb179a029b5d6f14514aac03f188f04eb6039a803ff4e5628ed17",
+      "obj": {
+        "bytes": 1036605,
+        "sha256": "fbaaff8656ffa7e89065f59c9214056484194e4af7f2c6048bf8dbb06a15b1e2"
+      },
+      "glb": {
+        "bytes": 262728,
+        "sha256": "ef250aead3fbe8732957bb41b44e6472abc8e5364f61357d8876e2e40d76066a"
+      },
+      "material_face_ids_sha256": "d58d2efd2cece32b13d948fe02fce3615328014742d6970bb0d99d0e69da39a9"
+    },
+    {
+      "index": 13,
+      "tick": 78,
+      "time_s": 0.5416666666666666,
+      "state_sha256": "3eeb3cddf0e93ed1f604fdd0769c380f92182145068334d7cd936ecb3fa67f0f",
+      "active_welds": 48,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4020,
+        "triangles": 8036,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.628612665259803
+      },
+      "geometry_sha256": "fb69975a6341cdd6d17da797751cd241912d75bc6e8b828c234ca852c6861771",
+      "obj": {
+        "bytes": 1036777,
+        "sha256": "dea5e5c7f4df41954c29d10bd112ff82b2fd0c2bdc1b108a03fb43bce0c319eb"
+      },
+      "glb": {
+        "bytes": 262728,
+        "sha256": "3574e1bd3c755717a398b5d92c6b8f610f19c2eab433eb1957cbd6b39ca21be9"
+      },
+      "material_face_ids_sha256": "d58d2efd2cece32b13d948fe02fce3615328014742d6970bb0d99d0e69da39a9"
+    },
+    {
+      "index": 14,
+      "tick": 84,
+      "time_s": 0.5833333333333334,
+      "state_sha256": "4f22b4ad6c3659ae07c8279eaa247cd8f324996c26b32f127e65955cd4a4e970",
+      "active_welds": 47,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4022,
+        "triangles": 8040,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.621108938660383
+      },
+      "geometry_sha256": "186d3ab74fc71ffa8cd1cd99abb7d004e45e8938770adaa83a20a06dbe69bbe0",
+      "obj": {
+        "bytes": 1036440,
+        "sha256": "7a6c99db12daad9bfb4e62d300e15145e4924a054df7ac5b62fa228915220277"
+      },
+      "glb": {
+        "bytes": 262776,
+        "sha256": "2dc80ab91f32b193d72d3ea913f7dbb1ff73891c730206c88b89a748ccc23499"
+      },
+      "material_face_ids_sha256": "a98963ca804066a1eef44c6ed84f513492f20b2aba9a3d07c07771d61b5428fa"
+    },
+    {
+      "index": 15,
+      "tick": 90,
+      "time_s": 0.625,
+      "state_sha256": "41770e1033b1b2dda5c6f91ef2ed2e9f2bfc179dbfc8b1827cd4dbc5925ac4b6",
+      "active_welds": 47,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4022,
+        "triangles": 8040,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.617324935240093
+      },
+      "geometry_sha256": "ed1a7aa1609eb179c0530871ce62aa4f36da5b0a37325d22bb7e1119e3e31c2a",
+      "obj": {
+        "bytes": 1036234,
+        "sha256": "91004b7873b4c5829147047ca57d8ef04beae8d6abd6b86ed38b94f3af7e8ff4"
+      },
+      "glb": {
+        "bytes": 262776,
+        "sha256": "2e3d56a0f786c9268c25b77566cc229555196780e04e1a31d099a1c85d661412"
+      },
+      "material_face_ids_sha256": "a98963ca804066a1eef44c6ed84f513492f20b2aba9a3d07c07771d61b5428fa"
+    },
+    {
+      "index": 16,
+      "tick": 96,
+      "time_s": 0.6666666666666666,
+      "state_sha256": "078502fc6e87dc5ad43903e4d24a7fd7cf04e709cf5fe78175e635ad4a5bb0ad",
+      "active_welds": 46,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4024,
+        "triangles": 8044,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.618986238233319
+      },
+      "geometry_sha256": "8a23d36cf5d69f309c6b5469a2d086738b65d9ba1300d8bdc71c15c288f178b6",
+      "obj": {
+        "bytes": 1036640,
+        "sha256": "6a327c2bcb3c54ff86b80a56a42afa71a685e2289744918f9af8bbab368fd6cc"
+      },
+      "glb": {
+        "bytes": 262824,
+        "sha256": "e788c8b5b8b3966a2c50aca629f445d160dd4e532a71a9d63a2e0bcc5fc0ca0f"
+      },
+      "material_face_ids_sha256": "f4f7ca42a2527fbe28f66cdcfae1ee014609abab20f353467a846ab17686cc00"
+    },
+    {
+      "index": 17,
+      "tick": 102,
+      "time_s": 0.7083333333333334,
+      "state_sha256": "acb97e25f935ba0243fa786f375e8f6ea23de5446cafaf448482f90271b728f8",
+      "active_welds": 46,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4024,
+        "triangles": 8044,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62390765838989
+      },
+      "geometry_sha256": "c1c1563c24b83507b91957dd17d7464cdcbf4d4084116355e8296f6c063c0766",
+      "obj": {
+        "bytes": 1036551,
+        "sha256": "dd53635336b18463527853fb1934d79223578534088d740a21a0f59c57761983"
+      },
+      "glb": {
+        "bytes": 262824,
+        "sha256": "622456de011cd69f39fdf28c76fa96eb2c0fc8eb33a4abcbc2ba4ef3376d812d"
+      },
+      "material_face_ids_sha256": "f4f7ca42a2527fbe28f66cdcfae1ee014609abab20f353467a846ab17686cc00"
+    },
+    {
+      "index": 18,
+      "tick": 108,
+      "time_s": 0.75,
+      "state_sha256": "43fcc54fcce56ee4f66995d2d9c3ff1eca0d553c2c7b1b7ef7b1224b9ed1f57f",
+      "active_welds": 45,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4026,
+        "triangles": 8048,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.628579577152676
+      },
+      "geometry_sha256": "23614977c51f3ab5a92a4aa60da4f411596a1191e1f872b2e2a0629ae24494ba",
+      "obj": {
+        "bytes": 1036665,
+        "sha256": "ba5c96cfc6a4a2217a8b4797d4a3be203eaee6c76e20e870292a1126fb240aee"
+      },
+      "glb": {
+        "bytes": 262872,
+        "sha256": "7c935bd5cfa385d292fcdb433efa73062fabd1675ad1d4702d8375b9c33ac060"
+      },
+      "material_face_ids_sha256": "e6ecef8c16e592e3fe2267da8b0bf91c3fc46b5a0c8785edacacf91664864f32"
+    },
+    {
+      "index": 19,
+      "tick": 114,
+      "time_s": 0.7916666666666666,
+      "state_sha256": "6f47acac17b328c76a6e7463fe53a9cefc614f5db66be5184d82a424a8ffacd1",
+      "active_welds": 45,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4026,
+        "triangles": 8048,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.63009781319297
+      },
+      "geometry_sha256": "5f01c0110b0becb7038be47b02fe1591792cb861237511cd09ee22309798a6da",
+      "obj": {
+        "bytes": 1036739,
+        "sha256": "1b47a842d5ab043c78ba72828e896805e7705368accf2068c64012882f712b2a"
+      },
+      "glb": {
+        "bytes": 262872,
+        "sha256": "1682346f97284002252f0398e2fe5a0050042ea2e0df727c56b05f96f385a1d8"
+      },
+      "material_face_ids_sha256": "e6ecef8c16e592e3fe2267da8b0bf91c3fc46b5a0c8785edacacf91664864f32"
+    },
+    {
+      "index": 20,
+      "tick": 120,
+      "time_s": 0.8333333333333334,
+      "state_sha256": "e672e5734604d9e989191633ed8f773b3fef4b8319da3b28c83e696a3d2d1da1",
+      "active_welds": 44,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4028,
+        "triangles": 8052,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.627869278945262
+      },
+      "geometry_sha256": "e382bf6f5a15c48ff404d7c0c1170d010e6063166094dfd3a12c8a55672e7c65",
+      "obj": {
+        "bytes": 1037210,
+        "sha256": "769d18a4f13ac2a3f208758bd9f7f211825d981f3ea9cf857b5278f407c116d1"
+      },
+      "glb": {
+        "bytes": 262920,
+        "sha256": "b5f521bc0852cbbbbab96f5c165a4a55906485db24e83bec35943e0f6dc3db68"
+      },
+      "material_face_ids_sha256": "6915a4ac1165460070a75f0a85f92ee4b7c9f677fe566955838bc0a5f8446154"
+    },
+    {
+      "index": 21,
+      "tick": 126,
+      "time_s": 0.875,
+      "state_sha256": "0d3c257661ed6977a24309b0d9820a9d8409dc1c80c22bbfd47232490a0314e9",
+      "active_welds": 44,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4028,
+        "triangles": 8052,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623806293450087
+      },
+      "geometry_sha256": "9f5b581addc26754bef87d414186b08ea124b804f8f5a644a13ef0431e77fee1",
+      "obj": {
+        "bytes": 1036627,
+        "sha256": "fa635948df79ff59b42cabe734ee0d4d8db4d83517671db175e1362b287109e3"
+      },
+      "glb": {
+        "bytes": 262920,
+        "sha256": "c3fd5c9af5c93912b8900bc3cf7e8709fe78524ae46fca74bf2fa9be263ab010"
+      },
+      "material_face_ids_sha256": "6915a4ac1165460070a75f0a85f92ee4b7c9f677fe566955838bc0a5f8446154"
+    },
+    {
+      "index": 22,
+      "tick": 132,
+      "time_s": 0.9166666666666666,
+      "state_sha256": "0de29df8d0b8cbcabaf8bc0f91b17744ac08f384a3e60d449f4eeae9e2982272",
+      "active_welds": 43,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4030,
+        "triangles": 8056,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.620843359126676
+      },
+      "geometry_sha256": "0a42985ada08255a8f5d12617d39f1dcc7f331e94068ad59d770b7fdebeff4df",
+      "obj": {
+        "bytes": 1036961,
+        "sha256": "70f61d6e6fa2b96d55869e4b59e667eb2fa40b6add208df059b1bf2c791e41e6"
+      },
+      "glb": {
+        "bytes": 262968,
+        "sha256": "3e052f861a18044d3e0d976ce94967af082e09696b4803c5b28398f5341dedb0"
+      },
+      "material_face_ids_sha256": "d47d0c2125748af27a8c7d423d5060c21c8d5273b0991ed63b1dc1709f5cb752"
+    },
+    {
+      "index": 23,
+      "tick": 138,
+      "time_s": 0.9583333333333334,
+      "state_sha256": "64be1f51f69cc819021c35aa8f6b09236684115830889277c7496b9ab9385e62",
+      "active_welds": 43,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4030,
+        "triangles": 8056,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62072767227104
+      },
+      "geometry_sha256": "5130534719e6ef37e4c84875d1dd78cf0faa29f26d433a7dd9786f840326da6d",
+      "obj": {
+        "bytes": 1036789,
+        "sha256": "7d77e2f994d4d4de79b311594adb299b59e6501bda65b231f0b18a0002437e76"
+      },
+      "glb": {
+        "bytes": 262968,
+        "sha256": "414d1f08df584e5bac47d5e685ac178da706a853672f88e45de0ee114d6ceecf"
+      },
+      "material_face_ids_sha256": "d47d0c2125748af27a8c7d423d5060c21c8d5273b0991ed63b1dc1709f5cb752"
+    },
+    {
+      "index": 24,
+      "tick": 144,
+      "time_s": 1,
+      "state_sha256": "1483ee1817b594aed44b342cdfb577af13b613f788962e11ae801b558428f9c8",
+      "active_welds": 42,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4032,
+        "triangles": 8060,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62299780193858
+      },
+      "geometry_sha256": "08c0ab4e5b38ce3af15b2c4b44baabe72c2c7f6e0a9af7b84c2ac6d57b6de775",
+      "obj": {
+        "bytes": 1037339,
+        "sha256": "5a28d6b1bc31d54e8e9b97d6b2ecc8cc60faa0b922f06f441442ca430d3ac934"
+      },
+      "glb": {
+        "bytes": 263016,
+        "sha256": "47b2af6abee3454f1bc98c76e80e91d0e0b50628165429a032392103480b4d32"
+      },
+      "material_face_ids_sha256": "1555fd0fc65e01aaabaf625edf9141296d6b31686ff505485c9e06ff3b3fd718"
+    },
+    {
+      "index": 25,
+      "tick": 150,
+      "time_s": 1.0416666666666667,
+      "state_sha256": "cda994e0c18a5f6592a96bed750b06c84f305dfc9bd12853b9fa4b0446e4953e",
+      "active_welds": 42,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4032,
+        "triangles": 8060,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.625799797817011
+      },
+      "geometry_sha256": "2d1fa95db42f59886ba5ad0b6ff344f2442868653a42a4290fdff39d08f814e6",
+      "obj": {
+        "bytes": 1037752,
+        "sha256": "a9dfbdea1012dc79dab68e20f51e1a2fef91b6b4a618fe0aa07eb7f619c8b713"
+      },
+      "glb": {
+        "bytes": 263016,
+        "sha256": "bbb77e64335fc87a4eaf2df8cae6927e411acadda764041f731a2fc2a089348c"
+      },
+      "material_face_ids_sha256": "1555fd0fc65e01aaabaf625edf9141296d6b31686ff505485c9e06ff3b3fd718"
+    },
+    {
+      "index": 26,
+      "tick": 156,
+      "time_s": 1.0833333333333333,
+      "state_sha256": "43b1dd22d68d2796ef7ebcdf81c3c3a2d4aecf8d4d378f341a8bebbdf149003f",
+      "active_welds": 41,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4034,
+        "triangles": 8064,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.627341386367908
+      },
+      "geometry_sha256": "306bba365e597e091d38d7c802a5fc896dbf71af3c58bb0ac15da25a6c3cc4b1",
+      "obj": {
+        "bytes": 1037323,
+        "sha256": "1bef2c4198ea3d7c2cd11a3f655e84d3033a19cb3e1d30c82e34ac119dfe8cc6"
+      },
+      "glb": {
+        "bytes": 263064,
+        "sha256": "00c6da3f3f890ea20714a5dcd53ee32ea2ed32b8bf4d4d201a927d270005d5d4"
+      },
+      "material_face_ids_sha256": "464472d25fc23eee91ec0f52bf2079cd777cbd37ace56480ace597ba34e88d6f"
+    },
+    {
+      "index": 27,
+      "tick": 162,
+      "time_s": 1.125,
+      "state_sha256": "9ab50e0557dd3582d756cf49cde256195b8eef7b0a1820af694623586d998085",
+      "active_welds": 41,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4034,
+        "triangles": 8064,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.626922313437921
+      },
+      "geometry_sha256": "5a28eb0511da4efeb07f3612304e2ac9dc24d0358d605717824779df2bd88f8e",
+      "obj": {
+        "bytes": 1037450,
+        "sha256": "2260aa735652c7933d5504a5ece927dd0361de604fe316f6f1774d17f61018e3"
+      },
+      "glb": {
+        "bytes": 263064,
+        "sha256": "98cff3a84fcba099d13ceb4563ebd1fce86baee86357b24caf06a2f1d2bd78bf"
+      },
+      "material_face_ids_sha256": "464472d25fc23eee91ec0f52bf2079cd777cbd37ace56480ace597ba34e88d6f"
+    },
+    {
+      "index": 28,
+      "tick": 168,
+      "time_s": 1.1666666666666667,
+      "state_sha256": "25ecdf5b9cf39438138525bac624c4c5f7352bac61bd49d404d407922a5238a7",
+      "active_welds": 40,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4036,
+        "triangles": 8068,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.625210573836037
+      },
+      "geometry_sha256": "735631c11a0ecb3822942d780d2b0db94e494574c8082afd52bc82d32c6c4918",
+      "obj": {
+        "bytes": 1038219,
+        "sha256": "57b81036ee1ce6a41a1d419677b2082e31b88f66418e6873dc3cadb3012d1581"
+      },
+      "glb": {
+        "bytes": 263112,
+        "sha256": "9da6be15375f2d0dc6d991757285d5ce63414cb35916fe2ba3b197003f9095c5"
+      },
+      "material_face_ids_sha256": "e6e6f562da98f801172a37475cd1c895201f282f1f9278c3bff20cfc8f45f4a9"
+    },
+    {
+      "index": 29,
+      "tick": 174,
+      "time_s": 1.2083333333333333,
+      "state_sha256": "47c0c671720a5dc66f20d4e53245e1160177d1f2da00b566468424fd8575681f",
+      "active_welds": 40,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4036,
+        "triangles": 8068,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623599053635624
+      },
+      "geometry_sha256": "c4c1ded0b2fa16b840f99a48ba9ec642c6aebfb53ff89df3a2449e9d6abe7e37",
+      "obj": {
+        "bytes": 1037974,
+        "sha256": "6505bb36069376b4a4ea309a15f07a7e44ea18bafaba0e2079c37e301f182b71"
+      },
+      "glb": {
+        "bytes": 263112,
+        "sha256": "fce2c95cc076859af30cf35c339cf81ae8dcc233b7b4cca7e8624e76b75fca02"
+      },
+      "material_face_ids_sha256": "e6e6f562da98f801172a37475cd1c895201f282f1f9278c3bff20cfc8f45f4a9"
+    },
+    {
+      "index": 30,
+      "tick": 180,
+      "time_s": 1.25,
+      "state_sha256": "74c808457ccfeb1111816bade8823708f3b402ebc1bf6254d91798127936e72b",
+      "active_welds": 39,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4038,
+        "triangles": 8072,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623195009689525
+      },
+      "geometry_sha256": "ef8b17649a6cc180013c8801c42bd8146ec22533547568f9a2dd339a91ca5725",
+      "obj": {
+        "bytes": 1038493,
+        "sha256": "d8db94716a1e2f38d602a295fa65c8be708010470e163c862c22cd14addd04ff"
+      },
+      "glb": {
+        "bytes": 263160,
+        "sha256": "e54b6088697a1224eea0db7c7122e3ae797e385e1a15161affce3522a2e202fd"
+      },
+      "material_face_ids_sha256": "d0d9a91315ae0746ccb6a0f6f46c48b0536c55a10296cb1dac3df8aa0e8b2575"
+    },
+    {
+      "index": 31,
+      "tick": 186,
+      "time_s": 1.2916666666666667,
+      "state_sha256": "4e2935e2ab7c7320d9b6783e1b479484b7917d4615562aa97f8d1967659447a5",
+      "active_welds": 39,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4038,
+        "triangles": 8072,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624057733274682
+      },
+      "geometry_sha256": "101746a0554e98aa25847cc246f50bb8349a4da00040c36f5401bce78f6c480f",
+      "obj": {
+        "bytes": 1038457,
+        "sha256": "7b3c4ea654f347fd8cf435f24da6a3a25614bb42fb48c85d0217426ab86d7612"
+      },
+      "glb": {
+        "bytes": 263160,
+        "sha256": "833043ef7d7248c88ef2b68bc8797876ddf99f4b834d65cb28cfe72893c8ff2f"
+      },
+      "material_face_ids_sha256": "d0d9a91315ae0746ccb6a0f6f46c48b0536c55a10296cb1dac3df8aa0e8b2575"
+    },
+    {
+      "index": 32,
+      "tick": 192,
+      "time_s": 1.3333333333333333,
+      "state_sha256": "d18af955543405cc73d8229004ec47df3d8907712fdf6fce4f09e026387d991a",
+      "active_welds": 38,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4040,
+        "triangles": 8076,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.625315422832891
+      },
+      "geometry_sha256": "85ba7cb87b4299b17ea7f07d6d0bee3452018adb51a06d50901ed0988636dd22",
+      "obj": {
+        "bytes": 1038332,
+        "sha256": "80020bc05a6020cad5c05835cad5462942e709eed38bfd4000952396d4d6d9a4"
+      },
+      "glb": {
+        "bytes": 263208,
+        "sha256": "eb7e8664cada5cffa5da6cd05cb216f5c1c92d7edd3a72ebf3d4d9726110afc7"
+      },
+      "material_face_ids_sha256": "bb7e78c188f671533a216bec7561a8486b7b33437067539a4524b8d239c2bbaf"
+    },
+    {
+      "index": 33,
+      "tick": 198,
+      "time_s": 1.375,
+      "state_sha256": "f35efd9ebb2b895cbccb7c06a3674faedfb4dfdbc65c76dc908d5ef4b1ccefa2",
+      "active_welds": 38,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4040,
+        "triangles": 8076,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.625912712314346
+      },
+      "geometry_sha256": "7fc24bb3f698032fe59722abc6db2b4c130db65817293f67b88148ee7e47cd1b",
+      "obj": {
+        "bytes": 1038600,
+        "sha256": "11df88cf640fbda06f61c5aa0f7a9c9f46d187c65b1ad87549eb6b487d36cd45"
+      },
+      "glb": {
+        "bytes": 263208,
+        "sha256": "23544078d3b4c401a7735bd9500eda82d09418344df1b2f36f7144794069a816"
+      },
+      "material_face_ids_sha256": "bb7e78c188f671533a216bec7561a8486b7b33437067539a4524b8d239c2bbaf"
+    },
+    {
+      "index": 34,
+      "tick": 204,
+      "time_s": 1.4166666666666667,
+      "state_sha256": "ee7fc1ad3a09742eed7b8bcdf011ecd74c564bb92904cb250e28a7b4f888544d",
+      "active_welds": 37,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4042,
+        "triangles": 8080,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.625336797063762
+      },
+      "geometry_sha256": "12dc61e508b44fcd827b4a8c721cd2139a2f2520cab881e61692a5650103fdce",
+      "obj": {
+        "bytes": 1038883,
+        "sha256": "3750819da37f0998b8adb343357b9832537ad959b8b671af162eccf7868c7e3b"
+      },
+      "glb": {
+        "bytes": 263256,
+        "sha256": "31a2dd140152aa72a58eb3a510970057321d896c47f4f17e55594ef26a525394"
+      },
+      "material_face_ids_sha256": "e82fb5721b340aca6462cef00c658094a9ad359bc05dd45b3cc50ebc5d890d41"
+    },
+    {
+      "index": 35,
+      "tick": 210,
+      "time_s": 1.4583333333333333,
+      "state_sha256": "b01eb4d613e5545f4673570509462ac90ac1d237c6e369098944b7f8cf4407fc",
+      "active_welds": 37,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4042,
+        "triangles": 8080,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623819649598367
+      },
+      "geometry_sha256": "d03f96b67f35858b5d67514b437922c28c55fe2fb64100f8dac49f029b5d9863",
+      "obj": {
+        "bytes": 1039368,
+        "sha256": "e91557dfdd7cc489904d1df99eb21db8bce6e2eba61c9a0a0dcf91c920d97a64"
+      },
+      "glb": {
+        "bytes": 263256,
+        "sha256": "914b260fe0555629a72c38996d1dbc39c2683d492403fd96308d7629d5701916"
+      },
+      "material_face_ids_sha256": "e82fb5721b340aca6462cef00c658094a9ad359bc05dd45b3cc50ebc5d890d41"
+    },
+    {
+      "index": 36,
+      "tick": 216,
+      "time_s": 1.5,
+      "state_sha256": "966d0cdff5fd198fe87f0ca2cc7c408085bde7a25876aaad2fd7c0c1139fbab6",
+      "active_welds": 36,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4044,
+        "triangles": 8084,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.622201058033085
+      },
+      "geometry_sha256": "9286c4a85201430b41f72c02fbe9e3a09f610de295433981bbcfa90b4376d683",
+      "obj": {
+        "bytes": 1039068,
+        "sha256": "2c3462d84c20e60b0e344bce14629d74c406054aa331ee2beb66cbcf8ef104e7"
+      },
+      "glb": {
+        "bytes": 263304,
+        "sha256": "505edae6530cc6911766282adbaec9bff8f1e19a68b8fc5176f9c8b7195a7d9e"
+      },
+      "material_face_ids_sha256": "0efddb94b2471c91dd6d28a6ea104b4ea74795dc11c673b4254719307adb4681"
+    },
+    {
+      "index": 37,
+      "tick": 222,
+      "time_s": 1.5416666666666667,
+      "state_sha256": "c19fd3d75a9bf2e0480fd84a0cc78e9701ef802efd5794bc12312dffbd65a736",
+      "active_welds": 36,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4044,
+        "triangles": 8084,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.621307599568256
+      },
+      "geometry_sha256": "49111906a53d442d9e3a97841ac93a9d8e1f61255f572a01f8ac324a3735894a",
+      "obj": {
+        "bytes": 1039299,
+        "sha256": "b411b94208a3f39b825d8115a712d8ba0af441e861ba47ebbad1d0b49a191788"
+      },
+      "glb": {
+        "bytes": 263304,
+        "sha256": "0fd8bd830f1ad12578531766118ec91ab00756af8b509f9081d7c57469b3cca9"
+      },
+      "material_face_ids_sha256": "0efddb94b2471c91dd6d28a6ea104b4ea74795dc11c673b4254719307adb4681"
+    },
+    {
+      "index": 38,
+      "tick": 228,
+      "time_s": 1.5833333333333333,
+      "state_sha256": "c3dd52819c48a6a231d195a6395ed0f07711ee6c7602f44f07217b17dfc0ff65",
+      "active_welds": 35,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4046,
+        "triangles": 8088,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.621572761397319
+      },
+      "geometry_sha256": "708eb676627aecf1b9b26e2f14699b2bc063d7b97391eed207cb3ee62e3050d5",
+      "obj": {
+        "bytes": 1039466,
+        "sha256": "40f20ded93248ee978b3bb180dca06347551f4589b7f439b556ccf87ad4fbc8f"
+      },
+      "glb": {
+        "bytes": 263356,
+        "sha256": "3db322bd36cf02643ac7cbfcdc5d0011fbe106c388f602368c358d5044a22c40"
+      },
+      "material_face_ids_sha256": "a50d590d708df1e23b4efcf483ca26524b86c0846817ad48a3d0b071c2c42c18"
+    },
+    {
+      "index": 39,
+      "tick": 234,
+      "time_s": 1.625,
+      "state_sha256": "fb2304f64a7e739e1fe154712d7798695caa5a0d6af24e083d0e11e777cde13c",
+      "active_welds": 35,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4046,
+        "triangles": 8088,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.622602280877866
+      },
+      "geometry_sha256": "5cb0c422c2296d90bc321b77d86b01cb71cc2d8ee8942313090eec32c506880a",
+      "obj": {
+        "bytes": 1039789,
+        "sha256": "cb399097b986da6928ba9db7185a0606afc97542f7fe9f4714e27a42b9805e39"
+      },
+      "glb": {
+        "bytes": 263352,
+        "sha256": "48bc6928800b6d430dd57be16a135b8e29a883f7ec528fbe092945b0528c066a"
+      },
+      "material_face_ids_sha256": "a50d590d708df1e23b4efcf483ca26524b86c0846817ad48a3d0b071c2c42c18"
+    },
+    {
+      "index": 40,
+      "tick": 240,
+      "time_s": 1.6666666666666667,
+      "state_sha256": "d70789c2ea0419bcdc558d02e4fec150a70475853619b7e08d53a4d206e2b114",
+      "active_welds": 34,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4048,
+        "triangles": 8092,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623625321496126
+      },
+      "geometry_sha256": "024e37383ac918f1e8ff075e79543dc4c54dbe5cbde8a75d7f58a6cf66d67d5f",
+      "obj": {
+        "bytes": 1039723,
+        "sha256": "35a866106a40d8232368044b6d9017d53f0c00b816df504f6d7c9ab5d2c7eb24"
+      },
+      "glb": {
+        "bytes": 263400,
+        "sha256": "04aba9b15b7f7175691265441d91a943d9bd79ce8d06bf68c9f373caa3ba3d71"
+      },
+      "material_face_ids_sha256": "8b7095f36d376083c714e00d03943513d96339727753d68f4469ac4732e57ed7"
+    },
+    {
+      "index": 41,
+      "tick": 246,
+      "time_s": 1.7083333333333333,
+      "state_sha256": "53662c6b9824a876bcee73308d36139b73b4269e20535724080430e8dc18f49f",
+      "active_welds": 34,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4048,
+        "triangles": 8092,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623982306553941
+      },
+      "geometry_sha256": "1f25e6fb4ddbc1da2c846623cfb7aa83513ae959b402b5523aeb77330f3e61dc",
+      "obj": {
+        "bytes": 1039746,
+        "sha256": "59311080189051b27237b2eb9e0b65c4730cb1dc844923e0a5a6436cbd37c5c7"
+      },
+      "glb": {
+        "bytes": 263400,
+        "sha256": "b4c62d8a31cd3bc70647df1bdd0aca4adeb79c4b082300241a90efd638ddc709"
+      },
+      "material_face_ids_sha256": "8b7095f36d376083c714e00d03943513d96339727753d68f4469ac4732e57ed7"
+    },
+    {
+      "index": 42,
+      "tick": 252,
+      "time_s": 1.75,
+      "state_sha256": "9679def6a423d09e5969dad6be169dea64f823e2cb76fe1d88d779627f70a800",
+      "active_welds": 33,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4050,
+        "triangles": 8096,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623497089232666
+      },
+      "geometry_sha256": "baf3ab2ddc35c8c4f0b2f9ca30c3652351f49873e9f15e64db90c4be083a624c",
+      "obj": {
+        "bytes": 1040109,
+        "sha256": "8997fb80f5fe72f8a06cf9a1fad551f083b134cd92046825841bdd65d7f857b3"
+      },
+      "glb": {
+        "bytes": 263448,
+        "sha256": "40ecf9a8bf83987e377321247d255d9d7dbb86115952252df4e5745c5be992a1"
+      },
+      "material_face_ids_sha256": "54475917f8cfcde87831740111da3575715fd70dd50bce9b625dbab442cab35d"
+    },
+    {
+      "index": 43,
+      "tick": 258,
+      "time_s": 1.7916666666666667,
+      "state_sha256": "2fdd41682da9738721230ac90eb3df0dd632b047fdf1fa1e0da14d656e5114c4",
+      "active_welds": 33,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4050,
+        "triangles": 8096,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.622468719036755
+      },
+      "geometry_sha256": "cb688c80b5806a36af113984074b3fe3e29fcabcfd3825a4fbd435d7a5f4e5d4",
+      "obj": {
+        "bytes": 1040061,
+        "sha256": "2dc56458915f09ed09fe6b80042187cf0d3bec750f608676e5a206c2ec7be019"
+      },
+      "glb": {
+        "bytes": 263448,
+        "sha256": "65a474343ad76fb2e6d8b20b4d255762050fec5a60bb03854bc1572e8c0aca40"
+      },
+      "material_face_ids_sha256": "54475917f8cfcde87831740111da3575715fd70dd50bce9b625dbab442cab35d"
+    },
+    {
+      "index": 44,
+      "tick": 264,
+      "time_s": 1.8333333333333333,
+      "state_sha256": "0959824360c2dc950557434b43e88b56ce71dc8a65dcb896501a756e4c24ba13",
+      "active_welds": 32,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4052,
+        "triangles": 8100,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.621453602772924
+      },
+      "geometry_sha256": "cb4c073d89cd5161d21fdaa201fcc41503ff2fe2f02ec433f669855426c58ae2",
+      "obj": {
+        "bytes": 1039961,
+        "sha256": "cc84b1228b64938a7d15ac0e31612015e3365d372cc4b547f301b84bdaa3e7ee"
+      },
+      "glb": {
+        "bytes": 263496,
+        "sha256": "5682569fd227b7bf99ad157c209afdabefded653501c6d67a19db7eb4549b848"
+      },
+      "material_face_ids_sha256": "4abeabd3aca8699a60dcdaf1967e78ccd1f92909fa01ab8185eac872fd366a85"
+    },
+    {
+      "index": 45,
+      "tick": 270,
+      "time_s": 1.875,
+      "state_sha256": "6bca6eb9354d6abd8bd5290f9cd2cba9ba88c4a746fbdecd27290065b36b4786",
+      "active_welds": 32,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4052,
+        "triangles": 8100,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.620958553812642
+      },
+      "geometry_sha256": "7781141854010290143265ea36836652d82eb12c8ccffd0762eca45878e47d35",
+      "obj": {
+        "bytes": 1040471,
+        "sha256": "0bd6d788166a6bc06cbd8eb6e1b71080d937b4c438eb391e031c62562b5ebb57"
+      },
+      "glb": {
+        "bytes": 263496,
+        "sha256": "38f740e1205a5733e00a307e444b5fd9e5e1dee9ad85e901981f84e13cbfe960"
+      },
+      "material_face_ids_sha256": "4abeabd3aca8699a60dcdaf1967e78ccd1f92909fa01ab8185eac872fd366a85"
+    },
+    {
+      "index": 46,
+      "tick": 276,
+      "time_s": 1.9166666666666667,
+      "state_sha256": "14573d0948f9e7a4089ca60bcbb5a9d75e1b00f0e3edb088462b80f9590320f3",
+      "active_welds": 31,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4054,
+        "triangles": 8104,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62118691646936
+      },
+      "geometry_sha256": "4ef38568f8f16d48413100011c20b74503d0561ba42f3f19ab274b77a9b7e894",
+      "obj": {
+        "bytes": 1040322,
+        "sha256": "fd33116971266a0d0c58086a1409fd4ecda67dd670f003e1891a295be2c11e25"
+      },
+      "glb": {
+        "bytes": 263544,
+        "sha256": "7b807060d4b1169bc83ab698c2716ca119dc6a2db4984ef1c73eb83264f218e9"
+      },
+      "material_face_ids_sha256": "b1531303e666b27dd43e2bb1b5c8e3430a535c5de0236d45c6005cbb9f3ddbee"
+    },
+    {
+      "index": 47,
+      "tick": 282,
+      "time_s": 1.9583333333333333,
+      "state_sha256": "6cff193920a572a4a2124f30ae5ded01b958304fa78c8b09975a30bb7a59120a",
+      "active_welds": 31,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4054,
+        "triangles": 8104,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.621877768672084
+      },
+      "geometry_sha256": "38897c9a363d357871f579e45fa6c9950d1d8a7326180cce87cd850655561335",
+      "obj": {
+        "bytes": 1040488,
+        "sha256": "23c3cf223d4d18b6df5fdd5b16fffe5e94311a8b74f056e7ff2108fa8a79e40e"
+      },
+      "glb": {
+        "bytes": 263544,
+        "sha256": "224e4f7273ccc8c051422f604738033daa825635dd090dfed8fc3f08e0a68ca8"
+      },
+      "material_face_ids_sha256": "b1531303e666b27dd43e2bb1b5c8e3430a535c5de0236d45c6005cbb9f3ddbee"
+    },
+    {
+      "index": 48,
+      "tick": 288,
+      "time_s": 2,
+      "state_sha256": "d218fd2afaf3ccf2979c171d7d49e2dadf63e22684686b7685038b351011f1e7",
+      "active_welds": 30,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4056,
+        "triangles": 8108,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62258315523902
+      },
+      "geometry_sha256": "e11c651b40c3d4465ad7fe6095bfb9eb80260cb3babff330e32c54095b536fdf",
+      "obj": {
+        "bytes": 1040563,
+        "sha256": "a0c5e8e35643f7df23b7fb6fd231097ec95d4db763148428bd14e6a76813eb7f"
+      },
+      "glb": {
+        "bytes": 263592,
+        "sha256": "9eab4e561df337ce703b073def1bb11f4ee47d015768f3a4ca0ff341038b2c02"
+      },
+      "material_face_ids_sha256": "0f9629d0a1f38890f0eed8c196138f5e450b9c043dc20234a81bb8b67c4bf503"
+    },
+    {
+      "index": 49,
+      "tick": 294,
+      "time_s": 2.0416666666666665,
+      "state_sha256": "857513256e4e1d5cc7a849739f1a8a9517af24b09eb4135b16c8b7c41b441d9e",
+      "active_welds": 30,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4056,
+        "triangles": 8108,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62299808547889
+      },
+      "geometry_sha256": "f49c35ab04c9894f6a6c72541880aec97a820b252192df9dcced2bf34fab2ceb",
+      "obj": {
+        "bytes": 1040565,
+        "sha256": "a50a22f680e93fae79370c7103ea2362becd3cdfdaa23f0204be7f4818a47b96"
+      },
+      "glb": {
+        "bytes": 263592,
+        "sha256": "4f66adda42d6c473dbc9f3b2d75613cf2b3a2d3e129b237c322326edfa320fe0"
+      },
+      "material_face_ids_sha256": "0f9629d0a1f38890f0eed8c196138f5e450b9c043dc20234a81bb8b67c4bf503"
+    },
+    {
+      "index": 50,
+      "tick": 300,
+      "time_s": 2.0833333333333335,
+      "state_sha256": "15c1bccfd2e256a6b1cd5188124386c84dcf40cab6b0e562d0991120b63f8d98",
+      "active_welds": 29,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4058,
+        "triangles": 8112,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623058906416796
+      },
+      "geometry_sha256": "1cf792497e093400e5a9724d792c7eacc1182a45c555c27b87453b99e653cf5e",
+      "obj": {
+        "bytes": 1040682,
+        "sha256": "72169ba57747dae70dda47536628ea1082ed757de8959e794a3725a6419ab2f9"
+      },
+      "glb": {
+        "bytes": 263640,
+        "sha256": "2a96d027d6a563d2fa4f48acc21001cfe3de0f385c36681be45c854b0cf6b446"
+      },
+      "material_face_ids_sha256": "b86dc89f5f4e65d1d57a3da0a6909627cce0e781a993f474b1edcc7373909433"
+    },
+    {
+      "index": 51,
+      "tick": 306,
+      "time_s": 2.125,
+      "state_sha256": "b5c7a318240b4d582ed2c3367f6245e2434352d72cf751b7e47b18599fb72fa0",
+      "active_welds": 29,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4058,
+        "triangles": 8112,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.622907733551905
+      },
+      "geometry_sha256": "5324f084362052da601b3e9f1096d2dcea2b07ddc133ecfbb28e64751da4a97b",
+      "obj": {
+        "bytes": 1040438,
+        "sha256": "44872514bf58852eed3bcd39a3d10096691a89a1048a49a543f7678671de4501"
+      },
+      "glb": {
+        "bytes": 263640,
+        "sha256": "24b3afae38d694a54c7a6d06a6be03205582f131be922fcc58c7c7566fa89947"
+      },
+      "material_face_ids_sha256": "b86dc89f5f4e65d1d57a3da0a6909627cce0e781a993f474b1edcc7373909433"
+    },
+    {
+      "index": 52,
+      "tick": 312,
+      "time_s": 2.1666666666666665,
+      "state_sha256": "6c9e1bde8eba11e33594619f2574ed47bdcab0838efa9915bc804aa9557b4e8b",
+      "active_welds": 28,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4060,
+        "triangles": 8116,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.622759630202033
+      },
+      "geometry_sha256": "d15c31663d1148db78cdf5f065b8d1214e56b65c9377c3cd4acc0a05688a902f",
+      "obj": {
+        "bytes": 1040570,
+        "sha256": "6f5696bd12854f31eb663fe5d1e9a9e6227c8367bc68ec41a5c5eea9511db6bc"
+      },
+      "glb": {
+        "bytes": 263688,
+        "sha256": "63a557164263cc1a2ae7299b8bee35accbbe16eb46bd6d42c4d48189cb2501e3"
+      },
+      "material_face_ids_sha256": "147ab9a6d4afe393f4d7760522fff5e64263f2fd61131e5d7e2f1044661bd7ce"
+    },
+    {
+      "index": 53,
+      "tick": 318,
+      "time_s": 2.2083333333333335,
+      "state_sha256": "c36ca2e38263af295e299463c2efb06ee1f67b9e520eaddd25403c4721113ff3",
+      "active_welds": 28,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4060,
+        "triangles": 8116,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.622787313740039
+      },
+      "geometry_sha256": "e9b732ffc03c08a5d1387b7fa7d2d6569754245860cf1879c76f312e25a64c64",
+      "obj": {
+        "bytes": 1040719,
+        "sha256": "fc500073f7bc7839fd88d1ceb6f5079dcd82ee43c447079d00bce24716592b61"
+      },
+      "glb": {
+        "bytes": 263688,
+        "sha256": "a7a716fbd774f1400c95801c3fd7356abdf178b8559649b997a99716a5dfdc58"
+      },
+      "material_face_ids_sha256": "147ab9a6d4afe393f4d7760522fff5e64263f2fd61131e5d7e2f1044661bd7ce"
+    },
+    {
+      "index": 54,
+      "tick": 324,
+      "time_s": 2.25,
+      "state_sha256": "0c820c2a6e232041409f9740d0a474c0fd2b98aaafa812993cceb0e7b17545c5",
+      "active_welds": 27,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4062,
+        "triangles": 8120,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623104955262512
+      },
+      "geometry_sha256": "81bcfd4db44ca334f7b43456af790100065fefe050e6e4a36b3e4d6faa38a9c5",
+      "obj": {
+        "bytes": 1040962,
+        "sha256": "b216398ca962e442df50066001f1d4b6e7590b162b5c943584dcc797c294169f"
+      },
+      "glb": {
+        "bytes": 263736,
+        "sha256": "f79456bd5f480635cb4df095ef3073f67581b528dd2a6acd8275b7f7bc0662eb"
+      },
+      "material_face_ids_sha256": "95b146b442bf5da9e9ca8e90e018dc2a243f246513a242165a21a3f04fe94686"
+    },
+    {
+      "index": 55,
+      "tick": 330,
+      "time_s": 2.2916666666666665,
+      "state_sha256": "86b37bdabaca97d00a5855ab8d2bb98290a75834c3cf2add2ab75db9645444c2",
+      "active_welds": 27,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4062,
+        "triangles": 8120,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623627803400714
+      },
+      "geometry_sha256": "db363b3d97c39cb2dd3b3480328b0695e0d10c87f56f416a721fd08edff912f2",
+      "obj": {
+        "bytes": 1040733,
+        "sha256": "7a91591f011fdb81933a633010bbd2dced4f40fb1455e320027ed00c23cb8912"
+      },
+      "glb": {
+        "bytes": 263736,
+        "sha256": "6facaf17de8fa62031a8de6f6774b1344e06b5123d8109841d1934b2233a046c"
+      },
+      "material_face_ids_sha256": "95b146b442bf5da9e9ca8e90e018dc2a243f246513a242165a21a3f04fe94686"
+    },
+    {
+      "index": 56,
+      "tick": 336,
+      "time_s": 2.3333333333333335,
+      "state_sha256": "7a95680a89e4fd5f4ea9216a938d6d2002b10a82bbeabf71b8deaeefbb1e02d1",
+      "active_welds": 26,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4064,
+        "triangles": 8124,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624079725961332
+      },
+      "geometry_sha256": "2dcb901a6990b85ddbaa81c153db8e2756b8edccd2a6c33d892b62613c68332a",
+      "obj": {
+        "bytes": 1041088,
+        "sha256": "92a03be3f5e66484a288fd93b6ae4494041e2e11bf454bc58ef4e5b6059a71b4"
+      },
+      "glb": {
+        "bytes": 263784,
+        "sha256": "7f748883b7b2b88f378533e78a74a0a1e65f4f4e15212dec309c8d09ef5c50f1"
+      },
+      "material_face_ids_sha256": "b41617b9c2ed0da1a654dea640b1bdd84f07f5514fa652ebc8c636db4dae5a9e"
+    },
+    {
+      "index": 57,
+      "tick": 342,
+      "time_s": 2.375,
+      "state_sha256": "73f3cca39293c038b9ca84f654abca5081e1731480742b2d73889072f8cb44a7",
+      "active_welds": 26,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4064,
+        "triangles": 8124,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624271455012513
+      },
+      "geometry_sha256": "8e531b9fd2200cd1fb1159d72b9d917fe9ef073637c1ff941ddecf108169b2c5",
+      "obj": {
+        "bytes": 1040704,
+        "sha256": "7e5d620a124cb867535033523db456f8829db1a0554ba81040832771e3be836e"
+      },
+      "glb": {
+        "bytes": 263784,
+        "sha256": "5038e0c7195d3b3ccc110c1cfcbcc6e395fd7fe8a87fde3841a1e1f5107b1932"
+      },
+      "material_face_ids_sha256": "b41617b9c2ed0da1a654dea640b1bdd84f07f5514fa652ebc8c636db4dae5a9e"
+    },
+    {
+      "index": 58,
+      "tick": 348,
+      "time_s": 2.4166666666666665,
+      "state_sha256": "9cb6470c6b0699bff97bd5a1bc302e7100c0333319950d7fa5a033f0612ec62f",
+      "active_welds": 25,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4066,
+        "triangles": 8128,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624340563484608
+      },
+      "geometry_sha256": "3cce975311be10b95d8c25c6f168130ba6a054f73ae3186babad71a6c09c421a",
+      "obj": {
+        "bytes": 1041402,
+        "sha256": "c0dc8a47620ce0ed81186c36b77b4682ad6d3cd877b27d4b544fd1b749ed1efc"
+      },
+      "glb": {
+        "bytes": 263832,
+        "sha256": "cb4d456599dbd28475191aeb31f1cf5c48030835475b2b2cc45514dd60c0f621"
+      },
+      "material_face_ids_sha256": "8db636816391a3c86f0a4ba9e87dda197508e06feb7aba5bbaf4b699860a1dc4"
+    },
+    {
+      "index": 59,
+      "tick": 354,
+      "time_s": 2.4583333333333335,
+      "state_sha256": "3e532f7fdf8fb79369f5661dfcfaed590090cbbab73a25e6dc49ca17d32f63bd",
+      "active_welds": 25,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4066,
+        "triangles": 8128,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62442968668418
+      },
+      "geometry_sha256": "f04a6961ae87b35d33bdd67743d5392bd76c82fddba6819ca407d0494e54f885",
+      "obj": {
+        "bytes": 1041329,
+        "sha256": "30c6c933ddf94e5cab8d71266beaf698f51bb63ea8d759babaa311fb9e6200d7"
+      },
+      "glb": {
+        "bytes": 263832,
+        "sha256": "deb3193e568e31707c1a90d73db80e7beff6d0e401b8127066a782c94a17f04e"
+      },
+      "material_face_ids_sha256": "8db636816391a3c86f0a4ba9e87dda197508e06feb7aba5bbaf4b699860a1dc4"
+    },
+    {
+      "index": 60,
+      "tick": 360,
+      "time_s": 2.5,
+      "state_sha256": "21aabe90dccf1e2922ae0bbeab1a85e6460ca190cc637e62bb028e36cc356a09",
+      "active_welds": 24,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4068,
+        "triangles": 8132,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624486067524167
+      },
+      "geometry_sha256": "0228fe85cbc60c0c8e7ce9ab9a123b326c6bf4a6146176a6b12ff876cadb3031",
+      "obj": {
+        "bytes": 1041221,
+        "sha256": "d48dc8251545cac27d2b8d9eca60e4f2ce0f83d7903275398e94383cc626ff7d"
+      },
+      "glb": {
+        "bytes": 263880,
+        "sha256": "477513d3d769d87892d3eacdc1dace1c635a98b3029fb89a3f9eb41b74099ed2"
+      },
+      "material_face_ids_sha256": "e13cf3e5d23c72e4efd67255b13b0f0909543e7514c20d896a3bfa1b4a0b5647"
+    },
+    {
+      "index": 61,
+      "tick": 366,
+      "time_s": 2.5416666666666665,
+      "state_sha256": "74e7ff79031af2b1f75d03c9e13e7f7d2c10ec47493ab4c6b7902df1f38b35a3",
+      "active_welds": 24,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4068,
+        "triangles": 8132,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624553125702091
+      },
+      "geometry_sha256": "91dd2e85db2ad9673d63c8b2c12e7550fbe6fe4ed4d9e9e0962148ea910b548e",
+      "obj": {
+        "bytes": 1041369,
+        "sha256": "64d6ead36bd99110c0be5e1546eca8551d7d0009f29034d8774a05a3461d133c"
+      },
+      "glb": {
+        "bytes": 263880,
+        "sha256": "70c29ac0f6a31cba106300a93332cea88e9341209ae3cd6faf44c4ec11ed2094"
+      },
+      "material_face_ids_sha256": "e13cf3e5d23c72e4efd67255b13b0f0909543e7514c20d896a3bfa1b4a0b5647"
+    },
+    {
+      "index": 62,
+      "tick": 372,
+      "time_s": 2.5833333333333335,
+      "state_sha256": "e6b754e87a9ddc33385298227a16f9d54d363d48cb193877783a9aeda2505628",
+      "active_welds": 23,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4070,
+        "triangles": 8136,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624675176424708
+      },
+      "geometry_sha256": "7f9197137fd65e979f11fd34206dd379393725d2482a0637051ed7c965def652",
+      "obj": {
+        "bytes": 1041601,
+        "sha256": "ec7e530c6c483c21a540977313ee2511b077cd251823d21b29174fbde8bd9671"
+      },
+      "glb": {
+        "bytes": 263928,
+        "sha256": "9b666e44c0bd223a4d54cfca1127ed00ebcd491c32f12ee7ec09da26ca949fa6"
+      },
+      "material_face_ids_sha256": "a4077cb27ba4e8457c7481d73c54d455e147744dc37f51bd1280df4709db3445"
+    },
+    {
+      "index": 63,
+      "tick": 378,
+      "time_s": 2.625,
+      "state_sha256": "cab8f4c148ec8257aed553df27136078e5cd0a16f7ee42a09205151947efc65d",
+      "active_welds": 23,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4070,
+        "triangles": 8136,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624811795593468
+      },
+      "geometry_sha256": "7fb898891c4af1aa00115a7d2fbfa4e07689a23b1ed1ff2a96ab6c9260f6b7ee",
+      "obj": {
+        "bytes": 1041587,
+        "sha256": "92c7e9861824c1d98627601f63eebcfa3b9c4709e1acfa68be6bc20b0437834c"
+      },
+      "glb": {
+        "bytes": 263928,
+        "sha256": "65a51cd4b6e5b44de05739febf9a1eb0bdeb56a204ca87935c591edd36106f7f"
+      },
+      "material_face_ids_sha256": "a4077cb27ba4e8457c7481d73c54d455e147744dc37f51bd1280df4709db3445"
+    },
+    {
+      "index": 64,
+      "tick": 384,
+      "time_s": 2.6666666666666665,
+      "state_sha256": "49bdf1e3cbe755f7f15bbb4f0ea1d40a02516b6bf22175b9469c5a3497895e2d",
+      "active_welds": 22,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4072,
+        "triangles": 8140,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624832776309328
+      },
+      "geometry_sha256": "67a22c9752e2559a41e7a24d945537392b3a9b6b1f08c5e3e6e2e4215716fb3a",
+      "obj": {
+        "bytes": 1041705,
+        "sha256": "a490b91f746a6aee0a314ad34ae81a931051bad73a98fe44ac676f5bb67cc07c"
+      },
+      "glb": {
+        "bytes": 263976,
+        "sha256": "fca017ecdd0da70a6f9c00d57efbb36e4d7388b18b6ab9d3b6abc4b48c93657f"
+      },
+      "material_face_ids_sha256": "46eee651f2919087e28b570c5d87359c1471c12a00b760eec7da424011759fdb"
+    },
+    {
+      "index": 65,
+      "tick": 390,
+      "time_s": 2.7083333333333335,
+      "state_sha256": "f237133bc09b4b0b7f5f03af65feb563186f2c33e32294b79907fb9c82b87fe4",
+      "active_welds": 22,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4072,
+        "triangles": 8140,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624751942463492
+      },
+      "geometry_sha256": "f6b01d40765f78bdd56bd6b29d98a44e8586d446d5308f02823764ae79978870",
+      "obj": {
+        "bytes": 1041731,
+        "sha256": "d68f407a8e0e3ae98a25dfc6f1c56ab3ea5d28524d2b7963bf58b2dd0ba4ffd8"
+      },
+      "glb": {
+        "bytes": 263976,
+        "sha256": "8b542a01f683170b6339cbd44c3e860e11f9b08e3faea302a19989db51c5a840"
+      },
+      "material_face_ids_sha256": "46eee651f2919087e28b570c5d87359c1471c12a00b760eec7da424011759fdb"
+    },
+    {
+      "index": 66,
+      "tick": 396,
+      "time_s": 2.75,
+      "state_sha256": "fee406e2876a2ed142b2d5562b9eac609e59d0c2713dda7f38abffb16ba75c3a",
+      "active_welds": 21,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4074,
+        "triangles": 8144,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624645010426924
+      },
+      "geometry_sha256": "cb70bff562460c9dae963dc3c252c45101af7ce6939b898b6984c2b9c98cc1a3",
+      "obj": {
+        "bytes": 1042029,
+        "sha256": "51434c81c9f39b95fa8ba92600c1d6c6cc7a3c9bb3bb56a8b240972dd859a54c"
+      },
+      "glb": {
+        "bytes": 264024,
+        "sha256": "8b942af6c00fcef631a382114104cad037b963f84b490da013390aa94d6853d3"
+      },
+      "material_face_ids_sha256": "5365535b1a9f8040319ba4da76d999dcba2746705cd066e614cae5127b7f99df"
+    },
+    {
+      "index": 67,
+      "tick": 402,
+      "time_s": 2.7916666666666665,
+      "state_sha256": "41adc46367b7a6ccff528be077620b2fe62fea82e13aa21615bd37ac34e56008",
+      "active_welds": 21,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4074,
+        "triangles": 8144,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624574639050016
+      },
+      "geometry_sha256": "fd4c17f58ef573901fb9eba1f8bcb769bdcf0177882c9ff597aac38dfa589f03",
+      "obj": {
+        "bytes": 1041279,
+        "sha256": "2096b9ff760238c5fa8e0c56fd5588facdcddb5ecccffa615d7d80368978ea87"
+      },
+      "glb": {
+        "bytes": 264024,
+        "sha256": "e4574d1cafe563af96a47eff4ce0481fdd46f74a965a5777dee5d407c88b2678"
+      },
+      "material_face_ids_sha256": "5365535b1a9f8040319ba4da76d999dcba2746705cd066e614cae5127b7f99df"
+    },
+    {
+      "index": 68,
+      "tick": 408,
+      "time_s": 2.8333333333333335,
+      "state_sha256": "e33eabab7cdd1f4fdc01aa744915ae2fd088ca8a38fea07951c75c83305f0aab",
+      "active_welds": 20,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4076,
+        "triangles": 8148,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624502163408891
+      },
+      "geometry_sha256": "44dc5da7847cf944292f61829387efe270cce2b1c02a3ba1643e98221a8a88a9",
+      "obj": {
+        "bytes": 1041583,
+        "sha256": "1a01224dc6197c7d6a132a9f6959636de57b748ab13ae18ae4714f3ca90d934b"
+      },
+      "glb": {
+        "bytes": 264072,
+        "sha256": "de3317d2d1f15e67f4b8525e255f413c5e4d722472807211ae59be655ecd46cd"
+      },
+      "material_face_ids_sha256": "b5978d9bdc0c9c1136367bb84402a8cd75cb8999ecd8be3dc1912798bc3940ad"
+    },
+    {
+      "index": 69,
+      "tick": 414,
+      "time_s": 2.875,
+      "state_sha256": "1e4a830721c8adc7ed5572e9c5b1413f93e765d5769f2d6a0c0e6e7a6ae3ec7b",
+      "active_welds": 20,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4076,
+        "triangles": 8148,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62444416258859
+      },
+      "geometry_sha256": "b4f9c8340edd0024d5965131630324d6ccd3f6cef731b7620dfd2d505145df7a",
+      "obj": {
+        "bytes": 1042393,
+        "sha256": "0d3588f67d61ace0f8227cdb61fc8d6e3bd1b20493e0e236bc9c99a8a17eae3d"
+      },
+      "glb": {
+        "bytes": 264072,
+        "sha256": "4ac5774156985f38bb1e07c07d0e986e45ad5489ece0e2901777b6efefeb1f52"
+      },
+      "material_face_ids_sha256": "b5978d9bdc0c9c1136367bb84402a8cd75cb8999ecd8be3dc1912798bc3940ad"
+    },
+    {
+      "index": 70,
+      "tick": 420,
+      "time_s": 2.9166666666666665,
+      "state_sha256": "a508320ccd50c0140de3acfc922dae31f7629d9289d6ae144f038f6ce6f4114f",
+      "active_welds": 19,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4078,
+        "triangles": 8152,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624402719544948
+      },
+      "geometry_sha256": "79c486530dd57e915ad3665ef9bbf349203bbbef80d4e28d08a7c3fcaec369c3",
+      "obj": {
+        "bytes": 1042379,
+        "sha256": "105894127b85c084366fa1af5ed132e5df34785cbe49b3824513c2d7e0122504"
+      },
+      "glb": {
+        "bytes": 264120,
+        "sha256": "77de93affa30066a9209992d8c3b37592d89392aac8ed7e175eb0b9d359d833d"
+      },
+      "material_face_ids_sha256": "16b3ab084f83a3fa81f5affd3888032247dc037815d22e9c764c1ff467b9e5ba"
+    },
+    {
+      "index": 71,
+      "tick": 426,
+      "time_s": 2.9583333333333335,
+      "state_sha256": "b209751ea3477ea8a034bc2f8a93153795adbb610e8bcbc422c56adf1aa1e5d2",
+      "active_welds": 19,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4078,
+        "triangles": 8152,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624366883007859
+      },
+      "geometry_sha256": "acac1864f1ab3fed903799e42e3a60abe320d13f91ace5adb7c6be8cb2d41b05",
+      "obj": {
+        "bytes": 1042264,
+        "sha256": "e64b7e4a061bb6d1c2a5fd817f55eb7aaca90d79ac35ceb148760f7835db5564"
+      },
+      "glb": {
+        "bytes": 264124,
+        "sha256": "05d7d74eed10f29e47e2ef6196ac7a27118664de187e47cfa2766e3875e54257"
+      },
+      "material_face_ids_sha256": "16b3ab084f83a3fa81f5affd3888032247dc037815d22e9c764c1ff467b9e5ba"
+    },
+    {
+      "index": 72,
+      "tick": 432,
+      "time_s": 3,
+      "state_sha256": "7ea6fe237406eb5a2c39c1fa5c8bf6f1009e3f337fc8b880970971ecf234b29b",
+      "active_welds": 18,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4080,
+        "triangles": 8156,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624262896049162
+      },
+      "geometry_sha256": "9debd4ae91578049754f51fd3f7b17ddd5595ac0051fc62522ef7736c020244d",
+      "obj": {
+        "bytes": 1042584,
+        "sha256": "e9d7fbd684dcc76b9d3084e15cf75660d229f286a4008683b3eaa923e8b1aa5c"
+      },
+      "glb": {
+        "bytes": 264168,
+        "sha256": "159a54853c741d0f8379511744c84a6715303e04cccdff284e115174310d7012"
+      },
+      "material_face_ids_sha256": "9c8474a00a673a9afd36615d5c56a43726c8f9b7680bc8f646772679459b91c2"
+    },
+    {
+      "index": 73,
+      "tick": 438,
+      "time_s": 3.0416666666666665,
+      "state_sha256": "f24c029a105701ad20e18997b7eef76bdf3269d176d571b1696c4719ef287b61",
+      "active_welds": 18,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4080,
+        "triangles": 8156,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624117833796069
+      },
+      "geometry_sha256": "d1212b716d8b97f663c43457674be1f303a6dbef1ad4870bb761ec19103e9a52",
+      "obj": {
+        "bytes": 1042055,
+        "sha256": "61628c01b3f4cd61355c8488545dd16083bda1377bc99ddf6a90b291d259b466"
+      },
+      "glb": {
+        "bytes": 264168,
+        "sha256": "37e12b01ac01509f48d658215f10b2870ef1c95d1f2c2d3a4ed85c37e75850b9"
+      },
+      "material_face_ids_sha256": "9c8474a00a673a9afd36615d5c56a43726c8f9b7680bc8f646772679459b91c2"
+    },
+    {
+      "index": 74,
+      "tick": 444,
+      "time_s": 3.0833333333333335,
+      "state_sha256": "0858032a98534967bc155cc1c1926cb692d00e17d539b873506840ea518c2ec6",
+      "active_welds": 17,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4082,
+        "triangles": 8160,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.624003073214082
+      },
+      "geometry_sha256": "5fe51d326162df1202a806e348616eea025b8b3fe9deed69f3b7d2685a9b21a9",
+      "obj": {
+        "bytes": 1042521,
+        "sha256": "6b9332206018e2726b058ffe34327545a14e7c4308279e931d61e35a7a5a18d5"
+      },
+      "glb": {
+        "bytes": 264216,
+        "sha256": "f2fd1419fc9e0c7a292c95c658ba64c198ebf1527416cd9bf848ff16d6176e6f"
+      },
+      "material_face_ids_sha256": "c3b617c42186d34ecb79c4f0009b4e458ca1eb18b89474a8de0273bdee1e1a09"
+    },
+    {
+      "index": 75,
+      "tick": 450,
+      "time_s": 3.125,
+      "state_sha256": "32ceb7a52d7fed2c3a2140f49296266571e126ba5cd6d352a4fb161e3302c620",
+      "active_welds": 17,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4082,
+        "triangles": 8160,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623950425378467
+      },
+      "geometry_sha256": "e7ca9a8cc922b75d03970ad4f27cf9a7b723af3f62fcac01baf150fee9620b97",
+      "obj": {
+        "bytes": 1042528,
+        "sha256": "5cc97b93d41a6ed1dec94fe9b613e8ee8e57a67474ce2628100dc41f9e8dcf84"
+      },
+      "glb": {
+        "bytes": 264212,
+        "sha256": "daf011eb8b9d5d6bec6806bf9dd307892c13fca9fe826e58cb23347857f3a995"
+      },
+      "material_face_ids_sha256": "c3b617c42186d34ecb79c4f0009b4e458ca1eb18b89474a8de0273bdee1e1a09"
+    },
+    {
+      "index": 76,
+      "tick": 456,
+      "time_s": 3.1666666666666665,
+      "state_sha256": "02fdb96398291ade2ac9654f502364b2d50abdf5c97f83de3ec0e29b5d8713db",
+      "active_welds": 16,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4084,
+        "triangles": 8164,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623887786440315
+      },
+      "geometry_sha256": "ea285b9652802ddadfdc31c7c677e50fa4cbcc27bff0d133dce4a4b57f55d985",
+      "obj": {
+        "bytes": 1042679,
+        "sha256": "d0309a1cadf1b58dcf2ebbb369d70292c533c0f6d3960c79800ceaf6f5f97401"
+      },
+      "glb": {
+        "bytes": 264264,
+        "sha256": "475c088bfa49baf0f6f7ec7ff170d71e711be4dad95603eff3bc14e119fe8dc0"
+      },
+      "material_face_ids_sha256": "80e647c558672c9ad78ee05c4accc0606c5a39b85b503d63ee6947d9295ee8e0"
+    },
+    {
+      "index": 77,
+      "tick": 462,
+      "time_s": 3.2083333333333335,
+      "state_sha256": "1a5ab2019e39ed6baea6a4fa21715ac5579da1f6f249435bf86255b1195f6825",
+      "active_welds": 16,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4084,
+        "triangles": 8164,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62378020434987
+      },
+      "geometry_sha256": "345a407dc5129276353738f800275b4cce145a23240cedbd2dd2b6af8c4be582",
+      "obj": {
+        "bytes": 1042799,
+        "sha256": "47b22d904740acbf9e32e8c6d3d47227d28a1b7de27abf3ed2b2f6a53cf90d58"
+      },
+      "glb": {
+        "bytes": 264264,
+        "sha256": "9412a92340e3b9213477747fb51cda08d0fcf5b3bcf83c71ccd9710efb5c38e7"
+      },
+      "material_face_ids_sha256": "80e647c558672c9ad78ee05c4accc0606c5a39b85b503d63ee6947d9295ee8e0"
+    },
+    {
+      "index": 78,
+      "tick": 468,
+      "time_s": 3.25,
+      "state_sha256": "675b000a997a328c4651195c36038dd10e46872a57ce9ed11e542cf3599d27ec",
+      "active_welds": 15,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4086,
+        "triangles": 8168,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623713745008425
+      },
+      "geometry_sha256": "e06561bc2229fd5b8317a837204ccb568bee734a2c146e81c4fa5dedfdc401a9",
+      "obj": {
+        "bytes": 1043325,
+        "sha256": "f7a4c6ad2e1a26c1ee9804861b698f84d4528abf8b0f5b3a1e4cd1879844a484"
+      },
+      "glb": {
+        "bytes": 264312,
+        "sha256": "258d6ba11e0a965e6cebb0b46b1738d3a5deee2591299555d7e529aae057213d"
+      },
+      "material_face_ids_sha256": "b9cf1b3441b8f114e3815e43004b2ca41caa6f352fa711c09228e37c6f267f92"
+    },
+    {
+      "index": 79,
+      "tick": 474,
+      "time_s": 3.2916666666666665,
+      "state_sha256": "49f4098e147163e03dbb75d4d85219b5b1c94b380995789312e5c87d7ef3d36a",
+      "active_welds": 15,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4086,
+        "triangles": 8168,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623710454723811
+      },
+      "geometry_sha256": "5c31cf3d724c2c00f7943a509c688514fd3204129845ae494a2d19b9dc710a1b",
+      "obj": {
+        "bytes": 1042861,
+        "sha256": "8161436025c28c55d3f00539377999c65c5c81ddf8205b05e85820278d6a6457"
+      },
+      "glb": {
+        "bytes": 264312,
+        "sha256": "b31aa3906f36453eccc599332a8d4546a8bf8ae961e9513b9064bfa60be7baf7"
+      },
+      "material_face_ids_sha256": "b9cf1b3441b8f114e3815e43004b2ca41caa6f352fa711c09228e37c6f267f92"
+    },
+    {
+      "index": 80,
+      "tick": 480,
+      "time_s": 3.3333333333333335,
+      "state_sha256": "eefcf858acdd4ce80f21188cc89c9937e6d02e05f9164af392475dda1285ee92",
+      "active_welds": 14,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4088,
+        "triangles": 8172,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623686329706297
+      },
+      "geometry_sha256": "d2cd4b1e49c29ca9d841a912679c181e2ca7218e9fb8d0ef4ac9252b1c0974dc",
+      "obj": {
+        "bytes": 1043110,
+        "sha256": "f171a20b3a3b316accb76efe61330a4eacef7155c24ccac66fc8f1d8cd7cbc7d"
+      },
+      "glb": {
+        "bytes": 264364,
+        "sha256": "90e569cc64d69a226f73165305d208cbd9fd20bb43d3ea1cf9037b5fae665a3b"
+      },
+      "material_face_ids_sha256": "56bf3e55b9f623a70b14e649c73adffb7b4167c58b6b033d4f2283ff8eea5ed3"
+    },
+    {
+      "index": 81,
+      "tick": 486,
+      "time_s": 3.375,
+      "state_sha256": "f4b06ae6e47aee93543282a0df856b18606b10b87466f184b7dea68edfa17945",
+      "active_welds": 14,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4088,
+        "triangles": 8172,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623611435189778
+      },
+      "geometry_sha256": "b76b7e5f764d9305f24793cebe89ae447e12d7dfd8a167ca6b1035af2f8c38cf",
+      "obj": {
+        "bytes": 1043276,
+        "sha256": "3128abf2339a0ee8fad4029c872184fa20f0910dab8a8a8e8c3a403983615080"
+      },
+      "glb": {
+        "bytes": 264360,
+        "sha256": "ee5dcfb628d3d7c92538b3ef1d87fc73c2dac30b7e4fa9cbb3d47ecfc5a4c82e"
+      },
+      "material_face_ids_sha256": "56bf3e55b9f623a70b14e649c73adffb7b4167c58b6b033d4f2283ff8eea5ed3"
+    },
+    {
+      "index": 82,
+      "tick": 492,
+      "time_s": 3.4166666666666665,
+      "state_sha256": "f7039e487348927d003e229632b22a68a27a76985065729b80bcdb65f7f3008a",
+      "active_welds": 13,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4090,
+        "triangles": 8176,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62357568662712
+      },
+      "geometry_sha256": "f5ee3bce4537e98a6608ef9e5f9b69b797adcc7b495b9faec48ae258ec877437",
+      "obj": {
+        "bytes": 1043495,
+        "sha256": "20c5686ef220c4d83838967018f77da272ebfe48d1a0140077a4b6047d3b6273"
+      },
+      "glb": {
+        "bytes": 264408,
+        "sha256": "0bba1df66072aa3c3db3104d37686404b26bf8d025042a2523bc34fa30416b8b"
+      },
+      "material_face_ids_sha256": "f4e2f97221cd89984351000a9469b0eb3e5f68b1c5abc7557d55420988f7dee6"
+    },
+    {
+      "index": 83,
+      "tick": 498,
+      "time_s": 3.4583333333333335,
+      "state_sha256": "42400dbd008668e6fd1579636d16f35c46f1234675a30181c81faecf1a8d6a6e",
+      "active_welds": 13,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4090,
+        "triangles": 8176,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623590336140715
+      },
+      "geometry_sha256": "d3465f01d2af6784b95339ea01a83256d8444a1f4b041ac236f547c34f22f459",
+      "obj": {
+        "bytes": 1043037,
+        "sha256": "eaeb9b526c90e3f83bab3387da7b1dcf446f7b1dc4a5f048575f97cd97baaf51"
+      },
+      "glb": {
+        "bytes": 264408,
+        "sha256": "12c92849035a32dff50b349bedae615914aa7dd15930f554791ec9ca5d02cd18"
+      },
+      "material_face_ids_sha256": "f4e2f97221cd89984351000a9469b0eb3e5f68b1c5abc7557d55420988f7dee6"
+    },
+    {
+      "index": 84,
+      "tick": 504,
+      "time_s": 3.5,
+      "state_sha256": "d76c452f4659130b1cb3b9e3e8b609e81b193e73dddda1827f44005e95005c2f",
+      "active_welds": 12,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4092,
+        "triangles": 8180,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623619842039247
+      },
+      "geometry_sha256": "0e97c430b71644de1e3ea4b738ce9385dee4a9cfcdf8aa21ef1d0236cb2b3f17",
+      "obj": {
+        "bytes": 1043426,
+        "sha256": "b6153bb7529f4662a2f1f6a22a7b2c1ac9509348dc089cfa469ded0c51813b87"
+      },
+      "glb": {
+        "bytes": 264456,
+        "sha256": "caa74256559a464fdbddb9581c579812f922bcf8487fc6cbbc68c52473dc5d13"
+      },
+      "material_face_ids_sha256": "e9eeb5824683c81fab04925ee194ba5f644456fb86a8fc0db16663fd6a0628dd"
+    },
+    {
+      "index": 85,
+      "tick": 510,
+      "time_s": 3.5416666666666665,
+      "state_sha256": "3540104d0aebfc358723de50753fa5dad2b8e4ec2ab797175ee8d689e83b6cda",
+      "active_welds": 12,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4092,
+        "triangles": 8180,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623596119062805
+      },
+      "geometry_sha256": "a176ef0e8299bc9e078c75b7e5da886bb58aef236af8c9d0879c43a2bc0be7eb",
+      "obj": {
+        "bytes": 1043057,
+        "sha256": "169d11405046110be8109cb0028a6d1bf4f62f43801f86e9b924f5ed8bd6eaae"
+      },
+      "glb": {
+        "bytes": 264456,
+        "sha256": "f404d68a7a271e6729a1c1a469097659a29b207c629ab518bed241004a4cc880"
+      },
+      "material_face_ids_sha256": "e9eeb5824683c81fab04925ee194ba5f644456fb86a8fc0db16663fd6a0628dd"
+    },
+    {
+      "index": 86,
+      "tick": 516,
+      "time_s": 3.5833333333333335,
+      "state_sha256": "1882d3b677c3db61b0b54b6b7a93ab9a127c80eb7b2a8a84e75723330a534031",
+      "active_welds": 11,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4094,
+        "triangles": 8184,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62363529984851
+      },
+      "geometry_sha256": "4822b3f5a03abfd74c3545ce9bfceea5b43aeb29c525f47312c300eae3761012",
+      "obj": {
+        "bytes": 1043809,
+        "sha256": "7ef339d4f4d186eb0cb7bd5ba4ea0c170ed25b2a117423a7cb4ae97962a3a39a"
+      },
+      "glb": {
+        "bytes": 264504,
+        "sha256": "8922bf32d46c1eaccedde7604a677858742c29d93fcb1d68f348b83d8bb43276"
+      },
+      "material_face_ids_sha256": "5ae4dbc875b756e1d12ae186b90a240c249eecba1ab3bb9509cda3e2290f161d"
+    },
+    {
+      "index": 87,
+      "tick": 522,
+      "time_s": 3.625,
+      "state_sha256": "41dba4fde5a7c69d2e3f04cd4cf9db314f5b89c944a74f0c8dc08e372ab9055f",
+      "active_welds": 11,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4094,
+        "triangles": 8184,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62362911698537
+      },
+      "geometry_sha256": "357d2236a17e39aeed2aab48c011880f6d8f11361eb496f4f7aa219a892e2554",
+      "obj": {
+        "bytes": 1043656,
+        "sha256": "e49b69509e27bc0ced4c6687eb5ad0061a6f359e24c6ad7807994b618d6db301"
+      },
+      "glb": {
+        "bytes": 264504,
+        "sha256": "451d62ded7738181d618da8e1ac438a1353a1dd4256b2bbd6f716c787c1840ba"
+      },
+      "material_face_ids_sha256": "5ae4dbc875b756e1d12ae186b90a240c249eecba1ab3bb9509cda3e2290f161d"
+    },
+    {
+      "index": 88,
+      "tick": 528,
+      "time_s": 3.6666666666666665,
+      "state_sha256": "87d396372f4b13bceaf566598f153de3637cb5e691026da07d0316d20be8a4de",
+      "active_welds": 10,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4096,
+        "triangles": 8188,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623615522125343
+      },
+      "geometry_sha256": "7315f25c09c18f539a203cab66216ff4c4eeb77e654f2a3601c5d8928350f334",
+      "obj": {
+        "bytes": 1043279,
+        "sha256": "96864d38550b13a1493b1afe69b6f628635011be9f4919242f78cb65cab6e6d8"
+      },
+      "glb": {
+        "bytes": 264552,
+        "sha256": "bafd0cb0e9bf09a9e954865d9d28363aeb71e90fcc2b7f7792ba633d2c24eeb0"
+      },
+      "material_face_ids_sha256": "17fbdaa25672f363a131e62f6172e36e3c69d4bf3f6bdb1d9d2a4a14b18c4155"
+    },
+    {
+      "index": 89,
+      "tick": 534,
+      "time_s": 3.7083333333333335,
+      "state_sha256": "820f8f7bc8d8abb45156ca4e1ee22ea0a2c73507ed9d02c5442555dd7aae6dbe",
+      "active_welds": 10,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4096,
+        "triangles": 8188,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623614038179753
+      },
+      "geometry_sha256": "6726220ba1d863c5159f48a7aad10a711c985808605f44d7074eaed4b6a31665",
+      "obj": {
+        "bytes": 1044114,
+        "sha256": "c3bcf9866f2186c052c31dcb896593b73580b85463c70bbc48bbffca5961bf7f"
+      },
+      "glb": {
+        "bytes": 264552,
+        "sha256": "4888836d1edf6cbfc560d96d9f3d6f375ec47438851120f17fec0555370bda5c"
+      },
+      "material_face_ids_sha256": "17fbdaa25672f363a131e62f6172e36e3c69d4bf3f6bdb1d9d2a4a14b18c4155"
+    },
+    {
+      "index": 90,
+      "tick": 540,
+      "time_s": 3.75,
+      "state_sha256": "2ccf31e5507612924cc1e42ec99883eeb5ce4b08740d468fb577f5ada499c1ba",
+      "active_welds": 9,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4098,
+        "triangles": 8192,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623691498983575
+      },
+      "geometry_sha256": "0695bedf1905bb3c55c4424c71fe31ef194840767c479805dc57476997245ebe",
+      "obj": {
+        "bytes": 1043895,
+        "sha256": "8db1382a3c98dc974765eb81aa9cc0714fa278fec5e95abbaf0e05cddda0b756"
+      },
+      "glb": {
+        "bytes": 264596,
+        "sha256": "afe2b2a81f9d2b19b2e4dac1500d50a134975302d30a91f1ad9232ae4eddf05f"
+      },
+      "material_face_ids_sha256": "b3672aadceb46463da2fe5b7c00e909f2aa43379b2c4dd2ce36ab9d5b3522819"
+    },
+    {
+      "index": 91,
+      "tick": 546,
+      "time_s": 3.7916666666666665,
+      "state_sha256": "bad54b3da25a0a1b8f6eab0fc5ff73b1b3509fb3e1f138b3e531b31a75b504c7",
+      "active_welds": 9,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4098,
+        "triangles": 8192,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623720191721437
+      },
+      "geometry_sha256": "c3c964f6969411c33efbab8201b80da6a3ef0b45f8d26bc4d1f0cd17f802db1d",
+      "obj": {
+        "bytes": 1044156,
+        "sha256": "af41db1fca1b167aafda770d3a343e5168ace76ea13a6dc7a405393f3bf2d609"
+      },
+      "glb": {
+        "bytes": 264600,
+        "sha256": "5d95ef23724ace9826fc33658e10d56ef5273ac472457d6d98eaa4765ec6d151"
+      },
+      "material_face_ids_sha256": "b3672aadceb46463da2fe5b7c00e909f2aa43379b2c4dd2ce36ab9d5b3522819"
+    },
+    {
+      "index": 92,
+      "tick": 552,
+      "time_s": 3.8333333333333335,
+      "state_sha256": "ced57a3e097d5dc3502304e45a177f759fdd032265ab094b1e9a55e97de20b20",
+      "active_welds": 8,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4100,
+        "triangles": 8196,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623755826073989
+      },
+      "geometry_sha256": "7e6a29f444bb879f9968091914fc56c2db9976d7346379a4c38fdb679da519a1",
+      "obj": {
+        "bytes": 1044438,
+        "sha256": "dc21a12f7d06657a7d44e935c3913fb7ddab61b4f7a973e2cb870e90492cb7f6"
+      },
+      "glb": {
+        "bytes": 264648,
+        "sha256": "c0d7ffd86dad9b04f20f9e86a85d5c35bdb6d45ad7b1bf138ab663f35197bf8e"
+      },
+      "material_face_ids_sha256": "35babd9e5e6b34d9abbc66d7f18816acce5dd7f8fcf301b768266f7ffe17128d"
+    },
+    {
+      "index": 93,
+      "tick": 558,
+      "time_s": 3.875,
+      "state_sha256": "f7c39aef9c3f50e10099fab0b4ede9e03a940cf88a25529a55b0e9be1f15310a",
+      "active_welds": 8,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4100,
+        "triangles": 8196,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623745320388664
+      },
+      "geometry_sha256": "c8b0406535d771af8017814a2e004358299d0d7ccd34cd78471b3e19d7406eb2",
+      "obj": {
+        "bytes": 1043911,
+        "sha256": "1b32efd288707236bfc9b92bdaf2f75139d08f8bbfe9a373a1e6193d994fa5fc"
+      },
+      "glb": {
+        "bytes": 264648,
+        "sha256": "49f7d9ec6d720b77c294ceaf6c2adf53ff00368a5822bc054c3c410112c6af3d"
+      },
+      "material_face_ids_sha256": "35babd9e5e6b34d9abbc66d7f18816acce5dd7f8fcf301b768266f7ffe17128d"
+    },
+    {
+      "index": 94,
+      "tick": 564,
+      "time_s": 3.9166666666666665,
+      "state_sha256": "a834f83e0252cfdede8ca5580ab5fc108e9db030482ea2aca52b6fd5abde4992",
+      "active_welds": 7,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4102,
+        "triangles": 8200,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623806320256556
+      },
+      "geometry_sha256": "f5ec4191f2cb1e2bd2b9f32537a5e5e770fdc46c3d278df450bf4f74097a7b0f",
+      "obj": {
+        "bytes": 1044607,
+        "sha256": "722d62bfd84533bdef6cbe46ff1915702624533bc95de3bf99375a78d12f3b7d"
+      },
+      "glb": {
+        "bytes": 264696,
+        "sha256": "a641f937febb155963faaa020fa576c2a41418fe770d7fbd2f9abee9f07a2887"
+      },
+      "material_face_ids_sha256": "4b9ecf65ad642a62536c704aca5f765d57954fc2bad871d7b8b2c30ca8efa037"
+    },
+    {
+      "index": 95,
+      "tick": 570,
+      "time_s": 3.9583333333333335,
+      "state_sha256": "a8fee02ea6bc5055987f03a94028962ae2d89fd994eeda9b1e2333fe30fd3244",
+      "active_welds": 7,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4102,
+        "triangles": 8200,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623753085311733
+      },
+      "geometry_sha256": "728dbd8e19e1f6cc3b4ca97f7b33bdad13767da3eafb5cea069330e4bab6b063",
+      "obj": {
+        "bytes": 1044869,
+        "sha256": "e607c883b9c80f3f9864ca13b70df7aa57b3d9cd818c60de0399f4ee24550fec"
+      },
+      "glb": {
+        "bytes": 264696,
+        "sha256": "a84e792c3daecac3ce85bcc449a59ffff18bb7a133d53ecad694bbecab261633"
+      },
+      "material_face_ids_sha256": "4b9ecf65ad642a62536c704aca5f765d57954fc2bad871d7b8b2c30ca8efa037"
+    },
+    {
+      "index": 96,
+      "tick": 576,
+      "time_s": 4,
+      "state_sha256": "9d3c191d858b16c5c38cb55326b8310453a269097ab66652ffcdf1077053bf5d",
+      "active_welds": 6,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4104,
+        "triangles": 8204,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623706618372188
+      },
+      "geometry_sha256": "a474464dd340d882af50bf56ea7d14637d59288dc2d167b116c19679ab4cba6a",
+      "obj": {
+        "bytes": 1044767,
+        "sha256": "c769179415fff768de3d1bcb59dea04b751630b511351db4d8c8bd879a158f53"
+      },
+      "glb": {
+        "bytes": 264744,
+        "sha256": "8a3b1c2eba9a82f7fbba8cb50021cd0000b0163f2abb90d0e24c22a2d0de9cc8"
+      },
+      "material_face_ids_sha256": "5afef84e7b78c73c35c89f451e07b3b412a17af965be9604f7706e48dfbd14b8"
+    },
+    {
+      "index": 97,
+      "tick": 582,
+      "time_s": 4.041666666666667,
+      "state_sha256": "986099e96d99a904d413984a8d03a03cba21bcc67886c13d2ea94c4ff4564bad",
+      "active_welds": 6,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4104,
+        "triangles": 8204,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62356807615241
+      },
+      "geometry_sha256": "edcdb2e228c11604349e66b248ef17258666691e51915c60e530583d1a64a0fb",
+      "obj": {
+        "bytes": 1044495,
+        "sha256": "7350d78cdba346c08e4f258187154164eeaca24e0bcb817a7ec2501d20eeadf7"
+      },
+      "glb": {
+        "bytes": 264744,
+        "sha256": "7bc5c8c461588a8cd78387d72c942661241f09ae2c4148e23d45101c328dd950"
+      },
+      "material_face_ids_sha256": "5afef84e7b78c73c35c89f451e07b3b412a17af965be9604f7706e48dfbd14b8"
+    },
+    {
+      "index": 98,
+      "tick": 588,
+      "time_s": 4.083333333333333,
+      "state_sha256": "0edae90fb0d5594d7c489e30888bcc95afd1b27c56a4cea1f7a7a83359915496",
+      "active_welds": 5,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4106,
+        "triangles": 8208,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623567969122723
+      },
+      "geometry_sha256": "802d87fc703f2393a1558c3cf2adde617151af6e5949da5b08481b27c059a864",
+      "obj": {
+        "bytes": 1045135,
+        "sha256": "718aeb0d750c6b98cbb36603e4ea87013687ac6eaceb1e608b99c8a4b32c4960"
+      },
+      "glb": {
+        "bytes": 264792,
+        "sha256": "49ea308aa380eb41d0bbd3159cf9837f21ced6cb3018cf1058e1553b63eca977"
+      },
+      "material_face_ids_sha256": "aad2b4cf14fa1f6492a09be15c791eab7284ada65cdff8356d64a35034e717a9"
+    },
+    {
+      "index": 99,
+      "tick": 594,
+      "time_s": 4.125,
+      "state_sha256": "8c0471d605ca94cbc880b97e92086b61343f141ab8a151561220eb78eed9198d",
+      "active_welds": 5,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4106,
+        "triangles": 8208,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623462216505052
+      },
+      "geometry_sha256": "d2b195caeb621fd75bdf7d5d62b4e95eb1fe389fb58f8b0bdf98e3ddf9e60ee0",
+      "obj": {
+        "bytes": 1044668,
+        "sha256": "915d55b479c4e9583a7b77e40b4746b6ddf068f0e4e07db3ee239da44a188ebd"
+      },
+      "glb": {
+        "bytes": 264792,
+        "sha256": "5fc866ffeb0a44b87d6d497944b7d9284fbdb635bc0de6eb27a58184a24dc727"
+      },
+      "material_face_ids_sha256": "aad2b4cf14fa1f6492a09be15c791eab7284ada65cdff8356d64a35034e717a9"
+    },
+    {
+      "index": 100,
+      "tick": 600,
+      "time_s": 4.166666666666667,
+      "state_sha256": "c70e96caa8ae1322ecc0761d7afc1e6633f8b0d464fbececb197c4fe3790a417",
+      "active_welds": 4,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4108,
+        "triangles": 8212,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623380367763382
+      },
+      "geometry_sha256": "02c8c1d4be7ebf95fc33b288deafe85e25ef4bf1b42734923faf4917e5d234c3",
+      "obj": {
+        "bytes": 1044651,
+        "sha256": "24f4827fbeeffa66f75132cd6869056653118a8637765fa77cbfbd7e1215e401"
+      },
+      "glb": {
+        "bytes": 264840,
+        "sha256": "14a13d378c7c9f834776c6f9adb041838c4c093c22bfa2d8f86952c9b551bad7"
+      },
+      "material_face_ids_sha256": "77fafecbd13bea6a72cecb62bcc8b4d1dd4450937f90eb2bdfff48986e98d5ac"
+    },
+    {
+      "index": 101,
+      "tick": 606,
+      "time_s": 4.208333333333333,
+      "state_sha256": "82876bb8f056bddef695ff97cf946af422185c45dc5d7121e1d85f50d67cf9a0",
+      "active_welds": 4,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4108,
+        "triangles": 8212,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623232089800661
+      },
+      "geometry_sha256": "5faf6efb29bb3e674d45cd2395519a0440ba9cfd7643c9d11dd4e8ba2774c8d0",
+      "obj": {
+        "bytes": 1044771,
+        "sha256": "27e97ec05a0770b2f3d72f32af4ed1a4c76e27654bcff982883805cbe51beee0"
+      },
+      "glb": {
+        "bytes": 264840,
+        "sha256": "dd4a3c8882a473c9f1143086ba6d3c137e463f8ece2ba69e41ca9c22ea825dbf"
+      },
+      "material_face_ids_sha256": "77fafecbd13bea6a72cecb62bcc8b4d1dd4450937f90eb2bdfff48986e98d5ac"
+    },
+    {
+      "index": 102,
+      "tick": 612,
+      "time_s": 4.25,
+      "state_sha256": "13f88b9d2e7b8cc68e0147a0bcf8ff12281d02be7c26920b2e12004bb7ac0009",
+      "active_welds": 3,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4110,
+        "triangles": 8216,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623211466496423
+      },
+      "geometry_sha256": "ef23e6c7b92eedb3991a88d683a309d54b36df3a5ff2b017e8e9b9288f4607e4",
+      "obj": {
+        "bytes": 1044876,
+        "sha256": "a466cdc9babd7b74dac5e634e719c46ebd3f10d56cdb479032c0877b0aef1951"
+      },
+      "glb": {
+        "bytes": 264888,
+        "sha256": "32b65afc7735727167818c9c3b8433c8a03b561a5c78806bed7889ef5bfef834"
+      },
+      "material_face_ids_sha256": "2d5a368550d7f6b0ac15663bfc2392057be67bfb790d9868ddd953677414026f"
+    },
+    {
+      "index": 103,
+      "tick": 618,
+      "time_s": 4.291666666666667,
+      "state_sha256": "1abfbc0e35c0298d021f5db6c783a07b4a6d4b5c70565462d06b91c0e3fc9824",
+      "active_welds": 3,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4110,
+        "triangles": 8216,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.623052003564764
+      },
+      "geometry_sha256": "eadc05adb23cbe629ce48217291b4a3e6c2fd438e6bf458be9fece7e41453525",
+      "obj": {
+        "bytes": 1045055,
+        "sha256": "2ca1d1abc7489dfeeed218f2115b101655f1c4007137bc387a58970d048db963"
+      },
+      "glb": {
+        "bytes": 264888,
+        "sha256": "276f09b7c7704c8df4de8f6538e19bbe7767d3994abc85884bb5901cf7bff4b5"
+      },
+      "material_face_ids_sha256": "2d5a368550d7f6b0ac15663bfc2392057be67bfb790d9868ddd953677414026f"
+    },
+    {
+      "index": 104,
+      "tick": 624,
+      "time_s": 4.333333333333333,
+      "state_sha256": "ac35612a60234e90c412ddee607adc6fbc5aa50d89d72903da10fd605634d3e7",
+      "active_welds": 2,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4112,
+        "triangles": 8220,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.622949695740497
+      },
+      "geometry_sha256": "de93f9608d37ca8745dc3fa14fa8671254c5028bab34cf3a4de75e4fd65f5b5a",
+      "obj": {
+        "bytes": 1045482,
+        "sha256": "77a68480e760679504d646f44ac3ac633bfe30b168a1fccf3ce5c5e2fd10f4e4"
+      },
+      "glb": {
+        "bytes": 264936,
+        "sha256": "67f88e63dd2082ace7c36119cd5631659a93e9b67b2c485da4b2f3c7cdc42a9a"
+      },
+      "material_face_ids_sha256": "496e48bd1d5e1ea2c37fe3131287953d8a0cf1b201dfd2249aea10803d9bf953"
+    },
+    {
+      "index": 105,
+      "tick": 630,
+      "time_s": 4.375,
+      "state_sha256": "858eeb6592cda7c9fc634a11921625ee3e36cc0e34052b914c30d56a06c4af94",
+      "active_welds": 2,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4112,
+        "triangles": 8220,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.622700948860867
+      },
+      "geometry_sha256": "f2482a37379f12ee989d21e89a9d324d83735f339b36f9cc0f18cfbc2ddf14e3",
+      "obj": {
+        "bytes": 1045169,
+        "sha256": "3810ff579f071de5912b8746a853045f18f973ace489549b80f6889b7d1d002b"
+      },
+      "glb": {
+        "bytes": 264936,
+        "sha256": "d7bcdb95e375c6a8389af343589767e86b1d02d38c4c3b30c2db232f8ee39605"
+      },
+      "material_face_ids_sha256": "496e48bd1d5e1ea2c37fe3131287953d8a0cf1b201dfd2249aea10803d9bf953"
+    },
+    {
+      "index": 106,
+      "tick": 636,
+      "time_s": 4.416666666666667,
+      "state_sha256": "9a6eefbfc8b94177d2b36f341ce1f8a6eb4c9bee9c52a55e370ae034a43de8fe",
+      "active_welds": 2,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4112,
+        "triangles": 8220,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62260182439622
+      },
+      "geometry_sha256": "e44ba45c35df4bd449f52d0b3c50b482a01027015ddc5f3dda543ebbf6774c7f",
+      "obj": {
+        "bytes": 1045441,
+        "sha256": "c8fb2c7cb95aa70f5f491bc35d3c46a49fdd583ae9d084079e858c6c1cc8ddac"
+      },
+      "glb": {
+        "bytes": 264936,
+        "sha256": "f8f50376ad92ab1ee7cfe6df43f7ca84806bb263ad6206475fed36610b48ae43"
+      },
+      "material_face_ids_sha256": "496e48bd1d5e1ea2c37fe3131287953d8a0cf1b201dfd2249aea10803d9bf953"
+    },
+    {
+      "index": 107,
+      "tick": 642,
+      "time_s": 4.458333333333333,
+      "state_sha256": "35d5a276e8e45f8c836c60fd3cbf76a8afaeda3fa0057752194a55b7c8772357",
+      "active_welds": 2,
+      "topology": {
+        "components": 1,
+        "euler": 2,
+        "used_vertices": 4112,
+        "triangles": 8220,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.622623112312079
+      },
+      "geometry_sha256": "9f029d5028985690afaec23fd3de50adbd764c8a6341a59143a3644ad6559024",
+      "obj": {
+        "bytes": 1045511,
+        "sha256": "c23aa7ac35b751d687b7f4eeadf5f1a2c32f9f0c1758d0753b8d8a8daa7307e6"
+      },
+      "glb": {
+        "bytes": 264936,
+        "sha256": "2dfbe3168fc8af74c39b6fe7f7126468bfd0f94e86abd90a79f4f6e5f45309fc"
+      },
+      "material_face_ids_sha256": "496e48bd1d5e1ea2c37fe3131287953d8a0cf1b201dfd2249aea10803d9bf953"
+    },
+    {
+      "index": 108,
+      "tick": 648,
+      "time_s": 4.5,
+      "state_sha256": "ddc7d0f2d697544e7a1c1a63519811c6df5f13d42e6415b3d4b122eb7c59a484",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62258859720643
+      },
+      "geometry_sha256": "0b48a80cb6ad42ecf87a72a46168535483f0905d50d585a64040a9210446de5e",
+      "obj": {
+        "bytes": 1045835,
+        "sha256": "1d4e2e9a10cfecd5ff632ab589d9b4996c986bdc75f3d8e47dfc8be9ab1a18d8"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "a2a32b5a26743c141627b00f726bf87ee5827850db8183751cbf967113acc59d"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 109,
+      "tick": 654,
+      "time_s": 4.541666666666667,
+      "state_sha256": "283fe3a88faef04cf3835e8c87572cbf1c56f1055124fc52036e474d65e83d35",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62153812557186
+      },
+      "geometry_sha256": "29bc788583f026c6d5b165cfaeb51964fdd5356ee7cd2fde8b58f4fe128d5b35",
+      "obj": {
+        "bytes": 1045500,
+        "sha256": "865a16d560dd23a43fe16c5100e72fb53306ca83f7c9d0c97fb07cc808650dd9"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "7c6e37cd0077ac04d20a46f6dc00f33acebada0efcad537808367dd43afb7561"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 110,
+      "tick": 660,
+      "time_s": 4.583333333333333,
+      "state_sha256": "59bbee72f127facd77a2d1eddba29f1f172731a1164338ca30d680ba921a4e25",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.620478592841437
+      },
+      "geometry_sha256": "4ec8d07f65cc7f74a2c0b8c6f75b59da13acd46e567eb0debf0037d79a91211a",
+      "obj": {
+        "bytes": 1045773,
+        "sha256": "2d96b987c47497d5633dcf687df7d141cf7d695b6ade41531a892cec7697ed5c"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "a16fb1aa71d24c6d2ec2ec944c1a19ed08d61f95d6ca57c88f23569a2fa7c2bf"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 111,
+      "tick": 666,
+      "time_s": 4.625,
+      "state_sha256": "c391566660d5812ff9fa575623a9cee06cfb0e62ed466079b797e31f62098521",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.620217387936378
+      },
+      "geometry_sha256": "ba8a28209ade63b7b03ae8ee6fdd6c970137e74c5bca25f1146a05424baa0eed",
+      "obj": {
+        "bytes": 1045341,
+        "sha256": "d2a55e502e958beba811d93d0120e1a5840e28608996e93db0e2a86994b69098"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "85e0a853313d5f405e3cabde86e06d9d2abc5728ecc21dc322facbe615b2a203"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 112,
+      "tick": 672,
+      "time_s": 4.666666666666667,
+      "state_sha256": "b501aa942c75145af673b45f4de4c3274c35e9ddadde870b4a4e0e4cd32f089e",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.620365930307997
+      },
+      "geometry_sha256": "36815e32715471e9d22b165bb64b636c6586102d22656c8f24a2868821d344db",
+      "obj": {
+        "bytes": 1045607,
+        "sha256": "068ea2c4aafd6d01918697845e61112b281d4bb55b7221edc995d4d6c970637d"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "87818457f5bfda13b031df7735a3906593911c8bc808131323aece96ee084472"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 113,
+      "tick": 678,
+      "time_s": 4.708333333333333,
+      "state_sha256": "d1e5b5003cc320913c5c376fa85d409b9177a5b62048a970d33e5295bec99d64",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.620253424333136
+      },
+      "geometry_sha256": "e2e92d40a22bcdf4f531e4a1be2d4b133f2105e982028ba1e1d334c751783455",
+      "obj": {
+        "bytes": 1045552,
+        "sha256": "c25bae036f736157483e8d96db7367b9ad616160d93a69c9f927f37e992c245d"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "01d963f4a16711d9ecc1187c21e27ef0fefca150eb711b7353c5b80f5ba499a0"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 114,
+      "tick": 684,
+      "time_s": 4.75,
+      "state_sha256": "4118d5a2e57a8b382b30b9ce0fb43a9bd3d7874e04f995389d6908ab30348f3c",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.61979640485726
+      },
+      "geometry_sha256": "cecbbeb4829204216eb635bf99f996c12bd70169ebaa102fc643454949c64172",
+      "obj": {
+        "bytes": 1045456,
+        "sha256": "22be517cb25ab3979f1ecb05206528b9fd5e397774023eb050905a14fe5db1bd"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "9d6f19835b583835bb24ffebfab49564e5040883e99a5427668047cf2502c6af"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 115,
+      "tick": 690,
+      "time_s": 4.791666666666667,
+      "state_sha256": "4ab92423c3b618245c30783382087a5f4ba670e9f22c4096840a388e3c923feb",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619305529375673
+      },
+      "geometry_sha256": "7aa8e86588ea42a2267104ba9e2de7b3f976fb0b5e838c936ede013876decee5",
+      "obj": {
+        "bytes": 1045503,
+        "sha256": "057b80bc99a69cbe5751264a1746df6ba1221760f16b2ee6c7997f8ec4c3784e"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "5d22e2584baf7daaa17db4d668cb5d8650d4a41f81600c301421176c5023c385"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 116,
+      "tick": 696,
+      "time_s": 4.833333333333333,
+      "state_sha256": "a4e3250cf74ec73719c576039b27a77c2a5ab2c13d6562c9ef552c342eebb782",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619094202506401
+      },
+      "geometry_sha256": "552dace1852995010e66e992f3ded87073b25b2894b0ecb0124b800f6d6ede5c",
+      "obj": {
+        "bytes": 1045700,
+        "sha256": "c94de8e63a9ab381d1cea271844879513dc9f22ed85fa9a3d19648d351341b36"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "4581a0651a1cdf2f00c7c33de525238e14caad63fe0075aee7d5c2883ef7ce8c"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 117,
+      "tick": 702,
+      "time_s": 4.875,
+      "state_sha256": "4780112db10529de576ce3885f6995bfda32e73d6fc4a81b3ff92355359fd3f8",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619160500886407
+      },
+      "geometry_sha256": "b0734195b7f96e9990b790167587e1dbcc2e10244b6ab37535887f390ec2c110",
+      "obj": {
+        "bytes": 1045174,
+        "sha256": "84d83124cc6d8fd29d32bc0e0ebce333385a11c865b8592fc6ebc50497b90aa7"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "b5db607dd4920ad46732a0924b00897a0fcdaac0c10c5ae2fab1f10607cbb533"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 118,
+      "tick": 708,
+      "time_s": 4.916666666666667,
+      "state_sha256": "37d5626c9b79260e196e812af840ce7b71fc91a1b9cd857cf7164bf4d720cb80",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619224962464472
+      },
+      "geometry_sha256": "252012efe452ee802a5bef2cddb530bd6ac94d99bc3c6f79effeea3ae402fd42",
+      "obj": {
+        "bytes": 1045254,
+        "sha256": "f41781ed76430d4ab17dddf01520490c0ffd718df825dc6bafdd33d2794710fe"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "baa2e6a323c6978a599431d0a92846da7e9b528e9c3de6b89e13d72115f05249"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 119,
+      "tick": 714,
+      "time_s": 4.958333333333333,
+      "state_sha256": "48e7fba199b56916af105e0afe8cd61d3f92fee12f6950f2c68de1884ac169b5",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.61913749835425
+      },
+      "geometry_sha256": "87a6047650dada41946c3449891e8cc0ce108abc38234c8653b54c10663801ff",
+      "obj": {
+        "bytes": 1045235,
+        "sha256": "8104dd74f16e47047b9714e3fef30fce6b7e6d9f666dacd1176252b3517218fd"
+      },
+      "glb": {
+        "bytes": 264988,
+        "sha256": "0898952c0daf5eb669acc1d01a0f6115f50e22d660d3713442de25d470e4b2b0"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 120,
+      "tick": 720,
+      "time_s": 5,
+      "state_sha256": "d96b6ce6782991b580a46a1906b31016de8fc4cf8b28354451840b857679ef15",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.61905743612124
+      },
+      "geometry_sha256": "6d016d9d8a1c85170aaa1b48dad1651c0b3d276d31410fe50821550d601a1b58",
+      "obj": {
+        "bytes": 1044884,
+        "sha256": "12b517114ba0415fb46e993a67057970d2caf97ff58cadc098af84ca6a8defed"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "bda2129fce20e5302efc65a1d09787117ca1610f1a8af40043fa656d21d3da20"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 121,
+      "tick": 726,
+      "time_s": 5.041666666666667,
+      "state_sha256": "989b34481e80eb83a016cf712ab7e0c85f73cf6316db77db5d965c05f65e3104",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619151611566744
+      },
+      "geometry_sha256": "2f02fd1d4df032877548f85273fa9f842aea8be72d48822105de1f6563ca1b71",
+      "obj": {
+        "bytes": 1045062,
+        "sha256": "da8856a36cdcfdbad898a15dc80646ce616b3818e036f1b0c68d7b5041982f8f"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "4465da79cbe8ad2fcb1ae50fa33971d8b4ec5c04b3ab3255790c77950f943243"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 122,
+      "tick": 732,
+      "time_s": 5.083333333333333,
+      "state_sha256": "c38e92b4ec1dd676691bf31130ad490774b43abb6f905c7017315300d9c2d0a1",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.61933124748541
+      },
+      "geometry_sha256": "33c8eebaa3feb050a4863a84911fc6ecffec12eb934e82fb4330d7103561bf7f",
+      "obj": {
+        "bytes": 1045183,
+        "sha256": "e5b8483ab79cdad31671252c6d09bfe85ff5db73ae948b516057e2eab14af40a"
+      },
+      "glb": {
+        "bytes": 264988,
+        "sha256": "e4d888fce8830ba44ed3afed64105e2fe12b521cf288ba88d795d059499ebbf2"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 123,
+      "tick": 738,
+      "time_s": 5.125,
+      "state_sha256": "d7791e03328b569978465c6bee3abdde26d37e7f80c113e1b817de119137d144",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619410625281267
+      },
+      "geometry_sha256": "f1268d8b66fe723bc8c319aeda7fb4b29e19af1fb0f7e6fbad1f5b695cf881f1",
+      "obj": {
+        "bytes": 1044919,
+        "sha256": "9e31b5e67b0b27a42868b7a7b0fba5f63ab2ddf031775ba038bf4deca96bc189"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "bba95e129a5e40cb111ff6987dde6c87ff2d876400b7a854724848e399bf5d94"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 124,
+      "tick": 744,
+      "time_s": 5.166666666666667,
+      "state_sha256": "ab03e049ab65d6abc24cc6d3f0b5790f8943d2fd1ebb3d0fb4f1359b285b68c7",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.61938768224775
+      },
+      "geometry_sha256": "31b3caea5541a75cefff47cf6a167de2981a7de3e2f4d9dd27f37d0775a46e85",
+      "obj": {
+        "bytes": 1044665,
+        "sha256": "5a6b3ecb8879cbdfe45b6d81ef35ffa95f9e4e76258870740ff48c7b8caafa25"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "77378380dfbd971213e5069f7d16b494205f2d23eeabf6a949148d63c878f188"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 125,
+      "tick": 750,
+      "time_s": 5.208333333333333,
+      "state_sha256": "b2f8e6a9bdf9a2f38234d35a744f3b518a5d415144f65e7c506e44172bb70404",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619396834702028
+      },
+      "geometry_sha256": "fa322f8c874169358c8c006d72d9e211298ebd9d5302197db44284a4e5be6d26",
+      "obj": {
+        "bytes": 1044953,
+        "sha256": "011b9cd02cfdb15ece6b6b572168c17da5a11b973f2b5e1fdcff06b4b3e31232"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "5a9895dcf50099cc8727db79a7ee43866c8ff4965292ae0907213b937161ee0d"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 126,
+      "tick": 756,
+      "time_s": 5.25,
+      "state_sha256": "8c8f0fa808c30d784c2205fc8075611652cd5d9dd31f64c80441baab1a6f8b3a",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619513373059684
+      },
+      "geometry_sha256": "2ac725bb027aea5c6d4973dda04103755c17a02f0fbec11c9091baadbd4183cc",
+      "obj": {
+        "bytes": 1044805,
+        "sha256": "c90489947585257c4da8dba52ae4d85cd9638840c3878192e319d51475c9245d"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "506d827a3a8e9796e36e20d7109c99fa8080141da414026618035c21fd362e2f"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 127,
+      "tick": 762,
+      "time_s": 5.291666666666667,
+      "state_sha256": "11c5df5b3cf7babf1fe40eb2d4e15cd990af3d427088e1061f40f35576ef08bf",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619680336056284
+      },
+      "geometry_sha256": "616d2068b8002dc73d6a49f174525c4c9503c46b61ac7cdad1fa1e1072942852",
+      "obj": {
+        "bytes": 1045067,
+        "sha256": "67a737971431c81664c7f3df53027c8256391e991a28fcefff3984d0d788f729"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "0e93983d5567b77be5da3716d9778eb5ca5c5011b9e0d9e131431f4a90bdfb88"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 128,
+      "tick": 768,
+      "time_s": 5.333333333333333,
+      "state_sha256": "bc3837ac18bc6f1c2a22ddebe1745f4598458bb51d5586f5af4138e7522f7d2a",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619813219900218
+      },
+      "geometry_sha256": "5a445d0e3e5bb98f9ae7f07515ad375f75eaf412ab896ad8e9436050c686ec9b",
+      "obj": {
+        "bytes": 1045032,
+        "sha256": "6387ec8d6548a5f256caeedc1f7e84b9116ba454926bec499f52b82859f6182f"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "e2f13acffba38971062d4fbc501fe11568b4112cfdd057a569f6ddeed963cc87"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 129,
+      "tick": 774,
+      "time_s": 5.375,
+      "state_sha256": "d05047e7489800399a01483f7f2df06e503057802d31fdc29752026021c5b59c",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619897531721803
+      },
+      "geometry_sha256": "505d1524cdb90ac665260c1cb9b650b6b97c3a9249968240f22a0919d5845214",
+      "obj": {
+        "bytes": 1045014,
+        "sha256": "ca7f696ab96dede8afc31519affc62431f809f28a3737a4bf6c1d44efea7fa03"
+      },
+      "glb": {
+        "bytes": 264980,
+        "sha256": "d62ce37dd613c294799b726f951873715247b84974bf7245fa838088fdb27cfa"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 130,
+      "tick": 780,
+      "time_s": 5.416666666666667,
+      "state_sha256": "5fa3c4923166752d631ec04a7b17e935b3f4cd13f993f3f5ba1f47d1ba2a6d74",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.61996802122927
+      },
+      "geometry_sha256": "c6a6dea489bd9bc277973100cc8c0b3b82048097e9ff7c73261fc8d50aedbbe2",
+      "obj": {
+        "bytes": 1044889,
+        "sha256": "50a9527394491f11a15741e40637826e5fbab054e18ed0d49251e2d8846bccb9"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "7df7c389a12689ef4d3032336df6e77c96129f2527933119e19764feaa8fe249"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 131,
+      "tick": 786,
+      "time_s": 5.458333333333333,
+      "state_sha256": "46ae7495fbed4adbe9ac2a437d101d679f6cc41cee8f91def8f8c84c2a7b463a",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.620037307396217
+      },
+      "geometry_sha256": "5164463e7848be4ccec52bc719c567ea05dd4372bafbb6df1d72f08c8800f9d7",
+      "obj": {
+        "bytes": 1044858,
+        "sha256": "2deeb5e37cb0390da3ca9a5babb46d84fc838f717411cabdf10533b7e8716fc2"
+      },
+      "glb": {
+        "bytes": 264988,
+        "sha256": "a6e30b7451e4d313b0910d9b9d5101e6b1c89b457234a01a812750b16f287b49"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 132,
+      "tick": 792,
+      "time_s": 5.5,
+      "state_sha256": "1f9d165ded7c083909f6ac0e43c8d7158bce0f2c1d00bf6d23cab679ad86147c",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.620077659721124
+      },
+      "geometry_sha256": "efee9e6b6322313b21eb248105a82472ea825d2bef962c06c6a97a0102b47b73",
+      "obj": {
+        "bytes": 1044469,
+        "sha256": "c2ef32e8b6da2ff1e2410415d50d604c2fa016819ca03b2636bb7dd312212d04"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "006d72c92e25b30b59bca6662eebeac06459cd78c2dfa2ba2f381de19fe2c39a"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 133,
+      "tick": 798,
+      "time_s": 5.541666666666667,
+      "state_sha256": "27409edcc1082a616f8e43ef876bb94be13cd52febc104f69dc642f9bee719b8",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.62006119705155
+      },
+      "geometry_sha256": "6f94b940eb9e4465ba2995c72f91a1d6af8da1fe649182c6b1d1bf39c7784e4b",
+      "obj": {
+        "bytes": 1045012,
+        "sha256": "19c0fc550fbddbb886056b2f54286dc4af6547ee9fc29fe7ee576f7fd44358dc"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "6c563aa8b3559f0b1248911d58b343cd9ff6bd347193f47a27b19491e1d35a4a"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 134,
+      "tick": 804,
+      "time_s": 5.583333333333333,
+      "state_sha256": "1ada4bc21c5f1f74213f8b758cdb1105acfea5d8024499a6d39eca897f8f1181",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619993113020572
+      },
+      "geometry_sha256": "0c20aa69b25e85f921ee1deb12b6437cea875444050befe2eddfc369fc30f5ac",
+      "obj": {
+        "bytes": 1044838,
+        "sha256": "8ace5cf4d6e9c82a2b54a80a90a2a9f6a960f77cd749fa5cfbd5fcee859be3cb"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "0b22e019994d087f6c5c6d334a5e78ef2e9b2496bf09ca2f50e5a9ab6f66ed07"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 135,
+      "tick": 810,
+      "time_s": 5.625,
+      "state_sha256": "0a99207df4e4c1475f7eb30912ef573753b9e2474ac2738910c9d119d01956d2",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619901451973186
+      },
+      "geometry_sha256": "d8878c517e6cf6b90bf50026a55bbb357b2bf38db432a1b1966d6a10057dd0a9",
+      "obj": {
+        "bytes": 1044727,
+        "sha256": "4ed7be84ed8fab6a3521de31527163e68b31856f9ce5375472ffc0407b2cdfa8"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "022c2320f3789b07e04b660cd4c48b56007ba7284fc532b9f642535bc95e13da"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 136,
+      "tick": 816,
+      "time_s": 5.666666666666667,
+      "state_sha256": "fd614e582d24cde014b662d10cb5136482120f99c297c24c02819e75b492d1d4",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619807045086844
+      },
+      "geometry_sha256": "1f663bdfad3831977c090977fb481fe765c8e94f2b645270768f5d7b28a45e6f",
+      "obj": {
+        "bytes": 1044506,
+        "sha256": "82d43a063bef86cff0fe8d8cbc93960293ac6d43f3830b8a0805ba7953b58e38"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "82611edc1d505edc43fe5352e054cddc444417901c2f0928166a4e60aedf7dcb"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 137,
+      "tick": 822,
+      "time_s": 5.708333333333333,
+      "state_sha256": "402bb098e5219fe10fcc2514a1b06f08a12c83a319d1bd99382104d13540137b",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619713064853121
+      },
+      "geometry_sha256": "9eb80824a3314355df9b7214a09d0ac3493a0ca7987cc132cf015fec883e0141",
+      "obj": {
+        "bytes": 1044680,
+        "sha256": "a1cf3f98c559dd9b724a34798444059712819ea707606ee7c2355d94cb8350a7"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "463055ac2ac4594f56a4b792bb0a28e8efbdd09f7e172934139f02984f239759"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 138,
+      "tick": 828,
+      "time_s": 5.75,
+      "state_sha256": "81400e24073c10635841363e66972769d1a27f32552c0527d7b4f16f0b2b8e72",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619619693983344
+      },
+      "geometry_sha256": "bfefe507c8cdd58e989ddcaa0e5bb9d83ff119a034bb19a4a6461dba090a96f8",
+      "obj": {
+        "bytes": 1044732,
+        "sha256": "74ff701fd76654ce03cbc6aa94f9d7600f8a014506a24a19a2a80c7d9f76b395"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "04345523e5938101701c604bdef5e545062006c8ecce303efa3161e28bcfbf2a"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 139,
+      "tick": 834,
+      "time_s": 5.791666666666667,
+      "state_sha256": "945674593efab0fc19059cf42983d1c15356014f87ce0f2fa9c043c35d65f001",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619535944531435
+      },
+      "geometry_sha256": "afda9bc2b9a25fbac4d9134d5733edf59e77b58d0e9a3bb719f9aeb1e0b52e45",
+      "obj": {
+        "bytes": 1044302,
+        "sha256": "e85c570977d3130898d95d0866d99b4d6c0c2c005787d237f62203dc5c733df6"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "12fd518422f07af6907a890c6120235fb7dd4a833d2309566bc833b5c09aba72"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 140,
+      "tick": 840,
+      "time_s": 5.833333333333333,
+      "state_sha256": "6e882439f8aaa206869b11d4782e9386c300205d4bd3e8ddd1c16aebb09f7445",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.61947564138856
+      },
+      "geometry_sha256": "d0f9c54864b6ee23e7b013ce158f0c938c76d6737538dcf478617976e4e9708d",
+      "obj": {
+        "bytes": 1044762,
+        "sha256": "1a08c218fc1da4b22a4656f6c2b096d9669aaac8aed22e736b39d96a6608f3e8"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "8513b37b5ae96867055d55d2570ba7a8d820a069dd2363df7503bc761aefd638"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 141,
+      "tick": 846,
+      "time_s": 5.875,
+      "state_sha256": "4792eb2363389b9f2d716c463679dc55d94cb3f082624c4a8bb752d2584392e6",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619444657282754
+      },
+      "geometry_sha256": "fdbfac2f5d8d6dba27bc53e83e2b37609aba2495bb00ed8e7e845f05e17e02d4",
+      "obj": {
+        "bytes": 1044528,
+        "sha256": "203374dbddff9948fed985fdb8105a0bf141235d8e155d06a9b7d50e4348d05f"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "4a88080dcbaa0bca44d51fdfe1576df47064fbc804c96e5e0e7978dd9a3f18bd"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 142,
+      "tick": 852,
+      "time_s": 5.916666666666667,
+      "state_sha256": "ced341063715b57197a523ccf04a5ed1fb3660042788c405a4aa4911515cec89",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619438328860616
+      },
+      "geometry_sha256": "e35b6b18ef26bde557aa0ad5a85d16a197821a67bc427ed4a525e7fa07b7338a",
+      "obj": {
+        "bytes": 1044503,
+        "sha256": "0f64b9187f5b423655599360f666fa27cb0d2ae5b1416bd1759a1399d94706e0"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "e9d755f9e861773f9c1ea3df5623dd8266f75e74bdc91cf14697baac8521e503"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    },
+    {
+      "index": 143,
+      "tick": 858,
+      "time_s": 5.958333333333333,
+      "state_sha256": "0be882013ddfc2e582aecc541c305d1a6dd9de84b30747cd678afcde37dccd72",
+      "active_welds": 0,
+      "topology": {
+        "components": 2,
+        "euler": 4,
+        "used_vertices": 4116,
+        "triangles": 8224,
+        "closed_oriented_edges": true,
+        "volume_m3": 14.619452508480327
+      },
+      "geometry_sha256": "6920d929f212bdec3569e49ce4a0568c62e4f72b2b10f1985aabb9e1875df73c",
+      "obj": {
+        "bytes": 1044319,
+        "sha256": "4e829866452912ec411118805eda8178bd6d0526e7dfec2fb84663377b78954c"
+      },
+      "glb": {
+        "bytes": 264984,
+        "sha256": "3ed34b90a1ffe6cfe77330842b5a44239dc4dc449b42ab6c6d13806d3a74ef4a"
+      },
+      "material_face_ids_sha256": "7462c59c61cc41a44c7430ecca42588897677eb650db01dac8f77b2b335759a4"
+    }
+  ],
+  "selected_images": [
+    {
+      "index": 0,
+      "images": [
+        {
+          "path": "frame_000.png",
+          "sha256": "7e271d2abf2525f6d67ac9011a749a384fb79d8322549d05c5960d4e9cc0cfdb",
+          "render_wall_s": 3.5833086659986293
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "images": [
+        {
+          "path": "frame_072.png",
+          "sha256": "7933adbf9968bfdf3db640247d02388be1aa1bb14b26416559edee2189f98943",
+          "render_wall_s": 3.0924602590021095
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "images": [
+        {
+          "path": "frame_108.png",
+          "sha256": "4a1621f566e47cb852c909d46a1fdc7d0b3fb0e385b0787353bf6311ca6a3a3e",
+          "render_wall_s": 1.6895533339993563
+        }
+      ]
+    },
+    {
+      "index": 120,
+      "images": [
+        {
+          "path": "frame_120.png",
+          "sha256": "6ab9eb0beac49bf10c031a8c1f2e497a70579637342a86c647e23d0a26812717",
+          "render_wall_s": 3.6544940220046556
+        }
+      ]
+    },
+    {
+      "index": 143,
+      "images": [
+        {
+          "path": "frame_143.png",
+          "sha256": "c28ca67912b34785822a9d1171788987374688ec65a3aa2d35777122294e3636",
+          "render_wall_s": 3.0820356999975047
+        },
+        {
+          "path": "frame_143_oblique.png",
+          "sha256": "ea46ab0654ebbd07648c4912e5af9426d0d5995baa6331d6f990de2a8ef87df4",
+          "render_wall_s": 2.4987286090035923
+        }
+      ]
+    }
+  ],
+  "source_evidence_sha256": "45198c6d4b8f195152289f0d35aba173367feee7050c4cc1c330fc66426f111f",
+  "qa_independent": {
+    "frame_obj_glb_pairs": 144,
+    "all_predicted_tick_position_velocity_bits_equal": true,
+    "exact_through_release_tick": 648,
+    "preparation_geometry_frame_hashes_equal": 109,
+    "visible_opening_front_px": [
+      46,
+      53
+    ],
+    "visible_opening_oblique_px": [
+      35,
+      40
+    ],
+    "visual_static_10": 4,
+    "final_separation_visible": true,
+    "weighted_natural_tear_not_pass": true
+  },
+  "new_controls": {
+    "pytest_passed": 3,
+    "seconds": 1.35
+  },
+  "base_v2_v3_commit": "ea1bf865453df43c89076f0f486ec6dc7ed97f93"
+}

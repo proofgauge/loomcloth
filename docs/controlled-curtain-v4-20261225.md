@@ -1,0 +1,27 @@
+# V4: post-cut authored translation, no material stretch (2026-12-25)
+
+**Technical geometry/material contract pass; artistic and physical HOLD.** This is a strictly labeled cinematic separation alternative. It retains the corrected V2 fixed heading source and its actual complete tear state. The previous physical-looking V3 movement and its 384 material-failing substeps and 157 mm one-step recoil remain a rejected witness ([V2/V3 study](controlled-curtain-v2-v3-20261225.md)). No historical slide mechanism, real fracture force, re-simulation, texture change or new material parameter was introduced.
+
+![Actual CPU 640px frames around and after complete separation](qa/controlled-curtain-v4.jpg)
+
+## Contract and actual results
+- Source fixed V2 exact prior commit `ea1bf865453df43c89076f0f486ec6dc7ed97f93`, source SHA-256 `d3668848de5ab4dca773a6ec57398ac62b45ad8e2f8e8730ebae08c0bab4bf3a`. View source SHA-256 `60598d4c537401b657ce2c15ce90ac5db97b98aa3c82c4628cf586d15237621e`.
+- Keep **all** actual V2 position, velocity, material identity, and geometry states unchanged through tick648; actual exported OBJ/GLB bytes, state geometry, and topology identical for 109 display frames 0..108 inclusive. Original 49 ordered weld releases and 48 grouped exact before/after snapshots are inherited unchanged, not regenerated. Verify their source evidence SHA before reading.
+- Only once the last two welds are released, translate the **entire** left and right portions along X by `∓0.75*u²*(3−2*u)` metres, `u=(tick−648)/216` up to tick864. No displacement at the release instant; support travels with whole piece as authored boundary. The new view is not physical dynamics; output velocities after release are the actual discrete transformed positions' derivatives over the same fixed internal 144Hz clock. Before and at release, position and velocity bytes are unchanged. No new force, collision weakening, baking of a pixel seam, or compensatory rest reset.
+- Full original geometric/material gate at every one of 865 tick states and represented linear chords. All 144 real OBJ/GLB pairs generated, topology 1 closed component/Euler2 until full release, 2/Euler4 following. Source material edge vector numerical delta maximum 8.88e−16m and face area delta 1.80e−16m² relative to V2. Original material chord edge bounds .990104–1.007009, face area .992770–1.007491 unchanged. Zero hold ticks, all projected X/Y/weld/heading constraints retained. Reduced graph slabs no **interior overlap**, intentionally touching exposed seam caps can still make surface contact; strict surface separation not promised.
+- Largest substep displacement 5.223mm (tick757), maximum authored shift speed .749979m/s, compared to rejected V3 157.4mm. Last display gap 1.512117m, internal terminal gap 1.515319m; final projected heading now 10.5m by authored shift, not original structure width. Six actual CPU 640×720 reference images: 0, 72, 108, 120, 143, oblique143. Full 144 shape exports, no complete 144 raster movie or ffprobe claim. Early/mid tear visible only as near-zero-width slit exactly as in V2; screen background opening from 120 about 14px, final about 46–53px front, ~35–40px oblique. Viewer can distinguish two separated boards of fabric, not a believable heavy textile reaction. Independent art 4/10, same as V2/V3, no blind 7/7 pass.
+- Actual replay/re-export against existing exact V2 arrays 66.155s total CPU-wall concurrent, audit/transform 11.03s, mesh 5.24s, topology 13.21s, OBJ encoding 14.75s, GLB encoding 0.48s, file I/O 1.38s, six image render 17.60s/PNG 0.61s; process peak RSS 474208KiB incl mapped arrays and rendering. Output bytes OBJ 149884672, GLB 38021624. Existing six presets/API untouched. Three additional small pytest cases pass (1.35s). No new dependency, no GPU/network, no all-frame file uploads.
+- Independent actual readback: 144/144 OBJ+GLB, six image SHA/bytes, 649 exact pre/post-cut states, every translated tick and discrete velocity predicted independently, 109 frame hashes equal V2. Geometry/material PASS under the reduced representation only, not artistic quality or free 3D cloth physics.
+
+## Reproduce
+```sh
+# Existing exact fixed-heading export from the previous study:
+PYTHONPATH=src OPENBLAS_NUM_THREADS=1 python tools/probe_tear_curtain.py --source src/loomcloth/tear.py --output fixed-research
+# Reuse actual source arrays, without running dynamics again:
+PYTHONPATH=src OPENBLAS_NUM_THREADS=1 python tools/probe_tear_post_release.py --base fixed-research --tear-source src/loomcloth/tear.py --view-source src/loomcloth/tear_post_release.py --output post-research
+# On demand public experimental API, runs fixed solver then transforms:
+PYTHONPATH=src python -m loomcloth.tear_post_release --output post-research-new --mesh both
+```
+Output new directory only. The probe saves all exact local arrays and export manifest; public branch contains scalar/sha evidence and one small actual comparison image, no bulk mesh or raw arrays.
+
+Remaining three greatest faults: (1) the sequence still resembles two stiff corrugated panels sliding horizontally; true material inertia, individual drape and naturally visible progressive crack are unresolved, (2) uniformly smooth near-parallel vertical folds and lack of small irregular folds are not close to photographed heavy curtains, (3) apparent thickness and torn textile fibres remain weak at the fixed camera, and graph contact is not a general physical collision solution. Do not integrate into main as a completed cloth physics or historical result.
