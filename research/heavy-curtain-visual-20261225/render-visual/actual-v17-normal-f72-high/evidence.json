@@ -1,0 +1,67 @@
+{
+  "input": "loomcloth-heavy-tear-visual-20261225/actual-v4-full/poses.npz",
+  "input_sha": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32",
+  "source_sha": "03669bb4586aab5c41887720fc4b499cc3bac35b312ac8bddeb7f9bc39c0e210",
+  "frames": [
+    {
+      "index": 72,
+      "source_pose": "b52f803972b638de72c3327a5992df83e8e4c83e5ca5c0fa1a933161190d08d2",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24740,
+      "exposed_fibre_faces": 17800,
+      "file": "frame_072.png",
+      "sha256": "8a541bd30555f42ea868696203b32ad7b9c938e72799616787ed91e5e76efa58",
+      "seconds": 24.179209608002566
+    }
+  ],
+  "resolution": [
+    640,
+    720
+  ],
+  "samples": 32,
+  "cpu_threads": 4,
+  "denoise": false,
+  "wall_seconds": 24.763494624989107,
+  "material": "authored natural undyed oat-gray heavy wool analog; not historical photometry; actual same 0.09m world-Z shell + stable fray",
+  "preview_support": true,
+  "camera": "42deg vertical FOV fixed view full; neutral background compositor and actual shadow-catcher floor, no historic architecture",
+  "scope": "V17 optional renderer-only CC0 normal-map comparison. V16 colours, roughness, geometry and lighting preserved; no historical material/mechanics claim.",
+  "cc0_normal_mode": true,
+  "normal_map": {
+    "source_sha": "4a36d6b210303db67c175f65110290f6e477b8dc38e2fe3e9773294889bb4313",
+    "image_dimensions": [
+      2048,
+      2052
+    ],
+    "normal_GL": true,
+    "non_color": true,
+    "tangent_uv": "MaterialUV",
+    "strength": 1.0,
+    "rest_scale_m": [
+      10.8,
+      18.0
+    ],
+    "tile_m": [
+      0.2707081392676629,
+      0.27129998803138733
+    ],
+    "repeat_cycles": [
+      39.89536490929625,
+      66.34722002979792,
+      1.0
+    ],
+    "actual_displacement": false
+  },
+  "camera_world_original": [
+    4.800000190734863,
+    8.300000190734863,
+    -29.0
+  ],
+  "camera_rotation": [
+    1.5469870567321777,
+    -1.9466237510812334e-09,
+    0.16403013467788696
+  ],
+  "view_detail_target_uv": null,
+  "detail_view_field_m": null
+}

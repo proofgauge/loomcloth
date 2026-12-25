@@ -1,0 +1,24 @@
+{
+  "asset": "rough_linen",
+  "map": "normal GL only, 2K EXR",
+  "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/2k/rough_linen/rough_linen_nor_gl_2k.exr",
+  "source": "https://polyhaven.com/a/rough_linen",
+  "info": "https://api.polyhaven.com/info/rough_linen",
+  "files": "https://api.polyhaven.com/files/rough_linen",
+  "license": "CC0",
+  "license_url": "https://polyhaven.com/license",
+  "authors": {
+    "colormass": "Photography",
+    "Rico Cilliers": "Processing"
+  },
+  "texture_dimensions_mm": [
+    270.7081392676629,
+    271.29998803138733
+  ],
+  "official_size": 8106031,
+  "official_md5": "5aa07d6acd46bdc84a9627f2f519ed4d",
+  "sha256": "4a36d6b210303db67c175f65110290f6e477b8dc38e2fe3e9773294889bb4313",
+  "verified_bytes": 8106031,
+  "retrieved_utc": "2026-12-25T14:03:02.422596+00:00",
+  "scope": "Modern linen visual analog only, no historical fiber, true thickness or force data; no external color/roughness/AO downloaded"
+}
