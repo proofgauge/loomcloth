@@ -1,0 +1,17 @@
+# Frozen width-mean diagnostic: read-only numerical result
+2026-12-25, one authorized run. All exact rational/RREF/SVD, clamp row-space, synthetic 60 bilinear modes, fifth vertical-integral sample, manufactured load and 12 malformed summary controls passed. Saved immutable inputs and gradient components/J directional works agree. 3.7713s wall/3.7252s CPU/192444KiB peak. Raw receipt before summary; no solver, new shape, old objective recalculation, new material, render or repository changes.
+
+- Exact width integral null dimension (scalar): actual x112/z109; common actual/reflected x96/z91; common clamp x160/z153 (actual x160/z156). Nodal arithmetic mean is not the physical integral. Raw P2 width-zero modes remain C0 tangent tests, not a physical C1 finite deformation.
+- OLD G1 actual full .264565821W; common-clamp .240679304W; actual width-zero projection .180731039W; common width-zero .123974207W; common complement .206293295W. NEW free trace actual full .258411727W; common-clamp .234529582W; actual width-zero .193961608W (~56.34% squared full); common width-zero .133099183W (26.5293% squared original full, 32.2074% squared common clamp); complement .193102906W. **Predeclared majority screen false** for both old and new. This is significant discrete inconsistency but cannot account for the majority within the stricter common space.
+- New common width-zero z1.565517458e-6/x2.443401043e-7 N; L2/W=.133099183; maxabs/W=.038438972. Regge membrane L2/W approximately 5e-9 and gravity negligible; HHJ volume44.5745775W and edge44.4659114W substantially cancel; combined bending .133099183W, dominant. Old/New common mirror odd .036104645/.001322754W, even .118600415/.133092610W. Correct free moment restriction reduces mirror-odd signal but increases mirror-even and common width-zero; a reflection-symmetrized covector is NOT a new equilibrium calculation. No actual reversed mesh computed.
+- New 60 exact bilinear virtual mode work aggregate L2/W .014271044, largest signed 6.416524735e-8 N per normalized virtual coefficient. Smooth + zero-continuum-mean sampled mode work .003768148W versus projected-to-common-null .01375265W (up to .22474 nodal norm interpolation correction for even modes); do not equate samples/projection with exact smooth physical geometry. Theory zero is from the current diagonal continuum membrane/bending constitutive law at width-invariant G1 geometry; unknown cross coupling or nonlinear buckling cannot be ruled out. 
+- Original common width-zero majority threshold not reached even though actual-only zero subspace exceeds half. This distinguishes diagonal/constraint-dependent discrete directions from common admissible ones. Complementary axial/rest-width-mean/near-clamp and integrated bending work remain unsolved. Prior full residual, material/contact, static moment H O L D unchanged. No root, no physical equilibrium, no true transverse deflection, no wider cloth or motion. No independent mirrored objective evaluation. No rerun.
+
+## Exact records
+PLAN.md 11f74f7d6e33a7c357ac47b9cd27f3ff0da71749346a870ee431eddd9543b7b6
+diagnostic.py dafd77f2ed8edbaaf1b60dbe906fff82cab83758661dbb27a6c903459b83bc49
+actual/preflight.json 5324d61cfbc9fcb54011b33b7a78369376cb5c14633395b640c1479832cecb63
+actual/raw.npz 89c5b9e3494aaf1b39a0b80ebf09f60eed9ec9caf0c02543f702918cbccd9c7d
+actual/raw-receipt.json c1888617296c119da80af7709ab6f1ac22c7f1fb8d5168ed360e43ba604294d7
+actual/evidence.json b8b49b2cdaeb867540fb25dfa9e801129b4c09847f6d796cbfb4eeb4870667bd
+Private local only, independent QA pending.

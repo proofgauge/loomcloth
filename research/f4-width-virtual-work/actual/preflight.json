@@ -1,0 +1,19 @@
+{
+  "hat_columns": 60,
+  "manufactured_nonuniform_load": true,
+  "null_ranks": {
+    "both_x": 96,
+    "both_z": 91,
+    "clamp_x": 160,
+    "clamp_z": 156,
+    "common_x": 160,
+    "common_z": 153,
+    "zero_x": 112,
+    "zero_z": 109
+  },
+  "passed": true,
+  "plan_sha256": "11f74f7d6e33a7c357ac47b9cd27f3ff0da71749346a870ee431eddd9543b7b6",
+  "source_sha256": "dafd77f2ed8edbaaf1b60dbe906fff82cab83758661dbb27a6c903459b83bc49",
+  "summary_negatives_rejected": 12,
+  "width_integral_fifth_exact": true
+}
