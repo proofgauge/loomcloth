@@ -1,0 +1,35 @@
+{
+  "status": "Dense flattened-bundle plain-weave art diagnostic; no historical calibration, no full curtain change",
+  "author_parameters": {
+    "warp_count": 45,
+    "weft_count": 47,
+    "warp_pitch_m": 0.00125,
+    "weft_pitch_m": 0.00125,
+    "centerline_relief_m": 0.00036,
+    "bundle_half_width_m": 0.0006,
+    "bundle_half_thickness_m": 0.000145,
+    "shallow_inward_lobe_period_m": 0.0034,
+    "weave": "generic 1/1 plain interlacing",
+    "fibre_radius_m": 1.8e-05,
+    "seed": 20261225
+  },
+  "enclosing_yarn_gap_guard": {
+    "min_conservative_crossing_gap_m": 5.0615984009444215e-06,
+    "min_parallel_gap_m": 5.000000000000013e-05,
+    "nominal_orthogonal_full_width_coverage": 0.9984,
+    "scope": "flattened continuous yarn bodies; fuzz is decorative short attached surface fibre"
+  },
+  "actual_yarn_mesh": {
+    "vertices": 400744,
+    "faces": 801120,
+    "fuzz_strands": 3496
+  },
+  "camera_distance_m": 0.419880944852147,
+  "lens_mm": 205.0,
+  "width": 640,
+  "height": 640,
+  "renderer": "Blender Cycles CPU3 20spp offline",
+  "wall_s": 29.670621690995176,
+  "image_sha": "10a4997ff69537a665da835ac180f570e0e968892983ebf7b4bdea562838dd01",
+  "source_sha": "f4146a56bf545cf760793707d7d96569bf4ce234b1988c81990d9ab566174403"
+}

@@ -1,0 +1,15 @@
+{
+  "video_sha": "8a1da1d7673087f3ee556fbfda96e091bed693885b6c8e073a3b266c36fcd9f0",
+  "video_bytes": 173869,
+  "manifest_sha": "27c3df3ef01606bffc52ce04284703961f68ab0bae9465bfdcd6c75fb1c1370d",
+  "contact_sheet_sha": "51f3dae4770f14394a699e4a469c319e09240fdd63b0b64144fd5a85a1e1568e",
+  "all_actual_pngs": 144,
+  "unique_source_poses": 144,
+  "unique_png_pixels": 144,
+  "unique_decoded_video_frames": 140,
+  "pts_exact": true,
+  "fps": 24,
+  "duration_s": 6,
+  "wall_s": 4.683132043996011,
+  "art": "relative best 6.5/10 HOLD independent visual review; no commercial pass"
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "V5 selected three actual authored display poses, depth-only material-space fold families, no video/full solver claim",
+  "source_v4_sha256": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32",
+  "source_v2c_static_sha256": "8be98b17e7999ba00f867669cce06cf72c6fe2c932a3125034351d2f6a608d0e",
+  "preview_sha256": "b7b0c7b86c53cfde81891276c2eb5d9dcb6dbaa303e9cf2492bfb10de9fbb8aa",
+  "max_depth_change_m": 0.4248169366491896,
+  "p95_depth_change_m": 0.20772839098669402,
+  "fixed_heading": true,
+  "unchanged_seams_and_xy": true,
+  "material_field_time_independent": true,
+  "frames": [
+    {
+      "frame": 0,
+      "time_s": 0.0,
+      "edge_ratio_min": 0.4851136348095243,
+      "edge_ratio_max": 1.1251850117812903,
+      "edge_abs_ratio_change_p95": 0.09586521599004556
+    },
+    {
+      "frame": 72,
+      "time_s": 3.0,
+      "edge_ratio_min": 0.41172964711347343,
+      "edge_ratio_max": 1.1554716050117817,
+      "edge_abs_ratio_change_p95": 0.10565319636551813
+    },
+    {
+      "frame": 143,
+      "time_s": 5.958333333333333,
+      "edge_ratio_min": 0.41361237127763856,
+      "edge_ratio_max": 1.1397364707532127,
+      "edge_abs_ratio_change_p95": 0.1117584367229379
+    }
+  ],
+  "elapsed_s": 0.12143099500099197
+}
