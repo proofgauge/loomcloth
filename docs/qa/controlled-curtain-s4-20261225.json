@@ -1,0 +1,1395 @@
+{
+  "status": "HOLD for adoption; substantial initial motion improvement but later motion and static art unchanged or worse",
+  "base_b0_material_sha256": "8142bdbaaeea505fccfaeef79bd4898c4b305c355aeb3c17ab9b0015e2886903",
+  "rest_sha256": "6eabdf75e66085b75b460b351a41c856cb0b6e3e4593b91ca8e203548386c5b2",
+  "constraint_targets_sha256": "11f91b4c347c8d6e6e4fde94720c34d68f687fa8c924caa63ab67f1ac36cd6c8",
+  "material_mass_sha256": "fdcbdacb262b7b79bc152681a8c71f5ad4d9ec7a9c2000b6e68541c4c0bc042c",
+  "params": {
+    "gravity": 9.81,
+    "damping": 1.3,
+    "wind": [
+      0,
+      0,
+      0
+    ],
+    "wind_speed": 1,
+    "turbulence": 0,
+    "structural": 1,
+    "shear": 0.97,
+    "bending": 0.018,
+    "drag": 1.1,
+    "tangent_drag": 0.04,
+    "substeps": 1,
+    "iterations": 8,
+    "seed": 20261225,
+    "mass": 2.5
+  },
+  "same_flat_initial_pos": true,
+  "guides_absent": true,
+  "changed_top_boundary": true,
+  "heading_spans": [
+    {
+      "start": 0,
+      "end": 3,
+      "arc_m": 1.62,
+      "target_chord_m": 1.3502314616390778,
+      "maximum_abs_angle_rad": 0.7409265744936042
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "arc_m": 1.62,
+      "target_chord_m": 1.3506846412097828,
+      "maximum_abs_angle_rad": 0.753616405465735
+    },
+    {
+      "start": 6,
+      "end": 10,
+      "arc_m": 2.16,
+      "target_chord_m": 1.8002499826412999,
+      "maximum_abs_angle_rad": 0.787366383509944
+    },
+    {
+      "start": 10,
+      "end": 14,
+      "arc_m": 2.16,
+      "target_chord_m": 1.8004443895883038,
+      "maximum_abs_angle_rad": 0.7927020419096085
+    },
+    {
+      "start": 14,
+      "end": 17,
+      "arc_m": 1.6199999999999992,
+      "target_chord_m": 1.3508530638081988,
+      "maximum_abs_angle_rad": 0.7570798446769903
+    },
+    {
+      "start": 17,
+      "end": 20,
+      "arc_m": 1.620000000000001,
+      "target_chord_m": 1.350148140020199,
+      "maximum_abs_angle_rad": 0.737340578000739
+    }
+  ],
+  "preflight": {
+    "tick_count": 289,
+    "rest_edge_ratio_min": 0.9999999999999981,
+    "rest_edge_ratio_max": 1.0000000000000018,
+    "heading_chord_min_ratio": 0.9999978693437309,
+    "min_horizontal_edge_step_m": 0.37903860591047156,
+    "width_start_m": 10.8,
+    "width_end_m": 8.999999999999996,
+    "max_final_original_7pin_error_m": 1.7763568394002505e-15,
+    "max_heading_speed_m_s": 0.8852370183115901,
+    "first_tick_heading_speed_max": 0.0031072935795007995,
+    "final_tick_heading_speed_max": 0.008941737524469254
+  },
+  "kinematic_support": {
+    "s4_kinematic_mass_kg": 8.100000000000001,
+    "s2_kinematic_mass_kg": 2.16,
+    "s4_heading_peak_kinematic_K_J": 1.2157481750095236,
+    "s2_heading_peak_kinematic_K_J": 0.20199500128751804,
+    "prescribed_support_work_not_measured": true
+  },
+  "source_force_not_calibrated": true,
+  "thin_only": true,
+  "no_self_collision_solver": true,
+  "represented_projected_graph_only": true,
+  "summary": {
+    "control": {
+      "tick_count": 865,
+      "projected_graph_uncertified_ticks": [],
+      "material_hold_ticks": [],
+      "pin_fail_ticks": [],
+      "maximum_edge_bound": 1.0265541330360768,
+      "minimum_edge_bound": 0.9708169859747651,
+      "maximum_area_bound": 1.0328863357752975,
+      "minimum_area_bound": 0.9762992968451678,
+      "total_area_min": 1,
+      "total_area_max": 1.0013331712776137,
+      "max_pin_error_m": 0,
+      "max_step_m": 0.012317957829040962,
+      "pulse_work_J": 0,
+      "final": {
+        "material_chord_edge_min_bound": 0.9710118331331482,
+        "material_chord_edge_max_bound": 1.0261782378605384,
+        "material_chord_face_min_bound": 0.9765057604415445,
+        "material_chord_face_max_bound": 1.0326770129599872,
+        "total_area_ratio": 1.0011918046267814,
+        "material_gate": true,
+        "tick": 864,
+        "time_s": 6,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0003078222590292043,
+        "speed_max_m_s": 0.044326405300205415,
+        "speed_p95_m_s": 0.012714923337991197,
+        "hem_depth_mean_m": 0.02478584815254232,
+        "mean_depth_m": 0.004034721652525255,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.07963545695813679,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0483410587336965,
+          0.9391218321522197,
+          0.6105178008252357
+        ],
+        "fold_vertical_station_widths_m": [
+          9.699118290114868,
+          10.351924810721851,
+          10.633850302726179
+        ],
+        "depth_range_m": 1.0959759794147326,
+        "pulse_work_cumulative_J": 0
+      }
+    },
+    "pulse": {
+      "tick_count": 865,
+      "projected_graph_uncertified_ticks": [],
+      "material_hold_ticks": [],
+      "pin_fail_ticks": [],
+      "maximum_edge_bound": 1.0267267447998432,
+      "minimum_edge_bound": 0.9703515814936772,
+      "maximum_area_bound": 1.0335223471756,
+      "minimum_area_bound": 0.9762992968451678,
+      "total_area_min": 1,
+      "total_area_max": 1.0013331712776137,
+      "max_pin_error_m": 0,
+      "max_step_m": 0.012317957829040962,
+      "pulse_work_J": 42.69994558018988,
+      "final": {
+        "material_chord_edge_min_bound": 0.9710296302128373,
+        "material_chord_edge_max_bound": 1.0263665316933621,
+        "material_chord_face_min_bound": 0.976779810911579,
+        "material_chord_face_max_bound": 1.0327568705384271,
+        "total_area_ratio": 1.001203348355923,
+        "material_gate": true,
+        "tick": 864,
+        "time_s": 6,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0030343984176549274,
+        "speed_max_m_s": 0.43695337214230956,
+        "speed_p95_m_s": 0.24156055204910803,
+        "hem_depth_mean_m": 0.3505644332760432,
+        "mean_depth_m": 0.10280289560314598,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.09286806217263788,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0492995914394188,
+          0.9484181053446157,
+          0.6232292237628053
+        ],
+        "fold_vertical_station_widths_m": [
+          9.699365988330785,
+          10.355444414291725,
+          10.623996824388534
+        ],
+        "depth_range_m": 1.2162433115179563,
+        "pulse_work_cumulative_J": 42.69994558018988
+      }
+    }
+  },
+  "causal": {
+    "0": {
+      "tick": 0,
+      "mean_depth_delta_m": 0,
+      "rms_delta_m": 0,
+      "hem_mean_depth_delta_m": 0,
+      "rms_delta_speed_m_s": 0
+    },
+    "48": {
+      "tick": 288,
+      "mean_depth_delta_m": 0,
+      "rms_delta_m": 0,
+      "hem_mean_depth_delta_m": 0,
+      "rms_delta_speed_m_s": 0
+    },
+    "96": {
+      "tick": 576,
+      "mean_depth_delta_m": 0,
+      "rms_delta_m": 0,
+      "hem_mean_depth_delta_m": 0,
+      "rms_delta_speed_m_s": 0
+    },
+    "108": {
+      "tick": 648,
+      "mean_depth_delta_m": 0.0281087102891516,
+      "rms_delta_m": 0.0315963097288641,
+      "hem_mean_depth_delta_m": 0.039304926540065996,
+      "rms_delta_speed_m_s": 0.19183622131059533
+    },
+    "120": {
+      "tick": 720,
+      "mean_depth_delta_m": 0.11597853085794065,
+      "rms_delta_m": 0.14503953366255093,
+      "hem_mean_depth_delta_m": 0.2382074605113537,
+      "rms_delta_speed_m_s": 0.18052065746067328
+    },
+    "143": {
+      "tick": 858,
+      "mean_depth_delta_m": 0.10205016326923291,
+      "rms_delta_m": 0.14383591103465557,
+      "hem_mean_depth_delta_m": 0.3335039856182952,
+      "rms_delta_speed_m_s": 0.11380860525779038
+    }
+  },
+  "clock_S2": {
+    "max_internal_step": {
+      "tick": 87,
+      "node": 4,
+      "m": 0.07974854436477233,
+      "equivalent_speed_m_s": 11.483790388527215
+    },
+    "display_motion": {
+      "displacement_m": {
+        "max": 0.31388981389642684,
+        "p95": 0.02061996302995406,
+        "rms": 0.010569724906977019
+      },
+      "speed_m_s": {
+        "max": 7.533355533514244,
+        "p95": 0.4948791127188975,
+        "rms": 0.25367339776744846
+      },
+      "acceleration_m_s2": {
+        "max": 161.38588951677485,
+        "p95": 5.763117966334438,
+        "rms": 3.4691510860295005
+      },
+      "jerk_m_s3": {
+        "max": 6430.283216431832,
+        "p95": 167.48037005034647,
+        "rms": 115.95056039915005
+      }
+    },
+    "jerk_by_phase_m_s3": {
+      "formation": {
+        "max": 6430.283216431832,
+        "p95": 342.7478389548663,
+        "rms": 200.6010140842695
+      },
+      "hold": {
+        "max": 732.9961262707167,
+        "p95": 48.58875174075181,
+        "rms": 30.310751109187766
+      },
+      "pulse": {
+        "max": 56.739370550335444,
+        "p95": 6.769189467546661,
+        "rms": 3.820233852117668
+      },
+      "postpulse": {
+        "max": 68.43904287168436,
+        "p95": 4.592289324643017,
+        "rms": 2.587111780132536
+      }
+    }
+  },
+  "clock_S4": {
+    "max_internal_step": {
+      "tick": 268,
+      "node": 497,
+      "m": 0.012317957829040962,
+      "equivalent_speed_m_s": 1.7737859273818986
+    },
+    "display_motion": {
+      "displacement_m": {
+        "max": 0.07057809618292543,
+        "p95": 0.019379065787267422,
+        "rms": 0.008721163043852554
+      },
+      "speed_m_s": {
+        "max": 1.6938743083902104,
+        "p95": 0.46509757889441816,
+        "rms": 0.2093079130524613
+      },
+      "acceleration_m_s2": {
+        "max": 28.000926662471528,
+        "p95": 3.7716105720303,
+        "rms": 1.8243583948629272
+      },
+      "jerk_m_s3": {
+        "max": 1061.8198340615527,
+        "p95": 99.80653359002301,
+        "rms": 51.67425870691839
+      }
+    },
+    "jerk_by_phase_m_s3": {
+      "formation": {
+        "max": 1061.8198340615527,
+        "p95": 168.00414318468367,
+        "rms": 82.35840516164626
+      },
+      "hold": {
+        "max": 825.3845882057311,
+        "p95": 60.96958225734964,
+        "rms": 36.38640861153499
+      },
+      "pulse": {
+        "max": 62.65055189627974,
+        "p95": 7.563346223835944,
+        "rms": 3.877355877631409
+      },
+      "postpulse": {
+        "max": 145.14616061741592,
+        "p95": 7.150919675102934,
+        "rms": 5.009403936587658
+      }
+    }
+  },
+  "energy_common_free_mask_S2": {
+    "release": {
+      "start_tick": 276,
+      "end_tick": 300,
+      "kinetic_peak_J": 17.968873885893103,
+      "kinetic_mean_J": 15.503999139862282,
+      "kinetic_end_J": 11.815611529876323,
+      "gravity_potential_start_J": -42788.57154603062,
+      "gravity_potential_end_J": -42792.26753062436,
+      "mass_rms_speed_m_s": 0.2547231110796772,
+      "mass_rms_end_speed_m_s": 0.22236917485624066,
+      "speed": {
+        "max": 1.3104569945179876,
+        "p95": 0.5487483499774307,
+        "rms": 0.2538859525943872
+      },
+      "accel": {
+        "max": 41.88204334453265,
+        "p95": 6.382149712737381,
+        "rms": 3.1479807765088417
+      },
+      "jerk": {
+        "max": 2395.9594879115107,
+        "p95": 235.35220295518886,
+        "rms": 118.37223734696478
+      },
+      "mass_rms_displacement_m": 0.03881553007462533
+    },
+    "settle": {
+      "start_tick": 504,
+      "end_tick": 576,
+      "kinetic_peak_J": 0.44213814910071697,
+      "kinetic_mean_J": 0.3119571663001259,
+      "kinetic_end_J": 0.2755889751322398,
+      "gravity_potential_start_J": -42796.65596156028,
+      "gravity_potential_end_J": -42796.58388761062,
+      "mass_rms_speed_m_s": 0.036132163430244946,
+      "mass_rms_end_speed_m_s": 0.03396076013964286,
+      "speed": {
+        "max": 0.43916989651254146,
+        "p95": 0.0813250259030924,
+        "rms": 0.04030232657316151
+      },
+      "accel": {
+        "max": 3.6828479994691037,
+        "p95": 0.5917050412770998,
+        "rms": 0.2870722005217876
+      },
+      "jerk": {
+        "max": 88.04418496484743,
+        "p95": 9.44911737467006,
+        "rms": 5.113153722310245
+      },
+      "mass_rms_displacement_m": 0.013847457994497289
+    }
+  },
+  "energy_common_free_mask_S4": {
+    "release": {
+      "start_tick": 276,
+      "end_tick": 300,
+      "kinetic_peak_J": 28.432942681554884,
+      "kinetic_mean_J": 24.882833854736056,
+      "kinetic_end_J": 18.890263171205994,
+      "gravity_potential_start_J": -42795.80135428374,
+      "gravity_potential_end_J": -42806.737918202605,
+      "mass_rms_speed_m_s": 0.3226980956113936,
+      "mass_rms_end_speed_m_s": 0.2811677378426274,
+      "speed": {
+        "max": 1.7021748776602532,
+        "p95": 0.6932443827825436,
+        "rms": 0.3194736095758273
+      },
+      "accel": {
+        "max": 48.353100588185725,
+        "p95": 7.835997687327532,
+        "rms": 3.8342407176438775
+      },
+      "jerk": {
+        "max": 2760.9626462531664,
+        "p95": 310.4169066066405,
+        "rms": 173.1686060288017
+      },
+      "mass_rms_displacement_m": 0.049729224401754465
+    },
+    "settle": {
+      "start_tick": 504,
+      "end_tick": 576,
+      "kinetic_peak_J": 0.9927539068472602,
+      "kinetic_mean_J": 0.4880316016746371,
+      "kinetic_end_J": 0.2643330280418816,
+      "gravity_potential_start_J": -42812.47431131336,
+      "gravity_potential_end_J": -42812.89554371764,
+      "mass_rms_speed_m_s": 0.04519292543314084,
+      "mass_rms_end_speed_m_s": 0.03325999641533272,
+      "speed": {
+        "max": 0.5107642507398318,
+        "p95": 0.11128568058926912,
+        "rms": 0.05142023418148289
+      },
+      "accel": {
+        "max": 5.63536444154988,
+        "p95": 0.8588153535428616,
+        "rms": 0.4140192767302985
+      },
+      "jerk": {
+        "max": 170.3618640500145,
+        "p95": 15.715776284047584,
+        "rms": 9.084304556987618
+      },
+      "mass_rms_displacement_m": 0.015749959686326517
+    }
+  },
+  "images": [
+    {
+      "frame": 0,
+      "oblique": false,
+      "name": "pulse_000.png",
+      "sha256": "b3b3ed8913727b84a0b9a449270e327f92f1692bda93d99a16c1b7d2139e821e",
+      "wall_s": 1.7447882970009232
+    },
+    {
+      "frame": 48,
+      "oblique": false,
+      "name": "pulse_048.png",
+      "sha256": "93104b30f8ec1cac6e4f228e767a734e7eae80ad8703828970fd6c3091b4c1a0",
+      "wall_s": 1.1978415450066677
+    },
+    {
+      "frame": 96,
+      "oblique": false,
+      "name": "pulse_096.png",
+      "sha256": "9c4939a353fa9a454d86d45fd7581a5a113dc99790145de0e838079ef1600ada",
+      "wall_s": 2.027773858004366
+    },
+    {
+      "frame": 96,
+      "oblique": true,
+      "name": "pulse_096_oblique.png",
+      "sha256": "5a705845698bbd0be6890bc10bdbd18559112a8f7dec8a89f4e43ca64923543b",
+      "wall_s": 2.1608013980003307
+    },
+    {
+      "frame": 108,
+      "oblique": false,
+      "name": "pulse_108.png",
+      "sha256": "3d60756aa6d0607634eaa646ca0c48c03106ac3d1d22d2bfe7dc9dadca0300c6",
+      "wall_s": 1.8751276300026802
+    },
+    {
+      "frame": 120,
+      "oblique": false,
+      "name": "pulse_120.png",
+      "sha256": "2d6e98c9dbd44bbd1ee6748ed9e3321ad64300466de35f4cdf838218413bccee",
+      "wall_s": 1.6234818099983386
+    },
+    {
+      "frame": 143,
+      "oblique": false,
+      "name": "pulse_143.png",
+      "sha256": "8acaa8087b875a672e5f5218238e307a3d703dc4d4fcb01fa75d8ac2dc66e0c3",
+      "wall_s": 2.282282732994645
+    }
+  ],
+  "wall_s": 51.882947541998874,
+  "maxrss_KiB": 410292,
+  "actual_npz_sha256": {
+    "control-actual.npz": "38df8937cec46af19e5f60ba4f5025eb4326971f323a4d810c98cd176b579e41",
+    "material.npz": "13d53cc295379dbc17f7cd9bd3417af493b94c1804550fab6ac0ce3fc642c15c",
+    "pulse-actual.npz": "1d35594f6516c3a8056e40b24e24960d4d8f2a6543274994b836c6a4619bf20f"
+  },
+  "selected_actual_records": {
+    "control": [
+      {
+        "material_chord_edge_min_bound": 1,
+        "material_chord_edge_max_bound": 1,
+        "material_chord_face_min_bound": 1,
+        "material_chord_face_max_bound": 1,
+        "total_area_ratio": 1,
+        "material_gate": true,
+        "tick": 0,
+        "time_s": 0,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0,
+        "speed_max_m_s": 0,
+        "speed_p95_m_s": 0,
+        "hem_depth_mean_m": 0,
+        "mean_depth_m": 0,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0,
+        "fold_vertical_station_depth_ranges_m": [
+          0,
+          0,
+          0
+        ],
+        "fold_vertical_station_widths_m": [
+          10.8,
+          10.8,
+          10.8
+        ],
+        "depth_range_m": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9998682001029607,
+        "material_chord_edge_max_bound": 1.000236621004424,
+        "material_chord_face_min_bound": 0.9998716187606734,
+        "material_chord_face_max_bound": 1.0002331323419273,
+        "total_area_ratio": 1.0000200733995817,
+        "material_gate": true,
+        "tick": 1,
+        "time_s": 0.006944444444444444,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.00046883117167369805,
+        "speed_max_m_s": 0.06751168872101253,
+        "speed_p95_m_s": 0.06751061461904823,
+        "hem_depth_mean_m": 1.4071522651156046e-100,
+        "mean_depth_m": 1.4722429872237306e-9,
+        "top_sag_m": 0,
+        "hem_height_range_m": 8.504642323714506e-9,
+        "fold_vertical_station_depth_ranges_m": [
+          1.3298618412713791e-17,
+          8.760618874982866e-42,
+          5.287362234677925e-71
+        ],
+        "fold_vertical_station_widths_m": [
+          10.799804523525335,
+          10.799992988257015,
+          10.799999864094936
+        ],
+        "depth_range_m": 0.00004268750470859441
+      },
+      {
+        "material_chord_edge_min_bound": 0.9968765380931544,
+        "material_chord_edge_max_bound": 1.0047880463877292,
+        "material_chord_face_min_bound": 0.997848024963345,
+        "material_chord_face_max_bound": 1.004622032859352,
+        "total_area_ratio": 1.0002630494042377,
+        "material_gate": true,
+        "tick": 87,
+        "time_s": 0.6041666666666666,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.005907710164617167,
+        "speed_max_m_s": 0.850710263704872,
+        "speed_p95_m_s": 0.4559385300896217,
+        "hem_depth_mean_m": 2.8723483416127643e-21,
+        "mean_depth_m": 0.00002276662004751593,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.0011530468584481923,
+        "fold_vertical_station_depth_ranges_m": [
+          0.12937608161139244,
+          0.000039950009247383385,
+          3.701981583189223e-12
+        ],
+        "fold_vertical_station_widths_m": [
+          10.765640462560071,
+          10.791960933305301,
+          10.797637862662832
+        ],
+        "depth_range_m": 0.25769739141581804
+      },
+      {
+        "material_chord_edge_min_bound": 0.9891664359826369,
+        "material_chord_edge_max_bound": 1.0079920157398312,
+        "material_chord_face_min_bound": 0.9931000097630203,
+        "material_chord_face_max_bound": 1.0121543032319371,
+        "total_area_ratio": 1.000555687762549,
+        "material_gate": true,
+        "tick": 144,
+        "time_s": 1,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0068453039288223945,
+        "speed_max_m_s": 0.9857237657504248,
+        "speed_p95_m_s": 0.6684200580291106,
+        "hem_depth_mean_m": 7.096051814464813e-13,
+        "mean_depth_m": 0.00016406610508006668,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.004146404367201484,
+        "fold_vertical_station_depth_ranges_m": [
+          0.5096437382686072,
+          0.1214327925058355,
+          0.00006427880682585104
+        ],
+        "fold_vertical_station_widths_m": [
+          10.560709273144084,
+          10.761208330255212,
+          10.79829559822039
+        ],
+        "depth_range_m": 0.5803741961636035
+      },
+      {
+        "material_chord_edge_min_bound": 0.9712683839665698,
+        "material_chord_edge_max_bound": 1.0253110214910417,
+        "material_chord_face_min_bound": 0.9769471906550666,
+        "material_chord_face_max_bound": 1.0313139583637725,
+        "total_area_ratio": 1.0013221171219944,
+        "material_gate": true,
+        "tick": 268,
+        "time_s": 1.8611111111111112,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.012317957829040962,
+        "speed_max_m_s": 1.7737859273818986,
+        "speed_p95_m_s": 0.730200516094446,
+        "hem_depth_mean_m": 0.0044673277856014625,
+        "mean_depth_m": 0.0005081181730432069,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.06127142648305295,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0451322860088257,
+          0.9106162488643517,
+          0.4294034373275679
+        ],
+        "fold_vertical_station_widths_m": [
+          9.727662368500848,
+          10.414753104522527,
+          10.704300519291298
+        ],
+        "depth_range_m": 1.0831400536789364
+      },
+      {
+        "material_chord_edge_min_bound": 0.9711461338785662,
+        "material_chord_edge_max_bound": 1.025720048212545,
+        "material_chord_face_min_bound": 0.9765408984037113,
+        "material_chord_face_max_bound": 1.0320103100397886,
+        "total_area_ratio": 1.0013286958807313,
+        "material_gate": true,
+        "tick": 288,
+        "time_s": 2,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.010352470499062044,
+        "speed_max_m_s": 1.4907557518649344,
+        "speed_p95_m_s": 0.642305941874524,
+        "hem_depth_mean_m": 0.010748892841312816,
+        "mean_depth_m": 0.00006912850485684797,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.07436787658062727,
+        "fold_vertical_station_depth_ranges_m": [
+          1.059786222994213,
+          0.9605903127234124,
+          0.5224299224041484
+        ],
+        "fold_vertical_station_widths_m": [
+          9.692168245064535,
+          10.380017602781024,
+          10.676806396257696
+        ],
+        "depth_range_m": 1.0959759794147326
+      },
+      {
+        "material_chord_edge_min_bound": 0.9712358264112977,
+        "material_chord_edge_max_bound": 1.0262127184323133,
+        "material_chord_face_min_bound": 0.9766803053416763,
+        "material_chord_face_max_bound": 1.0324619178066021,
+        "total_area_ratio": 1.0012302530640267,
+        "material_gate": true,
+        "tick": 432,
+        "time_s": 3,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.004276142671255316,
+        "speed_max_m_s": 0.6157645446607655,
+        "speed_p95_m_s": 0.2077253542116435,
+        "hem_depth_mean_m": -0.015095935836344302,
+        "mean_depth_m": -0.0030719567643149918,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.08570560403907379,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0495856126285275,
+          0.9480607765514817,
+          0.6584028589231292
+        ],
+        "fold_vertical_station_widths_m": [
+          9.693860274665674,
+          10.33678809174243,
+          10.603905333716842
+        ],
+        "depth_range_m": 1.0959759794147326
+      },
+      {
+        "material_chord_edge_min_bound": 0.970860589894246,
+        "material_chord_edge_max_bound": 1.0261719002766605,
+        "material_chord_face_min_bound": 0.9764645275894955,
+        "material_chord_face_max_bound": 1.0327871581894543,
+        "total_area_ratio": 1.0011932805305466,
+        "material_gate": true,
+        "tick": 576,
+        "time_s": 4,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0015631333184613007,
+        "speed_max_m_s": 0.22509119785842732,
+        "speed_p95_m_s": 0.0800410743204114,
+        "hem_depth_mean_m": 0.0027248745063432546,
+        "mean_depth_m": 0.0014295468484858556,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.08038493574593986,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0479613766034181,
+          0.9400245582637394,
+          0.5949478838151335
+        ],
+        "fold_vertical_station_widths_m": [
+          9.701392428670779,
+          10.35944515268676,
+          10.643352121705508
+        ],
+        "depth_range_m": 1.0959759794147326
+      },
+      {
+        "material_chord_edge_min_bound": 0.9710939472893331,
+        "material_chord_edge_max_bound": 1.026124380818321,
+        "material_chord_face_min_bound": 0.9764106446930374,
+        "material_chord_face_max_bound": 1.032605632378969,
+        "total_area_ratio": 1.0011933512401656,
+        "material_gate": true,
+        "tick": 648,
+        "time_s": 4.5,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0008091704026510373,
+        "speed_max_m_s": 0.11652053798174938,
+        "speed_p95_m_s": 0.05861928040270549,
+        "hem_depth_mean_m": 0.02318163834443618,
+        "mean_depth_m": 0.00414335252293355,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.0795468535729853,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0481749301677112,
+          0.9344535206158258,
+          0.6066402069772044
+        ],
+        "fold_vertical_station_widths_m": [
+          9.69820226850674,
+          10.352517653536271,
+          10.636242488538613
+        ],
+        "depth_range_m": 1.0959759794147326,
+        "pulse_work_cumulative_J": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9710601063902119,
+        "material_chord_edge_max_bound": 1.026135293286846,
+        "material_chord_face_min_bound": 0.9764701704412926,
+        "material_chord_face_max_bound": 1.032642665536899,
+        "total_area_ratio": 1.0011941145104204,
+        "material_gate": true,
+        "tick": 720,
+        "time_s": 5,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0005404337342802748,
+        "speed_max_m_s": 0.07782245773635957,
+        "speed_p95_m_s": 0.0352825143963564,
+        "hem_depth_mean_m": 0.018615104254613976,
+        "mean_depth_m": 0.0040673357381502935,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.07909083885989077,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0480084861408714,
+          0.9383145745892647,
+          0.6164253991206363
+        ],
+        "fold_vertical_station_widths_m": [
+          9.69785553547037,
+          10.34764174593893,
+          10.62906085439947
+        ],
+        "depth_range_m": 1.0959759794147326,
+        "pulse_work_cumulative_J": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9710167869632469,
+        "material_chord_edge_max_bound": 1.026171201467649,
+        "material_chord_face_min_bound": 0.9765023453268072,
+        "material_chord_face_max_bound": 1.032671681190606,
+        "total_area_ratio": 1.0011916881857925,
+        "material_gate": true,
+        "tick": 858,
+        "time_s": 5.958333333333333,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0003167119263925778,
+        "speed_max_m_s": 0.0456065174005312,
+        "speed_p95_m_s": 0.013966654083010094,
+        "hem_depth_mean_m": 0.02466381202043789,
+        "mean_depth_m": 0.004089681411991527,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.0795788850611423,
+        "fold_vertical_station_depth_ranges_m": [
+          1.048380794526167,
+          0.9391566532901114,
+          0.6108430466303889
+        ],
+        "fold_vertical_station_widths_m": [
+          9.699045635307513,
+          10.3519103716051,
+          10.63370117565771
+        ],
+        "depth_range_m": 1.0959759794147326,
+        "pulse_work_cumulative_J": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9710118331331482,
+        "material_chord_edge_max_bound": 1.0261782378605384,
+        "material_chord_face_min_bound": 0.9765057604415445,
+        "material_chord_face_max_bound": 1.0326770129599872,
+        "total_area_ratio": 1.0011918046267814,
+        "material_gate": true,
+        "tick": 864,
+        "time_s": 6,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0003078222590292043,
+        "speed_max_m_s": 0.044326405300205415,
+        "speed_p95_m_s": 0.012714923337991197,
+        "hem_depth_mean_m": 0.02478584815254232,
+        "mean_depth_m": 0.004034721652525255,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.07963545695813679,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0483410587336965,
+          0.9391218321522197,
+          0.6105178008252357
+        ],
+        "fold_vertical_station_widths_m": [
+          9.699118290114868,
+          10.351924810721851,
+          10.633850302726179
+        ],
+        "depth_range_m": 1.0959759794147326,
+        "pulse_work_cumulative_J": 0
+      }
+    ],
+    "pulse": [
+      {
+        "material_chord_edge_min_bound": 1,
+        "material_chord_edge_max_bound": 1,
+        "material_chord_face_min_bound": 1,
+        "material_chord_face_max_bound": 1,
+        "total_area_ratio": 1,
+        "material_gate": true,
+        "tick": 0,
+        "time_s": 0,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0,
+        "speed_max_m_s": 0,
+        "speed_p95_m_s": 0,
+        "hem_depth_mean_m": 0,
+        "mean_depth_m": 0,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0,
+        "fold_vertical_station_depth_ranges_m": [
+          0,
+          0,
+          0
+        ],
+        "fold_vertical_station_widths_m": [
+          10.8,
+          10.8,
+          10.8
+        ],
+        "depth_range_m": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9998682001029607,
+        "material_chord_edge_max_bound": 1.000236621004424,
+        "material_chord_face_min_bound": 0.9998716187606734,
+        "material_chord_face_max_bound": 1.0002331323419273,
+        "total_area_ratio": 1.0000200733995817,
+        "material_gate": true,
+        "tick": 1,
+        "time_s": 0.006944444444444444,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.00046883117167369805,
+        "speed_max_m_s": 0.06751168872101253,
+        "speed_p95_m_s": 0.06751061461904823,
+        "hem_depth_mean_m": 1.4071522651156046e-100,
+        "mean_depth_m": 1.4722429872237306e-9,
+        "top_sag_m": 0,
+        "hem_height_range_m": 8.504642323714506e-9,
+        "fold_vertical_station_depth_ranges_m": [
+          1.3298618412713791e-17,
+          8.760618874982866e-42,
+          5.287362234677925e-71
+        ],
+        "fold_vertical_station_widths_m": [
+          10.799804523525335,
+          10.799992988257015,
+          10.799999864094936
+        ],
+        "depth_range_m": 0.00004268750470859441
+      },
+      {
+        "material_chord_edge_min_bound": 0.9968765380931544,
+        "material_chord_edge_max_bound": 1.0047880463877292,
+        "material_chord_face_min_bound": 0.997848024963345,
+        "material_chord_face_max_bound": 1.004622032859352,
+        "total_area_ratio": 1.0002630494042377,
+        "material_gate": true,
+        "tick": 87,
+        "time_s": 0.6041666666666666,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.005907710164617167,
+        "speed_max_m_s": 0.850710263704872,
+        "speed_p95_m_s": 0.4559385300896217,
+        "hem_depth_mean_m": 2.8723483416127643e-21,
+        "mean_depth_m": 0.00002276662004751593,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.0011530468584481923,
+        "fold_vertical_station_depth_ranges_m": [
+          0.12937608161139244,
+          0.000039950009247383385,
+          3.701981583189223e-12
+        ],
+        "fold_vertical_station_widths_m": [
+          10.765640462560071,
+          10.791960933305301,
+          10.797637862662832
+        ],
+        "depth_range_m": 0.25769739141581804
+      },
+      {
+        "material_chord_edge_min_bound": 0.9891664359826369,
+        "material_chord_edge_max_bound": 1.0079920157398312,
+        "material_chord_face_min_bound": 0.9931000097630203,
+        "material_chord_face_max_bound": 1.0121543032319371,
+        "total_area_ratio": 1.000555687762549,
+        "material_gate": true,
+        "tick": 144,
+        "time_s": 1,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0068453039288223945,
+        "speed_max_m_s": 0.9857237657504248,
+        "speed_p95_m_s": 0.6684200580291106,
+        "hem_depth_mean_m": 7.096051814464813e-13,
+        "mean_depth_m": 0.00016406610508006668,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.004146404367201484,
+        "fold_vertical_station_depth_ranges_m": [
+          0.5096437382686072,
+          0.1214327925058355,
+          0.00006427880682585104
+        ],
+        "fold_vertical_station_widths_m": [
+          10.560709273144084,
+          10.761208330255212,
+          10.79829559822039
+        ],
+        "depth_range_m": 0.5803741961636035
+      },
+      {
+        "material_chord_edge_min_bound": 0.9712683839665698,
+        "material_chord_edge_max_bound": 1.0253110214910417,
+        "material_chord_face_min_bound": 0.9769471906550666,
+        "material_chord_face_max_bound": 1.0313139583637725,
+        "total_area_ratio": 1.0013221171219944,
+        "material_gate": true,
+        "tick": 268,
+        "time_s": 1.8611111111111112,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.012317957829040962,
+        "speed_max_m_s": 1.7737859273818986,
+        "speed_p95_m_s": 0.730200516094446,
+        "hem_depth_mean_m": 0.0044673277856014625,
+        "mean_depth_m": 0.0005081181730432069,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.06127142648305295,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0451322860088257,
+          0.9106162488643517,
+          0.4294034373275679
+        ],
+        "fold_vertical_station_widths_m": [
+          9.727662368500848,
+          10.414753104522527,
+          10.704300519291298
+        ],
+        "depth_range_m": 1.0831400536789364
+      },
+      {
+        "material_chord_edge_min_bound": 0.9711461338785662,
+        "material_chord_edge_max_bound": 1.025720048212545,
+        "material_chord_face_min_bound": 0.9765408984037113,
+        "material_chord_face_max_bound": 1.0320103100397886,
+        "total_area_ratio": 1.0013286958807313,
+        "material_gate": true,
+        "tick": 288,
+        "time_s": 2,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.010352470499062044,
+        "speed_max_m_s": 1.4907557518649344,
+        "speed_p95_m_s": 0.642305941874524,
+        "hem_depth_mean_m": 0.010748892841312816,
+        "mean_depth_m": 0.00006912850485684797,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.07436787658062727,
+        "fold_vertical_station_depth_ranges_m": [
+          1.059786222994213,
+          0.9605903127234124,
+          0.5224299224041484
+        ],
+        "fold_vertical_station_widths_m": [
+          9.692168245064535,
+          10.380017602781024,
+          10.676806396257696
+        ],
+        "depth_range_m": 1.0959759794147326
+      },
+      {
+        "material_chord_edge_min_bound": 0.9712358264112977,
+        "material_chord_edge_max_bound": 1.0262127184323133,
+        "material_chord_face_min_bound": 0.9766803053416763,
+        "material_chord_face_max_bound": 1.0324619178066021,
+        "total_area_ratio": 1.0012302530640267,
+        "material_gate": true,
+        "tick": 432,
+        "time_s": 3,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.004276142671255316,
+        "speed_max_m_s": 0.6157645446607655,
+        "speed_p95_m_s": 0.2077253542116435,
+        "hem_depth_mean_m": -0.015095935836344302,
+        "mean_depth_m": -0.0030719567643149918,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.08570560403907379,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0495856126285275,
+          0.9480607765514817,
+          0.6584028589231292
+        ],
+        "fold_vertical_station_widths_m": [
+          9.693860274665674,
+          10.33678809174243,
+          10.603905333716842
+        ],
+        "depth_range_m": 1.0959759794147326
+      },
+      {
+        "material_chord_edge_min_bound": 0.970860589894246,
+        "material_chord_edge_max_bound": 1.0261719002766605,
+        "material_chord_face_min_bound": 0.9764645275894955,
+        "material_chord_face_max_bound": 1.0327871581894543,
+        "total_area_ratio": 1.0011932805305466,
+        "material_gate": true,
+        "tick": 576,
+        "time_s": 4,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0015631333184613007,
+        "speed_max_m_s": 0.22509119785842732,
+        "speed_p95_m_s": 0.0800410743204114,
+        "hem_depth_mean_m": 0.0027248745063432546,
+        "mean_depth_m": 0.0014295468484858556,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.08038493574593986,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0479613766034181,
+          0.9400245582637394,
+          0.5949478838151335
+        ],
+        "fold_vertical_station_widths_m": [
+          9.701392428670779,
+          10.35944515268676,
+          10.643352121705508
+        ],
+        "depth_range_m": 1.0959759794147326
+      },
+      {
+        "material_chord_edge_min_bound": 0.9706629914822925,
+        "material_chord_edge_max_bound": 1.026602681283534,
+        "material_chord_face_min_bound": 0.9768380109200052,
+        "material_chord_face_max_bound": 1.033105295935921,
+        "total_area_ratio": 1.0011937205986992,
+        "material_gate": true,
+        "tick": 648,
+        "time_s": 4.5,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 1.1994289329491148,
+        "max_step_m": 0.0025581345813224026,
+        "speed_max_m_s": 0.36837137971042594,
+        "speed_p95_m_s": 0.3018398084132903,
+        "hem_depth_mean_m": 0.06248656488450218,
+        "mean_depth_m": 0.03225206281208515,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.08004794539769478,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0486406891616147,
+          0.9347075261869711,
+          0.6062359266807804
+        ],
+        "fold_vertical_station_widths_m": [
+          9.698055680582929,
+          10.35141736521533,
+          10.6366063386203
+        ],
+        "depth_range_m": 1.0973711177008902,
+        "pulse_work_cumulative_J": 14.061284177733361
+      },
+      {
+        "material_chord_edge_min_bound": 0.9704458063980828,
+        "material_chord_edge_max_bound": 1.0264343565137444,
+        "material_chord_face_min_bound": 0.9766295452624523,
+        "material_chord_face_max_bound": 1.0329276245896946,
+        "total_area_ratio": 1.001191634484179,
+        "material_gate": true,
+        "tick": 720,
+        "time_s": 5,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0.0005710670508853708,
+        "max_step_m": 0.0032728354738182134,
+        "speed_max_m_s": 0.4712883082298227,
+        "speed_p95_m_s": 0.3757893875945021,
+        "hem_depth_mean_m": 0.25682256476596765,
+        "mean_depth_m": 0.12004586659609094,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.08470935546159808,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0482319646253546,
+          0.943297508741652,
+          0.6148037373038329
+        ],
+        "fold_vertical_station_widths_m": [
+          9.70039980441914,
+          10.347708543004131,
+          10.628421597716358
+        ],
+        "depth_range_m": 1.1218732583482,
+        "pulse_work_cumulative_J": 42.69994558018988
+      },
+      {
+        "material_chord_edge_min_bound": 0.9710386953629706,
+        "material_chord_edge_max_bound": 1.0263678951900719,
+        "material_chord_face_min_bound": 0.9767702074339049,
+        "material_chord_face_max_bound": 1.032741359609959,
+        "total_area_ratio": 1.0012036874119525,
+        "material_gate": true,
+        "tick": 858,
+        "time_s": 5.958333333333333,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.003237026197380849,
+        "speed_max_m_s": 0.4661317724228422,
+        "speed_p95_m_s": 0.24350924816139666,
+        "hem_depth_mean_m": 0.3581677976387331,
+        "mean_depth_m": 0.10613984468122445,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.09239356440732038,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0495900581643975,
+          0.9487076988370295,
+          0.6255953578072153
+        ],
+        "fold_vertical_station_widths_m": [
+          9.699261487031341,
+          10.354308457078218,
+          10.623059753639714
+        ],
+        "depth_range_m": 1.2133529517310642,
+        "pulse_work_cumulative_J": 42.69994558018988
+      },
+      {
+        "material_chord_edge_min_bound": 0.9710296302128373,
+        "material_chord_edge_max_bound": 1.0263665316933621,
+        "material_chord_face_min_bound": 0.976779810911579,
+        "material_chord_face_max_bound": 1.0327568705384271,
+        "total_area_ratio": 1.001203348355923,
+        "material_gate": true,
+        "tick": 864,
+        "time_s": 6,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0030343984176549274,
+        "speed_max_m_s": 0.43695337214230956,
+        "speed_p95_m_s": 0.24156055204910803,
+        "hem_depth_mean_m": 0.3505644332760432,
+        "mean_depth_m": 0.10280289560314598,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0.09286806217263788,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0492995914394188,
+          0.9484181053446157,
+          0.6232292237628053
+        ],
+        "fold_vertical_station_widths_m": [
+          9.699365988330785,
+          10.355444414291725,
+          10.623996824388534
+        ],
+        "depth_range_m": 1.2162433115179563,
+        "pulse_work_cumulative_J": 42.69994558018988
+      }
+    ]
+  },
+  "all_tick_scalar_checks": {
+    "control": {
+      "samples": 865,
+      "material_fail": 0,
+      "graph_uncertified": 0,
+      "pin_fail": 0
+    },
+    "pulse": {
+      "samples": 865,
+      "material_fail": 0,
+      "graph_uncertified": 0,
+      "pin_fail": 0
+    }
+  },
+  "raw_evidence_sha256": "05a5100be266a659c52735a4599a280d94cc8fae599c76891c3ee59e82d70047",
+  "source_sha256": "55fdef3a813a52aa95fc4cd1d7f672eb81329c2d04bd33d6f660419d0440ccae",
+  "independent_visual": {
+    "S2": 4,
+    "S4": 4,
+    "notes": "Same 4s front/oblique and final images: S4 slightly stronger central vertical shadow, upper-left crumple increased and expansive flat regions remain. No general artistic gain."
+  }
+}
