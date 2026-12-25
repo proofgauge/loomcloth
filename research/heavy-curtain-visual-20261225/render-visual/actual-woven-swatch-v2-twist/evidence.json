@@ -1,0 +1,32 @@
+{
+  "status": "Original geometric coarse yarn material art diagnostic; no historical calibration, no full curtain change",
+  "author_parameters": {
+    "warp_count": 45,
+    "weft_count": 47,
+    "warp_pitch_m": 0.00125,
+    "weft_pitch_m": 0.00125,
+    "centerline_relief_m": 0.00042,
+    "ply_radii_m": [
+      0.000285,
+      0.000185
+    ],
+    "ply_twist_period_m": 0.0036,
+    "plies_per_yarn": 2,
+    "weave": "generic 2/2 diagonal interlacing",
+    "fibre_radius_m": 2.4e-05,
+    "seed": 20261225
+  },
+  "actual_yarn_mesh": {
+    "vertices": 416752,
+    "faces": 832768,
+    "fuzz_strands": 3496
+  },
+  "camera_distance_m": 0.419880944852147,
+  "lens_mm": 205.0,
+  "width": 640,
+  "height": 640,
+  "renderer": "Blender Cycles CPU3 20spp offline",
+  "wall_s": 21.24403642100515,
+  "image_sha": "b5c299d21bff4b7ccbc62802b963014b172490c602f8cf0a364349ea3b5f31b8",
+  "source_sha": "8250c3d67043f0eed32d0c834b64b81eb5793ef34aa551b2ca822716d746e970"
+}
