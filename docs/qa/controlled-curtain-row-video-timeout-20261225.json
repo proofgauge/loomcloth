@@ -1,0 +1,50 @@
+{
+  "status": "TIMEOUT; NO_VALID_VIDEO",
+  "requested_frames": 144,
+  "fps": 24,
+  "duration_s": 6,
+  "sides_small_resolution": [
+    256,
+    288
+  ],
+  "encoded_resolution": [
+    512,
+    312
+  ],
+  "silent": true,
+  "observed_draw_log": [
+    {
+      "frame": 0,
+      "seconds": 1.513493826998456
+    },
+    {
+      "frame": 24,
+      "seconds": 72.46036256699881
+    },
+    {
+      "frame": 48,
+      "seconds": 139.89836600900162
+    },
+    {
+      "frame": 72,
+      "seconds": 229.25784996999573
+    },
+    {
+      "frame": 96,
+      "seconds": 307.34085700700234
+    },
+    {
+      "frame": 120,
+      "seconds": 370.14860559599765
+    }
+  ],
+  "process_timeout_s": 420,
+  "exit_code": 124,
+  "partial_mp4_bytes": 48,
+  "ffprobe_error": "moov atom not found; Invalid data found when processing input",
+  "raw_rasters_not_retained": true,
+  "verified_encoded_frames": 0,
+  "retry": false,
+  "actual_stills_preserved": true,
+  "accepted_video": false
+}

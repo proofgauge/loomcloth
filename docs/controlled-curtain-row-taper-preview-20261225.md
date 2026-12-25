@@ -14,3 +14,6 @@ Reproduce after fixed-V2, V4 and row numeric evidence have been generated:
 ```sh
 PYTHONPATH=src:tools OPENBLAS_NUM_THREADS=1 python tools/render_row_taper_preview.py --base fixed-research --v4 post-research --numeric new-row-numeric --output row-media-new
 ```
+
+## Bounded comparison movie outcome
+Actual CPU draw logs reached display frame120 (~370.15s of video-specific work) before the 420s process timeout. The resulting MP4 was only 48 bytes and failed ffprobe (missing moov atom); raw frame buffers were not kept. Thus **no playable movie, no encoded frames verified, no delivery**. No same-process rerun was made because ordinary curtain B0 is now the user's priority. Four original stills and the exact material witness remain valid. Future bounded media jobs should spool actual frames/stills or use a recoverable container, separate generation/encoding and preflight actual throughput; no fake interpolation or file count claim.
