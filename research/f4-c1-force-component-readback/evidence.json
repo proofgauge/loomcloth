@@ -1,0 +1,64 @@
+{
+  "status": "HOLD",
+  "scope": "One frozen .025 C1 geometry component readback; not solver/equilibrium acceptance.",
+  "actual_force_calls": [
+    "original RG.integrate order16 frozen P",
+    "original strip.full_hhj one call order16 frozen P, exact assembly capture"
+  ],
+  "plan_sha": "03cb4550d6e3faed42d1b837acad494c4e9cd7e935401bd6b25cb3b32d94a220",
+  "source_sha": "177d89b56689638059c2d7f18a00345e5fae73e243feaa37fab21a64177aea92",
+  "frozen_before": {
+    "f4-c1-strip-equilibrium/strip.py": "cd5b1b227b4200a761d8a5133fe778392953165586dd75f7c00150c3a4ebab72",
+    "f4-c1-strip-equilibrium/PLAN.md": "fb59d8e9aa7894f6d09605d5a59a98fb5b922e6ceaccb5dcf01c4cb9a7da9247",
+    "f4-c1-strip-equilibrium/actual/arrays.npz": "2eab5523af9d0d7559c3f0889ca867e4cf65e2843769d158f2cedea01d28797b",
+    "f4-c1-strip-equilibrium/actual/evidence.json": "7b5f084b436e53e941f31f8e0bd90953ee4fb12092d2dd7109455eebcc685d3b",
+    "f4-regge-projection/regge.py": "d41dea5e67a395260fbbe14cf7dd881ac6e77983592696206eb75d4c8f7c133f",
+    "f4-hhj-curvature/hhj.py": "70a3779e57b42473ec2135c7214d2c5d63b976090d8e5d0c7d89b220fb378662",
+    "f4-ruled-patch/ruled.py": "9d0b32669124c14105328898c3f09e07bffc31aec6156cd4c7e6dc5d12cccb61",
+    "material-f4-surrogate/f4_unit.py": "17ce4275dc4e0f3a15e0484bf46df00e3cec20527ffe7fc448f7b1426d10daba",
+    "material-f4-surrogate/f4_gradient.py": "1f0e36270f26a48d4f74b70df993f6ad20c93548225abc5fe16f79a63ada169f",
+    "face-invariant-certificate/face_exact.py": "0717d310b93b758ae36e562957b90592551989e7fd02c16fe322099b97448e57",
+    "../../research-common-preflight-private-20261225/research_preflight.py": "524c7676c0f4e6811745a4b73d26036e043979214b35b3beec2b7797ef87d44b"
+  },
+  "frozen_P_sha256": "0d5f41f4cbc2405c8e7ab29545d50935f07b1f86dc09002eb234159111ed358c",
+  "module_paths": {
+    "regge": "/workspace/scratch/b94e5c6ce5d1/loomcloth-tear-curtain-local/corrected/f4-regge-projection/regge.py",
+    "hhj": "/workspace/scratch/b94e5c6ce5d1/loomcloth-tear-curtain-local/corrected/f4-hhj-curvature/hhj.py",
+    "ruled": "/workspace/scratch/b94e5c6ce5d1/loomcloth-tear-curtain-local/corrected/f4-ruled-patch/ruled.py",
+    "f4_unit": "/workspace/scratch/b94e5c6ce5d1/loomcloth-tear-curtain-local/corrected/material-f4-surrogate/f4_unit.py",
+    "f4_gradient": "/workspace/scratch/b94e5c6ce5d1/loomcloth-tear-curtain-local/corrected/material-f4-surrogate/f4_gradient.py",
+    "face_exact": "/workspace/scratch/b94e5c6ce5d1/loomcloth-tear-curtain-local/corrected/face-invariant-certificate/face_exact.py",
+    "research_preflight": "/workspace/scratch/b94e5c6ce5d1/research-common-preflight-private-20261225/research_preflight.py"
+  },
+  "reference_setup": {
+    "moment_quad_difference": 2.220446049250313e-16,
+    "minimum_moment_singular": 0.039301543451097154,
+    "maximum_moment_condition": 52.22990772227827,
+    "actual_counts": [
+      165,
+      64,
+      420
+    ],
+    "mass": {
+      "warp": {
+        "scaled_eigen_range": [
+          0.037435460960482544,
+          3.3512935731199933
+        ],
+        "symmetry_error": 2.2204460492503126e-16
+      },
+      "weft": {
+        "scaled_eigen_range": [
+          0.027346132841549128,
+          3.366974963455222
+        ],
+        "symmetry_error": 2.2204460492503126e-16
+      }
+    }
+  },
+  "error": "TypeError: run.<locals>.tracked() takes 3 positional arguments but 4 were given",
+  "components_sha": "461c2de78113afecc0bca17f9f292e56e7a0ba80982b69c46f8111d2d6450e55",
+  "wall_s": 1.431927606012323,
+  "cpu_s": 1.656898387,
+  "rss_kib": 78412
+}

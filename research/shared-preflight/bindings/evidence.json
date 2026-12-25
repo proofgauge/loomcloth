@@ -1,0 +1,14 @@
+{
+  "status": "SYNTHETIC_UNIT_GO_ONLY",
+  "exit_code": 0,
+  "old_preserved": true,
+  "scope": "New synthetic module only, no actual source/geometry/forces or prior readback re-evaluation",
+  "old_hashes": {
+    "research_preflight.py": "524c7676c0f4e6811745a4b73d26036e043979214b35b3beec2b7797ef87d44b",
+    "test_research_preflight.py": "45e858f0dcb85b8cd5f44f9dbc734a23394a3f5f314703d5ed41a025fd1be384"
+  },
+  "plan_sha": "fa47931c0b5ae2bff30661a3200255ff33bc475387993c762972b254a441b45a",
+  "module_sha": "8e7de277da9f129fc20c0a31b1185360b56726e7f719e0356e29c61f5ac0c6b7",
+  "tests_sha": "d8fb1f494895aa810cd9933aa999c400926b87c7c6333dbf275e73684be26f7d",
+  "run_log_sha": "4c74c162cb13dd133d0425630c3a44e61568fda5dc4131bc0bcb77b13c684170"
+}

@@ -1,0 +1,12 @@
+test_negative_double_assemble (__main__.BindingTests.test_negative_double_assemble) ... ok
+test_negative_missing_ctx (__main__.BindingTests.test_negative_missing_ctx) ... ok
+test_negative_producer_key_mismatch (__main__.BindingTests.test_negative_producer_key_mismatch) ... ok
+test_negative_variadic_wrong_forward (__main__.BindingTests.test_negative_variadic_wrong_forward) ... ok
+test_negative_wraps_hides_missing_ctx (__main__.BindingTests.test_negative_wraps_hides_missing_ctx) ... ok
+test_positive_binding_and_three_dummy_assemblies (__main__.BindingTests.test_positive_binding_and_three_dummy_assemblies) ... ok
+test_positive_producer_success_and_hold_schema_roundtrip (__main__.BindingTests.test_positive_producer_success_and_hold_schema_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK
