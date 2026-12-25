@@ -1,0 +1,49 @@
+{
+  "input": "loomcloth-heavy-tear-visual-20261225/actual-v2c/poses.npz",
+  "input_sha": "8be98b17e7999ba00f867669cce06cf72c6fe2c932a3125034351d2f6a608d0e",
+  "source_sha": "dd7a1aebbf572cf475d2329f633bc8cb4d9226047e1a209db6c899691f5f0910",
+  "frames": [
+    {
+      "index": 0,
+      "source_pose": "9fa707c5f937927fd2f2a3b7d1f0309d494f079f87fe367f0f1c485db0f59ea6",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24560,
+      "exposed_fibre_faces": 0,
+      "file": "frame_000.png",
+      "sha256": "9340ae76352008816aaa52714bc65fc775599d082e6b690477504d85842f0500",
+      "seconds": 2.3178766100027133
+    },
+    {
+      "index": 72,
+      "source_pose": "ac8dc0f1fc4ee4643dfe40d80b9d15f92b9a395950c8986e0c66d99291aa90f6",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24740,
+      "exposed_fibre_faces": 17800,
+      "file": "frame_072.png",
+      "sha256": "a335b7877ee8d2664497f7be2843db61a9725bea590880d736a60a05b8b3854f",
+      "seconds": 2.62968879599066
+    },
+    {
+      "index": 143,
+      "source_pose": "f88ae04f6976c5cd29a423fc53a208e72828e5867a6a51bfa22eaf47ce6d1021",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_143.png",
+      "sha256": "3a9cf3487faabca3688fbb919451c07e5ab63f29ac5f6a3caa59233a41865c51",
+      "seconds": 2.998295721001341
+    }
+  ],
+  "resolution": [
+    320,
+    360
+  ],
+  "samples": 8,
+  "cpu_threads": 3,
+  "denoise": false,
+  "wall_seconds": 8.248070645000553,
+  "material": "authored matte wool visual analog; uncalibrated appearance; actual 0.09m world-Z shell + fray",
+  "preview_support": true,
+  "camera": "42deg vertical FOV fixed view full; neutral background compositor and actual shadow-catcher floor, no historic architecture",
+  "scope": "actual provided positions only; no physics claim, no new geometry motion"
+}
