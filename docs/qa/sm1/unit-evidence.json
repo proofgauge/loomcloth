@@ -1,0 +1,216 @@
+{
+  "passed": true,
+  "h": 0.006944444444444444,
+  "alpha": 6.185567010309283e-08,
+  "kappa": 779.6424897119335,
+  "guard_m": 0.002001,
+  "response_m": 0.00225,
+  "results": [
+    {
+      "name": "no_contact",
+      "result": {
+        "status": "PASS",
+        "u": [
+          -1.2809961194515713e-05
+        ],
+        "lambda_h": [],
+        "mu": [],
+        "gap": [],
+        "kkt_residual": 0.0,
+        "kinetic_delta_J": -4.99999179524471e-05,
+        "material_delta_J": 6.396775841967607e-08,
+        "metric_dissipation_J": 4.987198243560775e-05,
+        "material_dissipation_J": 6.396775841967607e-08,
+        "contact_work_J": 0.0,
+        "hard_rhs_work_J": 0.0,
+        "energy_residual_J": 1.0190865146653301e-21,
+        "objective_J": 4.9935950194027426e-05
+      }
+    },
+    {
+      "name": "stationary_active",
+      "result": {
+        "status": "PASS",
+        "u": [
+          0.0
+        ],
+        "lambda_h": [],
+        "mu": [
+          0.01
+        ],
+        "gap": [
+          0.0
+        ],
+        "kkt_residual": 0.0,
+        "kinetic_delta_J": -5e-05,
+        "material_delta_J": 0.0,
+        "metric_dissipation_J": 5e-05,
+        "material_dissipation_J": 0.0,
+        "contact_work_J": 0.0,
+        "hard_rhs_work_J": 0.0,
+        "energy_residual_J": 0.0,
+        "objective_J": 5e-05
+      }
+    },
+    {
+      "name": "separating",
+      "result": {
+        "status": "PASS",
+        "u": [
+          1.2809961194515713e-05
+        ],
+        "lambda_h": [],
+        "mu": [
+          0.0
+        ],
+        "gap": [
+          1.2809961194515713e-05
+        ],
+        "kkt_residual": 0.0,
+        "kinetic_delta_J": -4.99999179524471e-05,
+        "material_delta_J": 6.396775841967607e-08,
+        "metric_dissipation_J": 4.987198243560775e-05,
+        "material_dissipation_J": 6.396775841967607e-08,
+        "contact_work_J": 0.0,
+        "hard_rhs_work_J": 0.0,
+        "energy_residual_J": 1.0190865146653301e-21,
+        "objective_J": 4.9935950194027426e-05
+      }
+    },
+    {
+      "name": "moving_wall",
+      "result": {
+        "status": "PASS",
+        "u": [
+          0.01
+        ],
+        "lambda_h": [],
+        "mu": [
+          7.816424897119336
+        ],
+        "gap": [
+          0.0
+        ],
+        "kkt_residual": 8.881784197001252e-16,
+        "kinetic_delta_J": 0.0,
+        "material_delta_J": 0.03898212448559668,
+        "metric_dissipation_J": 0.0002,
+        "material_dissipation_J": 0.03898212448559668,
+        "contact_work_J": 0.07816424897119335,
+        "hard_rhs_work_J": 0.0,
+        "energy_residual_J": 1.3877787807814457e-17,
+        "objective_J": 0.03918212448559668
+      }
+    },
+    {
+      "name": "two_mass_coupled_wall",
+      "result": {
+        "status": "PASS",
+        "u": [
+          -9.194495290342207e-19,
+          -2.5587145355124588e-05
+        ],
+        "lambda_h": [],
+        "mu": [
+          0.03994882570928975
+        ],
+        "gap": [
+          -9.194495290342207e-19
+        ],
+        "kkt_residual": 3.673092898387663e-20,
+        "kinetic_delta_J": -0.0002999993452979926,
+        "material_delta_J": 2.552167515438124e-07,
+        "metric_dissipation_J": 0.000299488911794905,
+        "material_dissipation_J": 2.552167515438124e-07,
+        "contact_work_J": 0.0,
+        "hard_rhs_work_J": 0.0,
+        "energy_residual_J": 1.2176098616780567e-20,
+        "objective_J": 0.0002997441285464488
+      }
+    },
+    {
+      "name": "free_mutual_contact",
+      "result": {
+        "status": "PASS",
+        "u": [
+          -0.0033333333333332342,
+          -0.0033333333333332342
+        ],
+        "lambda_h": [],
+        "mu": [
+          0.013333333333333438
+        ],
+        "gap": [
+          0.0
+        ],
+        "kkt_residual": 1.5265566588595902e-16,
+        "kinetic_delta_J": -0.00013333333333333434,
+        "material_delta_J": 2.2883121302837427e-36,
+        "metric_dissipation_J": 0.00013333333333333334,
+        "material_dissipation_J": 2.2883121302837427e-36,
+        "contact_work_J": 0.0,
+        "hard_rhs_work_J": 0.0,
+        "energy_residual_J": -1.0028870095490916e-18,
+        "objective_J": 0.00013333333333333334
+      }
+    },
+    {
+      "name": "hard_wall_contradiction",
+      "result": {
+        "status": "HOLD",
+        "reason": "no certified feasible active set"
+      }
+    },
+    {
+      "name": "gap_aware_safe_approach",
+      "result": {
+        "status": "PASS",
+        "u": [
+          -1.2809961194515713e-05
+        ],
+        "lambda_h": [],
+        "mu": [
+          0.0
+        ],
+        "gap": [
+          0.01424319003880544
+        ],
+        "kkt_residual": 0.0,
+        "kinetic_delta_J": -4.99999179524471e-05,
+        "material_delta_J": 6.396775841967607e-08,
+        "metric_dissipation_J": 4.987198243560775e-05,
+        "material_dissipation_J": 6.396775841967607e-08,
+        "contact_work_J": 0.0,
+        "hard_rhs_work_J": 0.0,
+        "energy_residual_J": 1.0190865146653301e-21,
+        "objective_J": 4.9935950194027426e-05
+      }
+    },
+    {
+      "name": "gap_aware_active_bound",
+      "result": {
+        "status": "PASS",
+        "u": [
+          -0.014255999999999956
+        ],
+        "lambda_h": [],
+        "mu": [
+          0.009999999999999903
+        ],
+        "gap": [
+          0.0
+        ],
+        "kkt_residual": 1.6601303665098044e-15,
+        "kinetic_delta_J": -62.03676923013841,
+        "material_delta_J": 0.07922474999999946,
+        "metric_dissipation_J": 61.87817717013842,
+        "material_dissipation_J": 0.07922474999999946,
+        "contact_work_J": -0.00014255999999999817,
+        "hard_rhs_work_J": 0.0,
+        "energy_residual_J": 1.1586218096049095e-14,
+        "objective_J": 61.95740192013842
+      }
+    }
+  ],
+  "scope": "analytic affine teaching fixtures; no actual cloth/contact path proof or method adoption"
+}

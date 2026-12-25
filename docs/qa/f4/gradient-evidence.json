@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "gradient": {
+    "membrane_gradient_max_abs_error": 1.637630586692751e-10,
+    "membrane_gradient_rel_error": 6.521732532918598e-11,
+    "hinge_gradient_rel_error": 5.606628281521063e-11,
+    "membrane_net_force_N": 4.972820174300706e-16,
+    "membrane_net_torque_Nm": 1.5756408438907234e-17
+  },
+  "equilibria": [
+    {
+      "n": 2,
+      "axis": 0,
+      "expected_strain": 0.014,
+      "measured_strain": 0.014000000000000012,
+      "max_displacement_error_m": 1.0116705585038168e-19,
+      "force_residual_N": 4.440892098500626e-15,
+      "iterations": 1,
+      "objective": -0.0068648999999999715
+    },
+    {
+      "n": 2,
+      "axis": 1,
+      "expected_strain": 0.049,
+      "measured_strain": 0.04899999999999993,
+      "max_displacement_error_m": 1.3877787807814457e-17,
+      "force_residual_N": 1.509903313490213e-14,
+      "iterations": 1,
+      "objective": -0.024027149999999862
+    },
+    {
+      "n": 4,
+      "axis": 0,
+      "expected_strain": 0.014,
+      "measured_strain": 0.014000000000000012,
+      "max_displacement_error_m": 6.424213371416667e-19,
+      "force_residual_N": 7.682743330406083e-14,
+      "iterations": 1,
+      "objective": -0.006864899999999973
+    },
+    {
+      "n": 4,
+      "axis": 1,
+      "expected_strain": 0.049,
+      "measured_strain": 0.049000000000000155,
+      "max_displacement_error_m": 1.3877787807814457e-17,
+      "force_residual_N": 7.922932019104067e-14,
+      "iterations": 1,
+      "objective": -0.02402715000000007
+    },
+    {
+      "n": 8,
+      "axis": 0,
+      "expected_strain": 0.014,
+      "measured_strain": 0.014000000000000012,
+      "max_displacement_error_m": 1.3877787807814457e-17,
+      "force_residual_N": 1.5709655798445965e-13,
+      "iterations": 1,
+      "objective": -0.006864899999999978
+    },
+    {
+      "n": 8,
+      "axis": 1,
+      "expected_strain": 0.049,
+      "measured_strain": 0.04899999999999993,
+      "max_displacement_error_m": 2.7755575615628914e-17,
+      "force_residual_N": 1.1939844901220869e-13,
+      "iterations": 1,
+      "objective": -0.024027150000000032
+    }
+  ],
+  "scope": "modern F4 FAST low-load secant geometry/static calibration, no drape/ancient cloth"
+}
