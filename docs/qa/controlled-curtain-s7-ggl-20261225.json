@@ -1,0 +1,201 @@
+{
+  "status": "research feasibility only; no phase or material adoption",
+  "summary": {
+    "status": "HOLD",
+    "requested_steps": 2,
+    "actual_steps": 0,
+    "actual_duration_s": 0,
+    "stop_reason": "fail-closed: shear DG directionality/torque",
+    "initial_E_J": 9.255502249137823,
+    "end_energy_ratio": 1,
+    "max_abs_energy_error_J": 0,
+    "max_abs_axial_error": 0,
+    "max_hard_g_m2": 8.326672684688674e-17,
+    "max_hidden_b_m2_s": 0,
+    "max_force_eq_residual_N": null,
+    "max_gamma_correction_m": null,
+    "max_root_nfev": null,
+    "max_total_DG_defect_J": null,
+    "graph_hold_ticks": [],
+    "material_hold_ticks": [],
+    "time_wall_s": 0.8985498110050685,
+    "cpu_s": 0.840704774,
+    "maxrss_KiB": 65580
+  },
+  "model_preflight": {
+    "free_DOF": 54,
+    "active_hard_constraints": 30,
+    "pinned_only_constraints": 2,
+    "initial_hard_g_max_m2": 8.326672684688674e-17,
+    "rank": {
+      "rank": 30,
+      "sigma_min": 0.14211895539021277,
+      "sigma_max": 1.04593345214823,
+      "gram_condition": 132.23351012496948
+    },
+    "hard_jacobian_FD_max_error_m": 8.044409582907974e-11,
+    "force_FD_max_error_N": 7.993605777301127e-8,
+    "initial_energy_J": {
+      "K": 0,
+      "U_shear": 0,
+      "U_bend": 9.255502249137823,
+      "E": 9.255502249137823
+    }
+  },
+  "DG_preflight": {
+    "zero_displacement": {
+      "total_energy_defect_J": 0,
+      "shear_local_energy_defect_J": 0,
+      "shear_pair_torque_N_m": 0,
+      "assembled_net_force_N": 2.756885721098862e-14,
+      "assembled_net_torque_N_m": 6.089412400206212e-14,
+      "hinge": {
+        "local_energy_defect_J": 0,
+        "net_force_N": 1.4210854715202004e-14,
+        "net_torque_N_m": 1.7495085916501026e-14,
+        "max_correction_N": 0,
+        "min_projected_displacement_m": 0,
+        "near_rigid_count": 28
+      }
+    },
+    "nonrigid": {
+      "total_energy_defect_J": -1.3820056210533949e-12,
+      "shear_local_energy_defect_J": 1.2594369991347776e-12,
+      "shear_pair_torque_N_m": 2.273737296533342e-13,
+      "assembled_net_force_N": 6.366462912410498e-12,
+      "assembled_net_torque_N_m": 1.8646027759651505e-12,
+      "hinge": {
+        "local_energy_defect_J": 2.7755575615628914e-17,
+        "net_force_N": 7.105430745731983e-15,
+        "net_torque_N_m": 2.8916994303251375e-14,
+        "max_correction_N": 0.0005663520244203017,
+        "min_projected_displacement_m": 0,
+        "near_rigid_count": 14
+      }
+    },
+    "rigid_rotation": {
+      "total_energy_defect_J": 8.851066340189833e-16,
+      "shear_local_energy_defect_J": 9.963477578963293e-26,
+      "shear_pair_torque_N_m": 0,
+      "assembled_net_force_N": 1.7611292100861623e-14,
+      "assembled_net_torque_N_m": 6.285099274313453e-14,
+      "hinge": {
+        "local_energy_defect_J": 5.329070518200751e-15,
+        "net_force_N": 7.32410687763558e-15,
+        "net_torque_N_m": 2.929642751054232e-14,
+        "max_correction_N": 0,
+        "min_projected_displacement_m": 3.0877860199287498e-18,
+        "near_rigid_count": 28
+      }
+    },
+    "transformed": {
+      "total_energy_defect_J": -7.638334409421077e-14,
+      "shear_local_energy_defect_J": 7.274181257344026e-13,
+      "shear_pair_torque_N_m": 1.1368683772161603e-13,
+      "assembled_net_force_N": 2.9773347372374514e-12,
+      "assembled_net_torque_N_m": 2.6464675852253276e-12,
+      "hinge": {
+        "local_energy_defect_J": 1.3877787807814457e-17,
+        "net_force_N": 7.160723346098895e-15,
+        "net_torque_N_m": 1.2560739669470201e-14,
+        "max_correction_N": 0.0005663520244206206,
+        "min_projected_displacement_m": 0,
+        "near_rigid_count": 14
+      }
+    },
+    "rigid_covariance_error_N": 9.630369390833948e-9,
+    "squared_length_direction_error_m2": 2.0491421059976034e-17,
+    "secondary_b_direction_error_m2_s": 3.469446951953614e-18
+  },
+  "records": [
+    {
+      "tick": 0,
+      "time_s": 0,
+      "energy_J": {
+        "K": 0,
+        "U_shear": 0,
+        "U_bend": 9.255502249137823,
+        "E": 9.255502249137823
+      },
+      "energy_ratio": 1,
+      "energy_error_J": 0,
+      "angular_momentum_pin_axis_y_kg_m2_s": 0,
+      "axial_error": 0,
+      "hard_g_max_m2": 8.326672684688674e-17,
+      "secondary_b_max_m2_s": 0,
+      "metric": {
+        "material_chord_edge_min_bound": 0.9999999999999998,
+        "material_chord_edge_max_bound": 1,
+        "material_chord_face_min_bound": 0.9999999999999997,
+        "material_chord_face_max_bound": 1,
+        "total_area_ratio": 0.9999999999999999,
+        "material_gate": true
+      },
+      "graph": {
+        "certified": true,
+        "reason": null
+      },
+      "pin_error_m": 0,
+      "crease_angles_deg": [
+        -15.000000000000002,
+        -15.000000000000002
+      ],
+      "max_true_speed_m_s": 0,
+      "previous_solve": null
+    }
+  ],
+  "failed_attempt": null,
+  "baseline_material_sha256": "7aac3365a8c378f4e6cfe689b407835518aaeb701dd25f3d99850d8f3aeea33b",
+  "baseline_states_sha256": "18a0925f70a14cdd40707881171015116f68d907ebc9d9e6b9617b728efb0265",
+  "rest_sha256": "35c9789294b085cce6a77b3a9224b85e3be385a368bd2ed7a7ddbc59ed50426c",
+  "mass_sha256": "6cd465107dadc5b4dd08264d7f1104af671c978b3e76c25f35d25ecc5494ac32",
+  "calibration": {
+    "anchor_angle_deg": 30,
+    "old_moment_N_m": 141.41365763985016,
+    "old_numeric_moment_N_m": 141.41365769155811,
+    "reference_crease_hinges": [
+      5,
+      19
+    ],
+    "old_alpha_m_N": 0.00010911111111111111,
+    "unweighted_k_N_m_rad": 135.04009580452274,
+    "metric_scalar_k_N_m_rad": 40.51202874135683,
+    "weights": [
+      6.033333333333332,
+      3.3333333333333326,
+      6.033333333333332,
+      3.3333333333333326,
+      6.033333333333332,
+      3.3333333333333326,
+      6.033333333333332,
+      3.3333333333333326,
+      6.033333333333332,
+      3.3333333333333326,
+      6.033333333333332,
+      6.033333333333332,
+      2.7,
+      3.3333333333333326,
+      2.7,
+      6.033333333333332,
+      3.3333333333333326,
+      6.033333333333332,
+      2.7,
+      3.3333333333333326,
+      2.7,
+      6.033333333333332,
+      3.3333333333333326,
+      6.033333333333332,
+      2.7,
+      3.3333333333333326,
+      2.7,
+      6.033333333333332
+    ],
+    "old_bend_pairs": 22
+  },
+  "exact_energy_bound_J": 1e-8,
+  "axial_bound": 1e-8,
+  "DG_bound_J": 1e-9,
+  "actual_npz_sha256": "82c2c011648c839dbd4566304a44ba5ab952a1c0e8b1639b3c43d8c7b1758220",
+  "raw_evidence_sha256": "a3d4d7a9ef3f5141ff8391cc2cd754f7e6af7147c36355f07820ece22a8a0485",
+  "source_sha256": "e5ff3deb6044dac07bbce8c37ee183d7172cde47168991af89e8b4b7def738dc"
+}
