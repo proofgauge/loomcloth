@@ -1,0 +1,47 @@
+{
+  "input": "loomcloth-heavy-tear-visual-20261225/actual-v15-native-guided-release/preview-poses.npz",
+  "input_sha": "1dbc9401ee807b90730b474ab6aabd34d08b740bd2ff8793ee826f8cea1fef3d",
+  "source_sha": "f2fe8369adb397a22e2acc0700a733ad9fd68efb74e4d675407c0c583c9797e1",
+  "frames": [
+    {
+      "index": 0,
+      "source_pose": "2ed8d3c7590b7536c17d0293728599c2439af0b8cf2563f998281d000e1566cc",
+      "cloth_vertices": 442,
+      "cloth_faces": 768,
+      "exposed_fibre_faces": 0,
+      "file": "frame_000.png",
+      "sha256": "585feb4f07c16eab0286abc468cfde7313694f3aa3e13c9cac5e142e83bb5415",
+      "seconds": 0.908774497002014
+    },
+    {
+      "index": 9,
+      "source_pose": "761fc2e6e594989443e8d4c742d4e742e30bfe33a348ea180db00313b4040465",
+      "cloth_vertices": 442,
+      "cloth_faces": 768,
+      "exposed_fibre_faces": 0,
+      "file": "frame_009.png",
+      "sha256": "0cdba7ecdf849101b533691e9ab1a583fac46a713d3c6b66ff623a294dfd1d54",
+      "seconds": 0.971582338999724
+    }
+  ],
+  "resolution": [
+    320,
+    360
+  ],
+  "samples": 6,
+  "cpu_threads": 4,
+  "denoise": false,
+  "wall_seconds": 2.148536789987702,
+  "material": "authored matte wool visual analog; supplied thin native midsurface failure witness scaled 7.5x for display; actual 6 pin locations; no closed shell",
+  "preview_support": true,
+  "actual_pin_ids": [
+    0,
+    4,
+    8,
+    225,
+    229,
+    233
+  ],
+  "camera": "42deg vertical FOV fixed view full; neutral background compositor and actual shadow-catcher floor, no historic architecture",
+  "scope": "actual small 2.4m x 1.2m coupon positions display-scaled 7.5x; not an 18m physical simulation; projected orientation failure at f9 before release; no new geometry motion"
+}

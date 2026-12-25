@@ -1,0 +1,23 @@
+[
+  {
+    "frame": 0,
+    "weight_max_error": 0.0,
+    "actual_target_max_error_m": 9.536743172944284e-08,
+    "active_pairs": 17,
+    "pull_started_rows": 0
+  },
+  {
+    "frame": 24,
+    "weight_max_error": 0.0,
+    "actual_target_max_error_m": 9.536743172944284e-08,
+    "active_pairs": 8,
+    "pull_started_rows": 13
+  },
+  {
+    "frame": 47,
+    "weight_max_error": 0.0,
+    "actual_target_max_error_m": 9.536743172944284e-08,
+    "active_pairs": 0,
+    "pull_started_rows": 17
+  }
+]
