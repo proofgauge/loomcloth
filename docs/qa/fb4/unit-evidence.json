@@ -1,0 +1,277 @@
+{
+  "passed": true,
+  "source": "Rudolf et al.2026 Table1\u20132 doi.org/10.35530/IT.077.02.202556",
+  "license": "CC BY4.0 university reference",
+  "rho_kg_m2": 0.33996,
+  "source_thickness_m": 0.00144,
+  "source_dc": 0.87,
+  "controls": [
+    {
+      "axis": 0,
+      "knots": [
+        0.0,
+        0.0013,
+        0.004,
+        0.016
+      ],
+      "resultants_N_m": [
+        0.0,
+        4.91,
+        19.62,
+        98.07
+      ],
+      "segment_slopes_N_m": [
+        3776.923076923077,
+        5448.148148148148,
+        6537.499999999999
+      ],
+      "kref_N_m": 3776.923076923077,
+      "midpoint_equivalent_C": [
+        0.00065,
+        0.0027980217407865974,
+        0.011994781621635003
+      ],
+      "alpha_per_J": 0.026476578411405292
+    },
+    {
+      "axis": 1,
+      "knots": [
+        0.0,
+        0.0003,
+        0.003,
+        0.0073
+      ],
+      "resultants_N_m": [
+        0.0,
+        4.91,
+        19.62,
+        98.07
+      ],
+      "segment_slopes_N_m": [
+        16366.666666666668,
+        5448.148148148148,
+        18244.186046511626
+      ],
+      "kref_N_m": 16366.666666666668,
+      "midpoint_equivalent_C": [
+        0.00015,
+        0.00122746696605224,
+        0.0038005553512081287
+      ],
+      "alpha_per_J": 0.006109979633401221
+    },
+    {
+      "axis": 0,
+      "subdivisions": 2,
+      "bending_energy_J": 2.2258000000000004e-06
+    },
+    {
+      "axis": 1,
+      "subdivisions": 2,
+      "bending_energy_J": 2.6832000000000004e-06
+    },
+    {
+      "axis": 0,
+      "subdivisions": 4,
+      "bending_energy_J": 2.2258000000000004e-06
+    },
+    {
+      "axis": 1,
+      "subdivisions": 4,
+      "bending_energy_J": 2.6832000000000004e-06
+    },
+    {
+      "axis": 0,
+      "subdivisions": 8,
+      "bending_energy_J": 2.2258000000000004e-06
+    },
+    {
+      "axis": 1,
+      "subdivisions": 8,
+      "bending_energy_J": 2.6832000000000004e-06
+    }
+  ],
+  "equilibria": [
+    {
+      "n": 2,
+      "axis": 0,
+      "load_N_m": 4.91,
+      "applied_force_N": 0.24550000000000002,
+      "strain": 0.0013000000000000789,
+      "source_strain": 0.0013,
+      "force_residual_N": 1.0769163338864018e-14,
+      "energy_J": 3.1915000000003885e-05
+    },
+    {
+      "n": 2,
+      "axis": 0,
+      "load_N_m": 19.62,
+      "applied_force_N": 0.9810000000000001,
+      "strain": 0.0040000000000000036,
+      "source_strain": 0.004,
+      "force_residual_N": 3.697042672001771e-14,
+      "energy_J": 0.0003630700000000444
+    },
+    {
+      "n": 2,
+      "axis": 0,
+      "load_N_m": 98.07,
+      "applied_force_N": 4.9035,
+      "strain": 0.016000000000000236,
+      "source_strain": 0.016,
+      "force_residual_N": 8.899558292445246e-18,
+      "energy_J": 0.007424470000000001
+    },
+    {
+      "n": 2,
+      "axis": 1,
+      "load_N_m": 4.91,
+      "applied_force_N": 0.24550000000000002,
+      "strain": 0.00029999999999996696,
+      "source_strain": 0.0003,
+      "force_residual_N": 1.9671764217576992e-14,
+      "energy_J": 7.3650000000065575e-06
+    },
+    {
+      "n": 2,
+      "axis": 1,
+      "load_N_m": 19.62,
+      "applied_force_N": 0.9810000000000001,
+      "strain": 0.0030000000000001137,
+      "source_strain": 0.003,
+      "force_residual_N": 3.3362201889985954e-14,
+      "energy_J": 0.0003385200000000115
+    },
+    {
+      "n": 2,
+      "axis": 1,
+      "load_N_m": 98.07,
+      "applied_force_N": 4.9035,
+      "strain": 0.007300000000000306,
+      "source_strain": 0.0073,
+      "force_residual_N": 3.1530333899354446e-14,
+      "energy_J": 0.002868854999999967
+    },
+    {
+      "n": 4,
+      "axis": 0,
+      "load_N_m": 4.91,
+      "applied_force_N": 0.24550000000000002,
+      "strain": 0.0013000000000000789,
+      "source_strain": 0.0013,
+      "force_residual_N": 1.8170650169698411e-13,
+      "energy_J": 3.191499999999776e-05
+    },
+    {
+      "n": 4,
+      "axis": 0,
+      "load_N_m": 19.62,
+      "applied_force_N": 0.9810000000000001,
+      "strain": 0.0040000000000000036,
+      "source_strain": 0.004,
+      "force_residual_N": 3.6363380122060416e-13,
+      "energy_J": 0.000363070000000039
+    },
+    {
+      "n": 4,
+      "axis": 0,
+      "load_N_m": 98.07,
+      "applied_force_N": 4.9035,
+      "strain": 0.016000000000000236,
+      "source_strain": 0.016,
+      "force_residual_N": 3.6362828312585757e-13,
+      "energy_J": 0.0074244699999998975
+    },
+    {
+      "n": 4,
+      "axis": 1,
+      "load_N_m": 4.91,
+      "applied_force_N": 0.24550000000000002,
+      "strain": 0.000300000000000189,
+      "source_strain": 0.0003,
+      "force_residual_N": 6.505559979608222e-14,
+      "energy_J": 7.36500000000247e-06
+    },
+    {
+      "n": 4,
+      "axis": 1,
+      "load_N_m": 19.62,
+      "applied_force_N": 0.9810000000000001,
+      "strain": 0.0030000000000001137,
+      "source_strain": 0.003,
+      "force_residual_N": 2.813582700156303e-13,
+      "energy_J": 0.00033852000000001705
+    },
+    {
+      "n": 4,
+      "axis": 1,
+      "load_N_m": 98.07,
+      "applied_force_N": 4.9035,
+      "strain": 0.007300000000000084,
+      "source_strain": 0.0073,
+      "force_residual_N": 1.326716514427062e-13,
+      "energy_J": 0.0028688549999998413
+    },
+    {
+      "n": 8,
+      "axis": 0,
+      "load_N_m": 4.91,
+      "applied_force_N": 0.2455,
+      "strain": 0.0013000000000000789,
+      "source_strain": 0.0013,
+      "force_residual_N": 1.8179703574590914e-13,
+      "energy_J": 3.1915000000000984e-05
+    },
+    {
+      "n": 8,
+      "axis": 0,
+      "load_N_m": 19.62,
+      "applied_force_N": 0.9810000000000001,
+      "strain": 0.0040000000000000036,
+      "source_strain": 0.004,
+      "force_residual_N": 1.8181690061030193e-13,
+      "energy_J": 0.00036307000000003486
+    },
+    {
+      "n": 8,
+      "axis": 0,
+      "load_N_m": 98.07,
+      "applied_force_N": 4.9035,
+      "strain": 0.016000000000000236,
+      "source_strain": 0.016,
+      "force_residual_N": 3.6395878209613084e-13,
+      "energy_J": 0.0074244699999997795
+    },
+    {
+      "n": 8,
+      "axis": 1,
+      "load_N_m": 4.91,
+      "applied_force_N": 0.2455,
+      "strain": 0.00029999999999996696,
+      "source_strain": 0.0003,
+      "force_residual_N": 1.082363365600969e-13,
+      "energy_J": 7.3650000000000845e-06
+    },
+    {
+      "n": 8,
+      "axis": 1,
+      "load_N_m": 19.62,
+      "applied_force_N": 0.9810000000000001,
+      "strain": 0.0029999999999998916,
+      "source_strain": 0.003,
+      "force_residual_N": 1.486033518460772e-13,
+      "energy_J": 0.00033852000000000675
+    },
+    {
+      "n": 8,
+      "axis": 1,
+      "load_N_m": 98.07,
+      "applied_force_N": 4.9035,
+      "strain": 0.007300000000000084,
+      "source_strain": 0.0073,
+      "force_residual_N": 1.6816477358213084e-13,
+      "energy_J": 0.002868854999999804
+    }
+  ],
+  "scope": "modern FB4 low-load tangent interpolation/static units; no drape, old curtain uncalibrated"
+}
