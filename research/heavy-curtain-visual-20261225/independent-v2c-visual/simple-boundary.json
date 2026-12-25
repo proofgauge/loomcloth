@@ -1,0 +1,35 @@
+{
+  "sha": "8be98b17e7999ba00f867669cce06cf72c6fe2c932a3125034351d2f6a608d0e",
+  "frames": 144,
+  "vertices": 6202,
+  "faces": 12000,
+  "boundary_length_per_panel": [
+    200,
+    200
+  ],
+  "signed_projected_min_m2": 1.6354263215068203e-05,
+  "float64": {
+    "proper_boundary_crossings": 0,
+    "unexpected_boundary_touches": 0,
+    "far_side_containment_flags": 0,
+    "max_broad_pairs_per_frame": 584,
+    "suspect_examples": []
+  },
+  "float32": {
+    "proper_boundary_crossings": 0,
+    "unexpected_boundary_touches": 0,
+    "far_side_containment_flags": 0,
+    "max_broad_pairs_per_frame": 584,
+    "suspect_examples": []
+  },
+  "unreleased_seam_bit_equal": true,
+  "monotone_release": true,
+  "prefix": true,
+  "min_gap_m": 0.0,
+  "max_step_m": 0.06181765538713501,
+  "max_step_frame": 83,
+  "median_frame_max_step_m": 0.049724663375223965,
+  "p95_frame_max_step_m": 0.060208833513588,
+  "scope": "practical per-display projected boundary and area sanity; no general thick-shell, yarn or continuous collision proof",
+  "elapsed_s": 3.9971548569883453
+}

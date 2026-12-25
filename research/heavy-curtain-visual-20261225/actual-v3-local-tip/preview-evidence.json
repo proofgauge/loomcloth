@@ -1,0 +1,19 @@
+{
+  "scope": "selected actual authored display poses only; no full V3 sequence or solver run, no physical force/fracture claim",
+  "source_sha256": "8be98b17e7999ba00f867669cce06cf72c6fe2c932a3125034351d2f6a608d0e",
+  "preview_sha256": "384f66cb52c0225a9cb689875e45758e55125df56fc002fcf3537c28abc1e817",
+  "frames": [
+    {
+      "frame": 72,
+      "time_s": 3.0,
+      "changed": 5286,
+      "peak_depth_m": 0.20173201971370336,
+      "edge_ratio_min": 0.9029908286375546,
+      "edge_ratio_max": 1.4225884308378833,
+      "edge_ratio_p95": 2.4095156269482196e-05
+    }
+  ],
+  "unchanged_projected_partition": true,
+  "unchanged_seam": true,
+  "elapsed_s": 0.11793577800563071
+}
