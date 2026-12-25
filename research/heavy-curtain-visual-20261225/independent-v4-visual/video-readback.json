@@ -1,0 +1,15 @@
+{
+  "path": "loomcloth-heavy-tear-visual-20261225/render-visual/actual-v4-settle-stage-v3-preview-48/curtain-v4-settle-2s-preview.mp4",
+  "sha256": "365aefa29b1fdc1158b91a3b9484323dc9ed3a7f5625342be8e9c32170c570f8",
+  "bytes": 76560,
+  "decoded_frames": 48,
+  "fps": 24,
+  "duration_s": 2.0,
+  "pts_max_error_s": 3.33333333379926e-07,
+  "exact_adjacent_decoded_repeats": [],
+  "source_frame_range": [
+    96,
+    143
+  ],
+  "scope": "full chronological 48-pose excerpt and exact V3 corresponding decoded tail; independent visual review only"
+}
