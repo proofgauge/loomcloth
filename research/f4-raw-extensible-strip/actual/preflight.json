@@ -1,0 +1,29 @@
+{
+  "basis_rank_and_tube_controls": true,
+  "branch": {
+    "F_ell_lower": 0.999995381747974,
+    "beta": 1.1277885789473683,
+    "gamma": 3.0137203584741065e-07,
+    "lower_F_at_upper": 0.000999660116059847,
+    "upper_F_at_lower": -0.0009981222381352881
+  },
+  "material": {
+    "FD_Hess_abs": [
+      0.0009785173460841179,
+      0.001081944676116109
+    ],
+    "FD_force_abs": [
+      1.2606303556594867e-08,
+      4.5018930805440505e-09
+    ],
+    "synthetic_coupled_ell": 0.9999999468379758,
+    "synthetic_radial": 4.907383635739671e-13
+  },
+  "passed": true,
+  "plan_sha256": "2ec0a8ad4ed374572648e5442f1fb522ed3d2e2504e8b355a2adb29e0c0d6c79",
+  "report": {
+    "full_report_shape_roundtrip": true,
+    "negative_report_controls": 11
+  },
+  "source_sha256": "fa60a5bc296560357009cd732d65efaae649752b9da59603efd51a7a6a418ede"
+}

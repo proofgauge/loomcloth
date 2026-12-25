@@ -1,0 +1,23 @@
+{
+  "arrays": {
+    "states": {
+      "dtype": "<f8",
+      "sha256": "799413ef31b0df86a096ff25e0a125b1396675d1d116f3baf1508b0651699492",
+      "shape": [
+        4,
+        66
+      ]
+    },
+    "times": {
+      "dtype": "<f8",
+      "sha256": "55cd265b6ce4d9b9e6ccc5c7b95d00869affbcd463c43e7b56c2760331b8674b",
+      "shape": [
+        66
+      ]
+    }
+  },
+  "plan_sha256": "2ec0a8ad4ed374572648e5442f1fb522ed3d2e2504e8b355a2adb29e0c0d6c79",
+  "raw_sha256": "1a7a8cc4d37b786a9728ec33cda798928bc0ebd3a24116e2bd7f3ae9399a16f9",
+  "source_sha256": "fa60a5bc296560357009cd732d65efaae649752b9da59603efd51a7a6a418ede",
+  "state": "RAW_PRESERVED_BEFORE_SUMMARY"
+}

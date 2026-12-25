@@ -1,0 +1,11 @@
+{
+  "RSS_KiB": 79492,
+  "cpu_s": 0.761508617,
+  "error": "actual raw moment derivative residual",
+  "old_HOLD_unchanged": true,
+  "plan_sha256": "2ec0a8ad4ed374572648e5442f1fb522ed3d2e2504e8b355a2adb29e0c0d6c79",
+  "source_sha256": "fa60a5bc296560357009cd732d65efaae649752b9da59603efd51a7a6a418ede",
+  "stage": "ROOT_READBACK",
+  "status": "HOLD",
+  "wall_s": 0.7830068390030647
+}

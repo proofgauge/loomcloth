@@ -1,0 +1,38 @@
+{
+  "arrays": {
+    "rms_residuals": {
+      "dtype": "<f8",
+      "sha256": "115187e144b17c8d9d3816846776e6f3c3e31dfafe953b4f181a409b5d92cd88",
+      "shape": [
+        326
+      ]
+    },
+    "x": {
+      "dtype": "<f8",
+      "sha256": "a4877b983d435fc0304b70b60e96025faa03d3fe8be1a546342c3587a3ce8b7d",
+      "shape": [
+        327
+      ]
+    },
+    "y": {
+      "dtype": "<f8",
+      "sha256": "98fd796e89a6179912d25da2d6ac26ea5725837ce42b3688167c891c1d502e62",
+      "shape": [
+        2,
+        327
+      ]
+    },
+    "yp": {
+      "dtype": "<f8",
+      "sha256": "23904771443db3566433cd7844f9d8f48bb830199edd87a9d5a9bab14aba2413",
+      "shape": [
+        2,
+        327
+      ]
+    }
+  },
+  "plan_sha256": "2ec0a8ad4ed374572648e5442f1fb522ed3d2e2504e8b355a2adb29e0c0d6c79",
+  "raw_sha256": "f4f95950a43a2065f8fb7c7b0fe72726d9b1375c459859711d71f7a1b7b33f51",
+  "source_sha256": "fa60a5bc296560357009cd732d65efaae649752b9da59603efd51a7a6a418ede",
+  "state": "RAW_PRESERVED_BEFORE_SUMMARY"
+}
