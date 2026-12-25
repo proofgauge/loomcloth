@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "research_only": true,
+  "repository": "proofgauge/loomcloth",
+  "material": {
+    "id": "F4-secants-raw-surrogate",
+    "source": "https://www.mdpi.com/1996-1944/14/21/6259",
+    "source_tables": [
+      1,
+      2,
+      3
+    ],
+    "read_date": "2026-12-25",
+    "areal_mass_kg_m2": 0.1618,
+    "thickness_m": 0.000439,
+    "warp_secant_N_m": 7004.999999999999,
+    "weft_secant_N_m": 2001.428571428571,
+    "effective_shear_N_m_per_rad": 33,
+    "warp_bend_N_m": 7.6e-06,
+    "weft_bend_N_m": 3.9e-06,
+    "mixed_bend_N_m": 2.72213151776324e-06,
+    "mixed_bend_origin": "authored",
+    "reference_gravity_m_s2": 9.81,
+    "raw_law_source_sha256": "fa60a5bc296560357009cd732d65efaae649752b9da59603efd51a7a6a418ede",
+    "limitation": "Modern wool FAST secants and effective shear; near-zero compression/tangent, Poisson/history, actual damping and historical textile are not identified."
+  },
+  "accepted_cases": [
+    {
+      "id": "static-raw-f4-strip",
+      "status": "SCOPED_NUMERICAL_STATIC_PASS",
+      "fixture": {
+        "length_m": 0.06,
+        "width_m": 0.005,
+        "gravity_fraction": 0.025,
+        "warp_along_length": true,
+        "support": "horizontal root position and tangent-plane clamp; free tip and sides",
+        "shape": "symmetric width-invariant extensible C1 chart",
+        "mass_kg": 4.854e-05,
+        "weight_N": 1.1904435e-05
+      },
+      "finite_modal_spaces_n_p": [
+        [
+          8,
+          2
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "quadrature_orders": [
+        8,
+        16,
+        32
+      ],
+      "evidence": {
+        "complete_comparators_passed": 9,
+        "complete_comparators_total": 9,
+        "max_complete_difference_N": 2.297598548356524e-19,
+        "original_comparator_status": "HOLD",
+        "max_free_force_relative_l2": 8.726217630851419e-11,
+        "geometry_and_finite_modal_reaction_verified": true,
+        "scope": "existing chart and affine paths; finite-dimensional weak/stability/reaction checks, no dynamics or general shell"
+      },
+      "public_files": [
+        {
+          "commit": "e7852a2528aac65b5fa1b3dfa7250a2e762efe7f",
+          "path": "research/boundary-complete-comparator-20261225/PLAN.md",
+          "sha256": "8f83a5cc203234eb4bacda574eec53ff24ab692d58d6a48fd9d2eb1ee9ddcfc8"
+        },
+        {
+          "commit": "e7852a2528aac65b5fa1b3dfa7250a2e762efe7f",
+          "path": "research/boundary-complete-comparator-20261225/compare.py",
+          "sha256": "5584fccf044bdc85557587e2516482720fab7bd27f6cbebef786f0fe110c9b40"
+        },
+        {
+          "commit": "e7852a2528aac65b5fa1b3dfa7250a2e762efe7f",
+          "path": "research/boundary-complete-comparator-20261225/evidence.json",
+          "sha256": "5e2ace16dcbdabd2ad84cf0eb468708ff1bbf301334f848c93d35ab5e828b665"
+        },
+        {
+          "commit": "e7852a2528aac65b5fa1b3dfa7250a2e762efe7f",
+          "path": "research/frozen-geometry-modal-20261225/audit.py",
+          "sha256": "7f352661d188e2313127bf0851e98a1e4b5e41db31d45577b57613d24c95c329"
+        },
+        {
+          "commit": "e7852a2528aac65b5fa1b3dfa7250a2e762efe7f",
+          "path": "research/frozen-geometry-modal-20261225/RESULT.md",
+          "sha256": "119081b54e6110d072770cd5ff1e9490c92fa182135a2f69a7d0921e2b560b63"
+        }
+      ],
+      "private_raw_sha256": {
+        "geometry_arrays": "3fb663e23964c2d085eaedcea5eb0d1d552c14b382ac7e748d2d8f78b9eb5ead",
+        "geometry_receipt": "b25761be716e38adc2ae7ea4853536836e8f64db0076170255d9676926c02816",
+        "full_weak_arrays": "dd0ba1ed9c7274f1a019c805ca87af0059355c9e9550504bb3fac9d9d14ccf86",
+        "full_weak_receipt": "6da11d8bc74768f8c6a91f8821a275e55c8cb81c12ae00e67ba51865f3dbe5a2",
+        "boundary_comparator_arrays": "48fdea4eb8daf436847b356f3b5d3c6ed67c691781908df544f3fb6de1d471e6",
+        "boundary_comparator_receipt": "e3d3e37e3bb7843dab247207c688f508c4bf19ae4e98894f437b21aacf99da16"
+      },
+      "timings": {
+        "threads": 1,
+        "geometry_modal_audit_wall_s": 11.56882,
+        "geometry_modal_audit_cpu_s": 11.43168,
+        "boundary_comparator_wall_s": 0.12535023500095122,
+        "boundary_comparator_cpu_s": 0.116666873
+      }
+    },
+    {
+      "id": "vertical-linear-f4-coupon",
+      "status": "SCOPED_NUMERICAL_LINEAR_PASS",
+      "fixture": {
+        "length_m": 0.6,
+        "width_m": 0.05,
+        "gravity_fraction": 1.0,
+        "warp_along_length": true,
+        "support": "top translations and x slope constrained; other slopes/sides free",
+        "shape": "flat vertical prestressed chart; linearized near-flat mode",
+        "mass_kg": 0.004854,
+        "weight_N": 0.04761774
+      },
+      "release_amplitudes_m": [
+        -6e-05,
+        0,
+        3e-05,
+        6e-05
+      ],
+      "internal_rates_Hz": [
+        96,
+        192,
+        384
+      ],
+      "duration_s": 6,
+      "display_fps": 24,
+      "display_samples": 144,
+      "terminal_sample_s": 6,
+      "native_video_rendered": false,
+      "evidence": {
+        "traces": 12,
+        "independently_verified_steps": 16128,
+        "manifest_files": 37,
+        "array_descriptors_checked": 173,
+        "finest_probe_error_m": 2.151521888674733e-08,
+        "max_relative_energy_drift": 8.80474518922869e-15,
+        "scope": "stored linearized trajectories, analytic chart/affine paths and finite modal spaces; not nonlinear or measured cloth motion"
+      },
+      "public_files": [
+        {
+          "commit": "14431422e90cbd5c00c2fadbcb9fc653c2f36e02",
+          "path": "research/loomcloth-vertical-gravity-mode-20261225/PLAN.md",
+          "sha256": "9ade66a3dfff82a044510b587b2631652e70689c054f3e1d8f36422052703d12"
+        },
+        {
+          "commit": "14431422e90cbd5c00c2fadbcb9fc653c2f36e02",
+          "path": "research/loomcloth-vertical-gravity-mode-20261225/vertical.py",
+          "sha256": "88a71a09df6631cb4b8efec046238b83212674e3787e307fa4a77d70c4b2252f"
+        },
+        {
+          "commit": "14431422e90cbd5c00c2fadbcb9fc653c2f36e02",
+          "path": "research/loomcloth-vertical-gravity-mode-20261225/RESULT.md",
+          "sha256": "2b0e7bd85fa92b8ab4e0e66f691f9ca8901dc1dc67ab619440caea01e6edb89d"
+        },
+        {
+          "commit": "14431422e90cbd5c00c2fadbcb9fc653c2f36e02",
+          "path": "research/loomcloth-vertical-gravity-mode-20261225/MANIFEST.sha256",
+          "sha256": "5ecbb676ac98350a38a0fea4326c27dd4ab6aab4d259824f7010f832042b6ef2"
+        },
+        {
+          "commit": "14431422e90cbd5c00c2fadbcb9fc653c2f36e02",
+          "path": "research/loomcloth-vertical-gravity-independent-20261225/readback.py",
+          "sha256": "b8fbbfac6d0add776d20e307bb81da853de45839b5c96907bf65581b510b6733"
+        },
+        {
+          "commit": "14431422e90cbd5c00c2fadbcb9fc653c2f36e02",
+          "path": "research/loomcloth-vertical-gravity-independent-20261225/EVIDENCE.md",
+          "sha256": "869d2da11ebb98681976c57bf722a6865779b6ddf31e15dc7eeba30b4388353b"
+        }
+      ],
+      "private_raw_sha256": {
+        "manifest": "5ecbb676ac98350a38a0fea4326c27dd4ab6aab4d259824f7010f832042b6ef2",
+        "static_arrays": "c934ee8dc1bf867796293d9dc71420db62040e7ed351699fea7c22b2de7252dd",
+        "modal_arrays": "83707de6ee7564d424d0fd48ed888ae72cfe5e60442871a0c5a39ae5e32c8b86"
+      },
+      "timings": {
+        "threads": 1,
+        "producer_wall_s": 6.066,
+        "producer_cpu_s": 5.914,
+        "independent_audit_wall_s": 1.7880814919917611
+      }
+    }
+  ],
+  "excluded_cases": [
+    {
+      "id": "vertical-exact-stiff-block-x1",
+      "status": "HOLD",
+      "accepted": false,
+      "reason": "mandatory order-ratio convergence failure; absolute error gates passed",
+      "duration_s": 0.5,
+      "release_amplitude_m": 6e-05,
+      "internal_rates_Hz": [
+        384,
+        768,
+        1536
+      ],
+      "normalized_fine_errors_x_z_vx_vz": [
+        1.0569607798631146e-05,
+        0.0003003708393123361,
+        0.00022503352318117115,
+        0.03526969559846498
+      ],
+      "temporal_ratios_x_z_vx_vz": [
+        1.7102779705615154,
+        0.7346146738126039,
+        2.1668656026030795,
+        0.41260970735530184
+      ],
+      "required_ratio_interval": [
+        2.5,
+        5.5
+      ],
+      "public_evidence": {
+        "commit": "6f958029e6a783df0ddbf9ba2ee607dfd4f9f0e0",
+        "path": "research/vertical-exact-stiff-independent-20261225/x1-quick-result.json",
+        "git_blob_sha": "ec00da4b4b2e26a5b4a3290b5b7d3a6bb9f17446"
+      },
+      "public_files": [
+        {
+          "commit": "6f958029e6a783df0ddbf9ba2ee607dfd4f9f0e0",
+          "path": "research/vertical-exact-stiff-block-20261225/exact.py",
+          "sha256": "72774a7744b73731953a821b24bd87e63c6f56b1c52815edde3e7fe5461567a4"
+        },
+        {
+          "commit": "6f958029e6a783df0ddbf9ba2ee607dfd4f9f0e0",
+          "path": "research/vertical-exact-stiff-block-20261225/MANIFEST.sha256",
+          "sha256": "8e3aed8b56ec52d32354804ab219ff5387b8dcef05e57f482d3d7e049eba082b"
+        }
+      ],
+      "private_raw_sha256": {
+        "manifest": "8e3aed8b56ec52d32354804ab219ff5387b8dcef05e57f482d3d7e049eba082b",
+        "failure": "e4031122542493ab208d4eb0586a4ba57b4734c96b56cdcac0e2b5786d90dc00",
+        "temporal": "38a85e9f7e560c39c8499050d67e9a1f76d6a1145eefaa68cf0a2cc5df50c687"
+      },
+      "timings": {
+        "threads": 1,
+        "producer_wall_s": 11.667157759002293,
+        "producer_cpu_s": 11.594972712999999
+      }
+    }
+  ],
+  "reproduction": {
+    "raw_arrays_distributed_here": false,
+    "requires_authorized_private_original_raw_and_receipts": true,
+    "unsupported_or_invalid_policy": "reject; no fallback",
+    "timing_scope": "fixture-specific measured; no production speed extrapolation"
+  },
+  "unproven": [
+    "arbitrary shell geometry or loading",
+    "nonlinear large-amplitude motion",
+    "actual cloth collision response or tearing",
+    "wind and damping calibration",
+    "historical heavy curtain",
+    "visual quality"
+  ]
+}
