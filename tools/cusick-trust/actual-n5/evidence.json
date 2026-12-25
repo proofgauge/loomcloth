@@ -1,0 +1,4733 @@
+{
+  "scope": "contact-free modern F4 numerical static surrogate, no actual held-out DC or historical cloth",
+  "N": 5,
+  "completed_stages": false,
+  "stop_reason": "accepted iteration cap",
+  "meta": {
+    "vertices": 91,
+    "faces": 150,
+    "edges": 240,
+    "boundary_edges": 30,
+    "area_m2": 0.07017019565099378,
+    "min_angle_deg": 46.59137699362183,
+    "max_area_error_relative": 0.007294800392793224
+  },
+  "stages": [
+    {
+      "lam": 0.25,
+      "passed": false,
+      "attempts": [
+        {
+          "iteration": 0,
+          "attempt": 0,
+          "radius_m": 0.09185586535436918,
+          "hessian": {
+            "asymmetry": 1.0808004359790033e-10,
+            "directional_relative_err": 4.704102636644805e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.01856414380718024,
+            "stationarity": 3.787128156273231e-13,
+            "comp": 2.576292485898002e-19,
+            "predicted_reduction_J": 0.00016768582002675428,
+            "step_norm_m": 0.0918558653543692,
+            "min_eigen": 0.0004094028685968201,
+            "max_eigen": 27376.84405225086
+          },
+          "max_step_m": 0.014622360531923749,
+          "rejected": "physical max step"
+        },
+        {
+          "iteration": 0,
+          "attempt": 1,
+          "radius_m": 0.022963966338592295,
+          "hessian": {
+            "asymmetry": 1.0808004359790033e-10,
+            "directional_relative_err": 4.704102636644805e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.08237423461407752,
+            "stationarity": 1.348056923812608e-13,
+            "comp": 0.0,
+            "predicted_reduction_J": 4.523877513896009e-05,
+            "step_norm_m": 0.022963966338592295,
+            "min_eigen": 0.0004094028685968201,
+            "max_eigen": 27376.84405225086
+          },
+          "max_step_m": 0.004094544677056627,
+          "actual_reduction_J": -0.0020579109537787127,
+          "model_ratio": -45.48997950226153,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 0,
+          "attempt": 2,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.0808004359790033e-10,
+            "directional_relative_err": 4.704102636644805e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.3504958677459286,
+            "stationarity": 3.78793648068499e-14,
+            "comp": 3.0400670500586228e-19,
+            "predicted_reduction_J": 1.1708342745309782e-05,
+            "step_norm_m": 0.005740991584648075,
+            "min_eigen": 0.0004094028685968201,
+            "max_eigen": 27376.84405225086
+          },
+          "max_step_m": 0.0010388067316619049,
+          "actual_reduction_J": 7.390011515988233e-08,
+          "model_ratio": 0.0063117485341369775,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 0,
+          "attempt": 3,
+          "radius_m": 0.0014352478961620185,
+          "hessian": {
+            "asymmetry": 1.0808004359790033e-10,
+            "directional_relative_err": 4.704102636644805e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 1.4306496953821002,
+            "stationarity": 9.74812349857775e-15,
+            "comp": 3.1022270155979963e-19,
+            "predicted_reduction_J": 2.957695254121398e-06,
+            "step_norm_m": 0.0014352478961620187,
+            "min_eigen": 0.0004094028685968201,
+            "max_eigen": 27376.84405225086
+          },
+          "max_step_m": 0.0002597350947996969,
+          "actual_reduction_J": 2.9072545967767937e-06,
+          "model_ratio": 0.9829459585891015,
+          "accepted": true
+        },
+        {
+          "iteration": 1,
+          "attempt": 0,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.1869413280504993e-10,
+            "directional_relative_err": 4.459875964845573e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.6270187650830139,
+            "stationarity": 3.4483584506868344e-14,
+            "comp": 2.7192604291687273e-19,
+            "predicted_reduction_J": 5.549998123461768e-06,
+            "step_norm_m": 0.0028704957923240365,
+            "min_eigen": 0.012259373278137071,
+            "max_eigen": 27376.80262880941
+          },
+          "max_step_m": 0.0005225730997408712,
+          "actual_reduction_J": 5.353448865547036e-06,
+          "model_ratio": 0.9645857073205394,
+          "accepted": true
+        },
+        {
+          "iteration": 2,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.0572641995582962e-10,
+            "directional_relative_err": 4.199309033527898e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.1975440878957745,
+            "stationarity": 2.1500269869729648e-14,
+            "comp": 1.7134218340661291e-19,
+            "predicted_reduction_J": 8.791172859460845e-06,
+            "step_norm_m": 0.005740991584648073,
+            "min_eigen": 0.03503613528394645,
+            "max_eigen": 27376.267802535647
+          },
+          "max_step_m": 0.0009286371618467603,
+          "actual_reduction_J": 8.674320839158486e-06,
+          "model_ratio": 0.9867080283631773,
+          "accepted": true
+        },
+        {
+          "iteration": 3,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.0700620891270268e-10,
+            "directional_relative_err": 4.245649211741309e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.05524772244661155,
+            "stationarity": 1.0795795493470562e-14,
+            "comp": 9.583952112238786e-20,
+            "predicted_reduction_J": 1.1974199855953738e-05,
+            "step_norm_m": 0.01148198316929615,
+            "min_eigen": 0.010158502583232427,
+            "max_eigen": 27375.14805303481
+          },
+          "max_step_m": 0.0029588150950775045,
+          "actual_reduction_J": -7.877818181577845e-05,
+          "model_ratio": -6.578993399430264,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 3,
+          "attempt": 1,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.0700620891270268e-10,
+            "directional_relative_err": 4.245649211741309e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.3610210741270266,
+            "stationarity": 5.56965474847548e-15,
+            "comp": 3.1313586630525807e-19,
+            "predicted_reduction_J": 5.239398194193478e-06,
+            "step_norm_m": 0.002870495792324038,
+            "min_eigen": 0.010158502583232427,
+            "max_eigen": 27375.14805303481
+          },
+          "max_step_m": 0.0005108104533954134,
+          "actual_reduction_J": 5.738966211602431e-06,
+          "model_ratio": 1.0953483585123565,
+          "accepted": true
+        },
+        {
+          "iteration": 4,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.1249789507390292e-10,
+            "directional_relative_err": 5.235301274620896e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.26449273162446046,
+            "stationarity": 1.3103558369721642e-14,
+            "comp": 3.4411631308063864e-18,
+            "predicted_reduction_J": 7.478339217500721e-06,
+            "step_norm_m": 0.005740991584648061,
+            "min_eigen": -0.25414896365631434,
+            "max_eigen": 27374.5882329198
+          },
+          "max_step_m": 0.001983182026045677,
+          "actual_reduction_J": -0.00022094429616548923,
+          "model_ratio": -29.544567281521275,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 4,
+          "attempt": 1,
+          "radius_m": 0.0014352478961620185,
+          "hessian": {
+            "asymmetry": 1.1249789507390292e-10,
+            "directional_relative_err": 5.235301274620896e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.9117918205960927,
+            "stationarity": 5.289627003533865e-15,
+            "comp": 0.0,
+            "predicted_reduction_J": 2.129862290035726e-06,
+            "step_norm_m": 0.0014352478961620185,
+            "min_eigen": -0.25414896365631434,
+            "max_eigen": 27374.5882329198
+          },
+          "max_step_m": 0.00023187434007279097,
+          "actual_reduction_J": 2.1826942536145653e-06,
+          "model_ratio": 1.0248053424984358,
+          "accepted": true
+        },
+        {
+          "iteration": 5,
+          "attempt": 0,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.0382072392383896e-10,
+            "directional_relative_err": 4.334957001267491e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.4624462777174723,
+            "stationarity": 1.26902126881347e-14,
+            "comp": 2.0055410358364736e-19,
+            "predicted_reduction_J": 3.7069069822971774e-06,
+            "step_norm_m": 0.0028704957923240374,
+            "min_eigen": -0.43157788141500425,
+            "max_eigen": 27374.094699089623
+          },
+          "max_step_m": 0.0006835221814255317,
+          "actual_reduction_J": 1.7236891926874747e-06,
+          "model_ratio": 0.4649939156604629,
+          "accepted": true
+        },
+        {
+          "iteration": 6,
+          "attempt": 0,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.0420780442519714e-10,
+            "directional_relative_err": 4.125624960083959e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.3618338350774282,
+            "stationarity": 8.230583825131766e-15,
+            "comp": 1.5692041202788376e-19,
+            "predicted_reduction_J": 5.562725229558731e-06,
+            "step_norm_m": 0.0028704957923240365,
+            "min_eigen": 0.02973676187857661,
+            "max_eigen": 27369.969391133254
+          },
+          "max_step_m": 0.0005561624245022721,
+          "actual_reduction_J": 5.843199814883421e-06,
+          "model_ratio": 1.050420355805879,
+          "accepted": true
+        },
+        {
+          "iteration": 7,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.0864710288020309e-10,
+            "directional_relative_err": 4.642978569095183e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.1584963825109464,
+            "stationarity": 1.1163651620704387e-14,
+            "comp": 1.3747369779956927e-19,
+            "predicted_reduction_J": 6.94300808983533e-06,
+            "step_norm_m": 0.005740991584648075,
+            "min_eigen": 0.005505313537367753,
+            "max_eigen": 27363.673950778706
+          },
+          "max_step_m": 0.0012778102087444875,
+          "actual_reduction_J": 4.449030474806134e-06,
+          "model_ratio": 0.6407929268179282,
+          "accepted": true
+        },
+        {
+          "iteration": 8,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.0781957273035099e-10,
+            "directional_relative_err": 4.9073438770711e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.03250113305012263,
+            "stationarity": 8.984991967954112e-15,
+            "comp": 0.0,
+            "predicted_reduction_J": 7.342206753362438e-06,
+            "step_norm_m": 0.005740991584648074,
+            "min_eigen": 0.05902880232204193,
+            "max_eigen": 27351.122472138355
+          },
+          "max_step_m": 0.001672102714016385,
+          "actual_reduction_J": 4.215575288267422e-06,
+          "model_ratio": 0.5741564395931587,
+          "accepted": true
+        },
+        {
+          "iteration": 9,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.0218635878289236e-10,
+            "directional_relative_err": 4.360481728415163e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.1905904283735028,
+            "stationarity": 1.0783103442085438e-14,
+            "comp": 1.6531084519799572e-19,
+            "predicted_reduction_J": 1.2575589018437819e-05,
+            "step_norm_m": 0.005740991584648075,
+            "min_eigen": 0.009158150676256353,
+            "max_eigen": 27345.990811636715
+          },
+          "max_step_m": 0.0014487292180286053,
+          "actual_reduction_J": -9.71285776646908e-05,
+          "model_ratio": -7.723580781964552,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 9,
+          "attempt": 1,
+          "radius_m": 0.0014352478961620185,
+          "hessian": {
+            "asymmetry": 1.0218635878289236e-10,
+            "directional_relative_err": 4.360481728415163e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.9221210865578543,
+            "stationarity": 3.267294406961963e-15,
+            "comp": 1.999531370681439e-19,
+            "predicted_reduction_J": 7.452703167036485e-06,
+            "step_norm_m": 0.0014352478961620182,
+            "min_eigen": 0.009158150676256353,
+            "max_eigen": 27345.990811636715
+          },
+          "max_step_m": 0.00035233557153422306,
+          "actual_reduction_J": 7.571191795964933e-06,
+          "model_ratio": 1.0158987452301236,
+          "accepted": true
+        },
+        {
+          "iteration": 10,
+          "attempt": 0,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.0957889152572419e-10,
+            "directional_relative_err": 4.686917993795408e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.47975633226986597,
+            "stationarity": 8.74812759410906e-15,
+            "comp": 2.0806114308426648e-19,
+            "predicted_reduction_J": 5.138692118083703e-06,
+            "step_norm_m": 0.0028704957923240374,
+            "min_eigen": -0.4106852370812031,
+            "max_eigen": 27339.25735963303
+          },
+          "max_step_m": 0.0007673285941324727,
+          "actual_reduction_J": 3.1828113678749568e-06,
+          "model_ratio": 0.6193816042557295,
+          "accepted": true
+        },
+        {
+          "iteration": 11,
+          "attempt": 0,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.1348284321580952e-10,
+            "directional_relative_err": 4.073156081208188e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.3195765079240848,
+            "stationarity": 8.238553216126185e-15,
+            "comp": 1.3859421766664951e-19,
+            "predicted_reduction_J": 6.341284298108795e-06,
+            "step_norm_m": 0.0028704957923240365,
+            "min_eigen": 0.03772350087086729,
+            "max_eigen": 27326.695211049315
+          },
+          "max_step_m": 0.0005863530050963204,
+          "actual_reduction_J": 6.9009401789887375e-06,
+          "model_ratio": 1.0882559201843154,
+          "accepted": true
+        },
+        {
+          "iteration": 12,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.0609827634097781e-10,
+            "directional_relative_err": 5.01763539271913e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.19600829132044859,
+            "stationarity": 1.1669826006337043e-14,
+            "comp": 1.700100922198416e-19,
+            "predicted_reduction_J": 8.199075548318195e-06,
+            "step_norm_m": 0.005740991584648073,
+            "min_eigen": -0.12661304180986974,
+            "max_eigen": 27317.591293282698
+          },
+          "max_step_m": 0.001538419966056276,
+          "actual_reduction_J": -8.864238783015654e-06,
+          "model_ratio": -1.081126613699016,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 12,
+          "attempt": 1,
+          "radius_m": 0.0014352478961620185,
+          "hessian": {
+            "asymmetry": 1.0609827634097781e-10,
+            "directional_relative_err": 5.01763539271913e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 1.0608795743395638,
+            "stationarity": 3.446923332009229e-15,
+            "comp": 6.901247635466714e-19,
+            "predicted_reduction_J": 2.630846848541017e-06,
+            "step_norm_m": 0.0014352478961620178,
+            "min_eigen": -0.12661304180986974,
+            "max_eigen": 27317.591293282698
+          },
+          "max_step_m": 0.00033488883813881045,
+          "actual_reduction_J": 2.5774345483061444e-06,
+          "model_ratio": 0.9796976778543787,
+          "accepted": true
+        },
+        {
+          "iteration": 13,
+          "attempt": 0,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.1372894445441378e-10,
+            "directional_relative_err": 5.165883052212971e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.463145445275774,
+            "stationarity": 9.42666725336718e-15,
+            "comp": 2.008573191779042e-19,
+            "predicted_reduction_J": 4.325590838890554e-06,
+            "step_norm_m": 0.0028704957923240374,
+            "min_eigen": -0.0354307518925197,
+            "max_eigen": 27308.48495235069
+          },
+          "max_step_m": 0.0005926955595276597,
+          "actual_reduction_J": 4.305284037219194e-06,
+          "model_ratio": 0.9953054270670296,
+          "accepted": true
+        },
+        {
+          "iteration": 14,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.295162250762399e-10,
+            "directional_relative_err": 4.608342121582807e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.1549016296440934,
+            "stationarity": 1.2596118748949679e-14,
+            "comp": 1.3435574670533687e-19,
+            "predicted_reduction_J": 7.022133054999671e-06,
+            "step_norm_m": 0.005740991584648075,
+            "min_eigen": 0.0006088910233349081,
+            "max_eigen": 27296.288711650388
+          },
+          "max_step_m": 0.001536698445695279,
+          "actual_reduction_J": 5.726964240581483e-06,
+          "model_ratio": 0.8155590610041142,
+          "accepted": true
+        },
+        {
+          "iteration": 15,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.0725874244621118e-10,
+            "directional_relative_err": 4.881121689513843e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.2888459761888627e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 6.269489550098673e-06,
+            "step_norm_m": 0.00548702236511737,
+            "min_eigen": 0.13953991200590057,
+            "max_eigen": 27271.98031168453
+          },
+          "max_step_m": 0.0010860697063243515,
+          "actual_reduction_J": 7.81721999088255e-06,
+          "model_ratio": 1.2468670580620902,
+          "accepted": true
+        },
+        {
+          "iteration": 16,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.1529352512803437e-10,
+            "directional_relative_err": 5.1011562869178e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.06002567265575174,
+            "stationarity": 1.907143149312449e-14,
+            "comp": 2.7802160919100845e-17,
+            "predicted_reduction_J": 9.41444732983235e-06,
+            "step_norm_m": 0.011481983169295685,
+            "min_eigen": -0.059900534608506466,
+            "max_eigen": 27251.711960576722
+          },
+          "max_step_m": 0.005750138864847993,
+          "actual_reduction_J": -0.008357958906515117,
+          "model_ratio": -887.7800909279666,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 16,
+          "attempt": 1,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.1529352512803437e-10,
+            "directional_relative_err": 5.1011562869178e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.2635634183077571,
+            "stationarity": 1.0026942964921049e-14,
+            "comp": 3.429072368603712e-19,
+            "predicted_reduction_J": 4.8600553123596595e-06,
+            "step_norm_m": 0.0028704957923240382,
+            "min_eigen": -0.059900534608506466,
+            "max_eigen": 27251.711960576722
+          },
+          "max_step_m": 0.0009115018804369394,
+          "actual_reduction_J": 4.563399155777445e-06,
+          "model_ratio": 0.9389603332645649,
+          "accepted": true
+        },
+        {
+          "iteration": 17,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.1693259052790945e-10,
+            "directional_relative_err": 3.948721936087087e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.1056504595710056,
+            "stationarity": 2.081275720557297e-14,
+            "comp": 9.163716623278099e-20,
+            "predicted_reduction_J": 6.395827879197605e-06,
+            "step_norm_m": 0.005740991584648075,
+            "min_eigen": 0.0038042794713760136,
+            "max_eigen": 27227.699859797987
+          },
+          "max_step_m": 0.0013836754954625954,
+          "actual_reduction_J": 4.739346292510099e-06,
+          "model_ratio": 0.741005915422583,
+          "accepted": true
+        },
+        {
+          "iteration": 18,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.150637633953362e-10,
+            "directional_relative_err": 4.8540291652484345e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.038895594066382176,
+            "stationarity": 1.0985260057469032e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 6.710433651733245e-06,
+            "step_norm_m": 0.005740991584648074,
+            "min_eigen": 0.012124886225365195,
+            "max_eigen": 27203.013380859957
+          },
+          "max_step_m": 0.0017603067121387873,
+          "actual_reduction_J": 7.131970814540936e-07,
+          "model_ratio": 0.10628181701340289,
+          "accepted": true
+        },
+        {
+          "iteration": 19,
+          "attempt": 0,
+          "radius_m": 0.0014352478961620185,
+          "hessian": {
+            "asymmetry": 1.2331892132041677e-10,
+            "directional_relative_err": 3.847852861041557e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.44791296115551477,
+            "stationarity": 4.245360723258958e-15,
+            "comp": 9.712564111384489e-20,
+            "predicted_reduction_J": 9.977273765992817e-06,
+            "step_norm_m": 0.0014352478961620182,
+            "min_eigen": 0.0635962069610159,
+            "max_eigen": 27162.667308129578
+          },
+          "max_step_m": 0.00031568074594478883,
+          "actual_reduction_J": 1.0244084034108616e-05,
+          "model_ratio": 1.026741800853978,
+          "accepted": true
+        },
+        {
+          "iteration": 20,
+          "attempt": 0,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.086435484425275e-10,
+            "directional_relative_err": 4.224706182082404e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.4033279891689471,
+            "stationarity": 6.922311701942712e-15,
+            "comp": 1.7491563283247297e-19,
+            "predicted_reduction_J": 3.337104286523967e-06,
+            "step_norm_m": 0.0028704957923240365,
+            "min_eigen": -0.11104374145289046,
+            "max_eigen": 27151.711194258485
+          },
+          "max_step_m": 0.0008449373008403439,
+          "actual_reduction_J": 2.4272788695388933e-06,
+          "model_ratio": 0.7273608077940003,
+          "accepted": true
+        },
+        {
+          "iteration": 21,
+          "attempt": 0,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.1610854710048569e-10,
+            "directional_relative_err": 4.93489643977033e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.2640286978794135,
+            "stationarity": 6.666785653066844e-15,
+            "comp": 1.1450419513575161e-19,
+            "predicted_reduction_J": 3.632451801240815e-06,
+            "step_norm_m": 0.0028704957923240374,
+            "min_eigen": 0.0038258624443240686,
+            "max_eigen": 27131.046741217724
+          },
+          "max_step_m": 0.0007754050419901545,
+          "actual_reduction_J": 3.946350687676495e-06,
+          "model_ratio": 1.0864151552756887,
+          "accepted": true
+        },
+        {
+          "iteration": 22,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.1606987765470453e-10,
+            "directional_relative_err": 5.186801248375161e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.1785780012542252,
+            "stationarity": 1.723078596325424e-14,
+            "comp": 1.5489172553436009e-19,
+            "predicted_reduction_J": 6.502527256224736e-06,
+            "step_norm_m": 0.005740991584648075,
+            "min_eigen": -0.04309148615719788,
+            "max_eigen": 27110.190675528094
+          },
+          "max_step_m": 0.00191510600657218,
+          "actual_reduction_J": -1.2175384458477503e-05,
+          "model_ratio": -1.8724080620842083,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 22,
+          "attempt": 1,
+          "radius_m": 0.0014352478961620185,
+          "hessian": {
+            "asymmetry": 1.1606987765470453e-10,
+            "directional_relative_err": 5.186801248375161e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.8061600894919043,
+            "stationarity": 3.605551149294691e-15,
+            "comp": 6.992324163185851e-19,
+            "predicted_reduction_J": 1.8582918282994351e-06,
+            "step_norm_m": 0.0014352478961620193,
+            "min_eigen": -0.04309148615719788,
+            "max_eigen": 27110.190675528094
+          },
+          "max_step_m": 0.00046380260079627463,
+          "actual_reduction_J": 1.8813389004460816e-06,
+          "model_ratio": 1.0124022889169875,
+          "accepted": true
+        },
+        {
+          "iteration": 23,
+          "attempt": 0,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.1640478876151786e-10,
+            "directional_relative_err": 4.171605371213507e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.38330968104368773,
+            "stationarity": 8.515130916881054e-15,
+            "comp": 1.662340755689168e-19,
+            "predicted_reduction_J": 3.4776725064397234e-06,
+            "step_norm_m": 0.0028704957923240374,
+            "min_eigen": -0.01903911522439427,
+            "max_eigen": 27100.735449024545
+          },
+          "max_step_m": 0.0007794713823242823,
+          "actual_reduction_J": 3.3423475331411637e-06,
+          "model_ratio": 0.9610874879540917,
+          "accepted": true
+        },
+        {
+          "iteration": 24,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.198964386696662e-10,
+            "directional_relative_err": 4.650020986248204e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.11056814890519427,
+            "stationarity": 1.1776324592426518e-14,
+            "comp": 1.918051636011398e-19,
+            "predicted_reduction_J": 5.864143718073216e-06,
+            "step_norm_m": 0.005740991584648072,
+            "min_eigen": 0.039506938318790326,
+            "max_eigen": 27080.847980283794
+          },
+          "max_step_m": 0.0015777431610832897,
+          "actual_reduction_J": 5.183792271130477e-06,
+          "model_ratio": 0.8839811096638194,
+          "accepted": true
+        },
+        {
+          "iteration": 25,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.1882925724022808e-10,
+            "directional_relative_err": 4.2193280674050215e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.0880581787944308e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 5.501856549146323e-06,
+            "step_norm_m": 0.0042480124366403235,
+            "min_eigen": 0.11520061475794997,
+            "max_eigen": 27033.296176595693
+          },
+          "max_step_m": 0.0010289413831109505,
+          "actual_reduction_J": 7.218394861226626e-06,
+          "model_ratio": 1.311992560465184,
+          "accepted": true
+        },
+        {
+          "iteration": 26,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.1466388039162514e-10,
+            "directional_relative_err": 4.559833200844319e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.772438037022433e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 6.348284466198983e-06,
+            "step_norm_m": 0.007904733648674883,
+            "min_eigen": 0.050710643646424906,
+            "max_eigen": 27002.558421104302
+          },
+          "max_step_m": 0.0023623213192303857,
+          "actual_reduction_J": 1.608476188704952e-06,
+          "model_ratio": 0.2533717884365731,
+          "accepted": true
+        },
+        {
+          "iteration": 27,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.1476530255489378e-10,
+            "directional_relative_err": 4.4976760527822965e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.4106927269895265e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 1.3489467508627452e-05,
+            "step_norm_m": 0.004573075831982136,
+            "min_eigen": 0.19266441283520608,
+            "max_eigen": 26923.223748610584
+          },
+          "max_step_m": 0.00143095962147734,
+          "actual_reduction_J": -1.8194036529278648e-05,
+          "model_ratio": -1.348758690262777,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 27,
+          "attempt": 1,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.1476530255489378e-10,
+            "directional_relative_err": 4.4976760527822965e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.1778133464101593,
+            "stationarity": 8.987261332070937e-15,
+            "comp": 7.711424658992492e-20,
+            "predicted_reduction_J": 1.3076277444345686e-05,
+            "step_norm_m": 0.0028704957923240374,
+            "min_eigen": 0.19266441283520608,
+            "max_eigen": 26923.223748610584
+          },
+          "max_step_m": 0.0008408725528569268,
+          "actual_reduction_J": 1.1556376789578104e-05,
+          "model_ratio": 0.8837665642047996,
+          "accepted": true
+        },
+        {
+          "iteration": 28,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.2307353316855703e-10,
+            "directional_relative_err": 3.9749495712866755e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.14640042515034143,
+            "stationarity": 1.6059879905040615e-14,
+            "comp": 3.8094638160192397e-19,
+            "predicted_reduction_J": 1.0673603536721621e-05,
+            "step_norm_m": 0.0057409915846480765,
+            "min_eigen": -0.03488103118643628,
+            "max_eigen": 26909.988094080294
+          },
+          "max_step_m": 0.0016614444635465492,
+          "actual_reduction_J": 8.980339607866824e-06,
+          "model_ratio": 0.8413596754808002,
+          "accepted": true
+        },
+        {
+          "iteration": 29,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.1451825674653592e-10,
+            "directional_relative_err": 4.04177093773858e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 3.401110421490729e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 1.1871078497818079e-05,
+            "step_norm_m": 0.009506984188681391,
+            "min_eigen": 0.14980846851101545,
+            "max_eigen": 26850.32033248602
+          },
+          "max_step_m": 0.0031132454443416804,
+          "actual_reduction_J": -0.0008134411989144483,
+          "model_ratio": -68.52293993877304,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 29,
+          "attempt": 1,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.1451825674653592e-10,
+            "directional_relative_err": 4.04177093773858e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.420045244351672,
+            "stationarity": 1.2318493589268571e-14,
+            "comp": 3.643311731746299e-19,
+            "predicted_reduction_J": 8.114722230002177e-06,
+            "step_norm_m": 0.002870495792324038,
+            "min_eigen": 0.14980846851101545,
+            "max_eigen": 26850.32033248602
+          },
+          "max_step_m": 0.0006790927522304385,
+          "actual_reduction_J": 3.677179409180382e-07,
+          "model_ratio": 0.045314914114803845,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 29,
+          "attempt": 2,
+          "radius_m": 0.0007176239480810092,
+          "hessian": {
+            "asymmetry": 1.1451825674653592e-10,
+            "directional_relative_err": 4.04177093773858e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 2.7249590694205454,
+            "stationarity": 3.625978865340008e-15,
+            "comp": 0.0,
+            "predicted_reduction_J": 4.822542355798888e-06,
+            "step_norm_m": 0.0007176239480810092,
+            "min_eigen": 0.14980846851101545,
+            "max_eigen": 26850.32033248602
+          },
+          "max_step_m": 0.00018150162561266807,
+          "actual_reduction_J": 4.871155762190297e-06,
+          "model_ratio": 1.0100804519286293,
+          "accepted": true
+        },
+        {
+          "iteration": 30,
+          "attempt": 0,
+          "radius_m": 0.0014352478961620185,
+          "hessian": {
+            "asymmetry": 1.1019684219141114e-10,
+            "directional_relative_err": 4.081067770830781e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 1.1466045921719175,
+            "stationarity": 6.72013093932836e-15,
+            "comp": 0.0,
+            "predicted_reduction_J": 2.6633596697219367e-06,
+            "step_norm_m": 0.0014352478961620185,
+            "min_eigen": 0.007176215892144701,
+            "max_eigen": 26847.26971419679
+          },
+          "max_step_m": 0.0003879714522566474,
+          "actual_reduction_J": 2.6323381426059816e-06,
+          "model_ratio": 0.9883524829678022,
+          "accepted": true
+        },
+        {
+          "iteration": 31,
+          "attempt": 0,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.0707659301053173e-10,
+            "directional_relative_err": 4.51555397131452e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.47661123307362113,
+            "stationarity": 9.979426896054603e-15,
+            "comp": 2.0669717373176605e-19,
+            "predicted_reduction_J": 4.35101853630869e-06,
+            "step_norm_m": 0.0028704957923240365,
+            "min_eigen": 0.014364753928733954,
+            "max_eigen": 26839.414331476448
+          },
+          "max_step_m": 0.0006832652362366762,
+          "actual_reduction_J": 4.340888967870889e-06,
+          "model_ratio": 0.9976719086914315,
+          "accepted": true
+        },
+        {
+          "iteration": 32,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.1362873640793285e-10,
+            "directional_relative_err": 4.434435408728064e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.17036645837645145,
+            "stationarity": 1.7738475810748045e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 7.27533822308635e-06,
+            "step_norm_m": 0.005740991584648074,
+            "min_eigen": 0.039359679960118875,
+            "max_eigen": 26817.75361958378
+          },
+          "max_step_m": 0.0013123738824909778,
+          "actual_reduction_J": 6.464573286631055e-06,
+          "model_ratio": 0.8885598288911782,
+          "accepted": true
+        },
+        {
+          "iteration": 33,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.274487384807152e-10,
+            "directional_relative_err": 4.564024361857268e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.5832478431319285e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 6.194281508833382e-06,
+            "step_norm_m": 0.00584134529547183,
+            "min_eigen": 0.1683431616582333,
+            "max_eigen": 26761.730658956472
+          },
+          "max_step_m": 0.001455845060595056,
+          "actual_reduction_J": 8.140081282672311e-06,
+          "model_ratio": 1.3141284055405156,
+          "accepted": true
+        },
+        {
+          "iteration": 34,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.2853805665196695e-10,
+            "directional_relative_err": 4.3356036157053186e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 2.184488909894284e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 6.176948059404028e-06,
+            "step_norm_m": 0.005706644717095574,
+            "min_eigen": 0.19104358458301582,
+            "max_eigen": 26701.55848609057
+          },
+          "max_step_m": 0.0012160755449858382,
+          "actual_reduction_J": 7.520371609906484e-06,
+          "model_ratio": 1.2174898570592925,
+          "accepted": true
+        },
+        {
+          "iteration": 35,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.2974962366734508e-10,
+            "directional_relative_err": 4.492974102656581e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.597637360138091e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 6.626661690031797e-06,
+            "step_norm_m": 0.00591992532606444,
+            "min_eigen": 0.1196841928314306,
+            "max_eigen": 26643.558677760797
+          },
+          "max_step_m": 0.001624933033130659,
+          "actual_reduction_J": 7.882450613859367e-06,
+          "model_ratio": 1.189505513117804,
+          "accepted": true
+        },
+        {
+          "iteration": 36,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.2431881704263803e-10,
+            "directional_relative_err": 4.304851936751629e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 2.0599105044834924e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 7.2909724482791475e-06,
+            "step_norm_m": 0.006668727557775843,
+            "min_eigen": 0.18085099567265905,
+            "max_eigen": 26569.869644502018
+          },
+          "max_step_m": 0.001797034986819444,
+          "actual_reduction_J": -3.4337294899271296e-06,
+          "model_ratio": -0.4709563112856881,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 36,
+          "attempt": 1,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.2431881704263803e-10,
+            "directional_relative_err": 4.304851936751629e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.27021173837524504,
+            "stationarity": 9.105811030750983e-15,
+            "comp": 3.515569845330305e-19,
+            "predicted_reduction_J": 5.839032185856629e-06,
+            "step_norm_m": 0.0028704957923240356,
+            "min_eigen": 0.18085099567265905,
+            "max_eigen": 26569.869644502018
+          },
+          "max_step_m": 0.0006923685126568655,
+          "actual_reduction_J": 6.430562182356119e-06,
+          "model_ratio": 1.1013061715830752,
+          "accepted": true
+        },
+        {
+          "iteration": 37,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.1976387142432584e-10,
+            "directional_relative_err": 5.135602831444471e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.15977135823390864,
+            "stationarity": 1.952615736682013e-14,
+            "comp": 1.3857956295853083e-19,
+            "predicted_reduction_J": 6.948612391909718e-06,
+            "step_norm_m": 0.005740991584648073,
+            "min_eigen": 0.01223495941775948,
+            "max_eigen": 26543.90935042161
+          },
+          "max_step_m": 0.0013834230794599715,
+          "actual_reduction_J": 5.993699140164146e-06,
+          "model_ratio": 0.8625749721113558,
+          "accepted": true
+        },
+        {
+          "iteration": 38,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.1806312896914453e-10,
+            "directional_relative_err": 4.947281817109754e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.956282332163328e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 6.085813198010959e-06,
+            "step_norm_m": 0.005718807487152997,
+            "min_eigen": 0.20602222106229479,
+            "max_eigen": 26472.462873782948
+          },
+          "max_step_m": 0.0012559777771559732,
+          "actual_reduction_J": 6.011303168512369e-06,
+          "model_ratio": 0.987756766914413,
+          "accepted": true
+        },
+        {
+          "iteration": 39,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.0733036829042987e-10,
+            "directional_relative_err": 4.9815366979760875e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 2.095615349093528e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 7.860432593611046e-06,
+            "step_norm_m": 0.006108727292018638,
+            "min_eigen": 0.15938210701491634,
+            "max_eigen": 26409.896806928056
+          },
+          "max_step_m": 0.0015055035986003907,
+          "actual_reduction_J": 8.931786558446467e-06,
+          "model_ratio": 1.136297074248333,
+          "accepted": true
+        },
+        {
+          "iteration": 40,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.2399343616568063e-10,
+            "directional_relative_err": 4.076928782920705e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.6512784561733352e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 6.346439972738266e-06,
+            "step_norm_m": 0.005276282034268644,
+            "min_eigen": 0.1963499227240846,
+            "max_eigen": 26328.7183396077
+          },
+          "max_step_m": 0.0014036493456462832,
+          "actual_reduction_J": 4.0135648572899875e-06,
+          "model_ratio": 0.6324120096511802,
+          "accepted": true
+        },
+        {
+          "iteration": 41,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.1546325654894187e-10,
+            "directional_relative_err": 4.528350344413121e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 3.320065054355833e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 1.0391317206119614e-05,
+            "step_norm_m": 0.007516709261096678,
+            "min_eigen": 0.11090267167242045,
+            "max_eigen": 26271.18956711023
+          },
+          "max_step_m": 0.0020088237959321555,
+          "actual_reduction_J": 8.681378254444714e-06,
+          "model_ratio": 0.8354454091086845,
+          "accepted": true
+        },
+        {
+          "iteration": 42,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.0904802904460613e-10,
+            "directional_relative_err": 4.040899455257522e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.7900538198707545e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 8.76712406121803e-06,
+            "step_norm_m": 0.003944928086346929,
+            "min_eigen": 0.17980998620080618,
+            "max_eigen": 26159.512198167802
+          },
+          "max_step_m": 0.0012671317442542063,
+          "actual_reduction_J": 7.768403275395808e-06,
+          "model_ratio": 0.8860834204183181,
+          "accepted": true
+        },
+        {
+          "iteration": 43,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.241037736411763e-10,
+            "directional_relative_err": 4.771212683841266e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.030221891104250404,
+            "stationarity": 4.0185444918967043e-14,
+            "comp": 1.5727987196087342e-19,
+            "predicted_reduction_J": 1.2101586935025308e-05,
+            "step_norm_m": 0.011481983169296143,
+            "min_eigen": 0.021996261863430816,
+            "max_eigen": 26124.24211207378
+          },
+          "max_step_m": 0.0032802539129809095,
+          "actual_reduction_J": -2.361889849669674e-05,
+          "model_ratio": -1.951719111180136,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 43,
+          "attempt": 1,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.241037736411763e-10,
+            "directional_relative_err": 4.771212683841266e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.34034048409992523,
+            "stationarity": 1.305540371725013e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 6.688347171120171e-06,
+            "step_norm_m": 0.002870495792324037,
+            "min_eigen": 0.021996261863430816,
+            "max_eigen": 26124.24211207378
+          },
+          "max_step_m": 0.0006624044512969911,
+          "actual_reduction_J": 6.990887875125675e-06,
+          "model_ratio": 1.0452340012061356,
+          "accepted": true
+        },
+        {
+          "iteration": 44,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.2194719593524314e-10,
+            "directional_relative_err": 3.872378017882986e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.14264691174908758,
+            "stationarity": 2.7032318172462562e-14,
+            "comp": 1.2372647329336703e-19,
+            "predicted_reduction_J": 6.311378814316212e-06,
+            "step_norm_m": 0.005740991584648075,
+            "min_eigen": 0.044513834217196874,
+            "max_eigen": 26082.00058619745
+          },
+          "max_step_m": 0.0012791006937493046,
+          "actual_reduction_J": 5.089718172295428e-06,
+          "model_ratio": 0.8064352215319941,
+          "accepted": true
+        },
+        {
+          "iteration": 45,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.067370361829561e-10,
+            "directional_relative_err": 3.920143068752772e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.7198962721317208e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 5.5968782104055146e-06,
+            "step_norm_m": 0.005024224335583987,
+            "min_eigen": 0.20734203925723146,
+            "max_eigen": 26005.36787652444
+          },
+          "max_step_m": 0.0013001417185755744,
+          "actual_reduction_J": 7.367020132781495e-06,
+          "model_ratio": 1.3162730822130444,
+          "accepted": true
+        },
+        {
+          "iteration": 46,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.26454411052643e-10,
+            "directional_relative_err": 4.177549882653475e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 4.046408171108805e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 5.767968386988191e-06,
+            "step_norm_m": 0.007392657999162999,
+            "min_eigen": 0.11957532149994525,
+            "max_eigen": 25929.18264378688
+          },
+          "max_step_m": 0.0018956569180286478,
+          "actual_reduction_J": -7.121150058749621e-06,
+          "model_ratio": -1.2346028239013995,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 46,
+          "attempt": 1,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.26454411052643e-10,
+            "directional_relative_err": 4.177549882653475e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.2559004945322751,
+            "stationarity": 1.5788871311394054e-14,
+            "comp": 1.1097914884480304e-19,
+            "predicted_reduction_J": 4.153772599660856e-06,
+            "step_norm_m": 0.0028704957923240374,
+            "min_eigen": 0.11957532149994525,
+            "max_eigen": 25929.18264378688
+          },
+          "max_step_m": 0.000672195542142096,
+          "actual_reduction_J": 4.712910265482055e-06,
+          "model_ratio": 1.1346095994438528,
+          "accepted": true
+        },
+        {
+          "iteration": 47,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.1438074768179131e-10,
+            "directional_relative_err": 4.393546903813079e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.13592775011053954,
+            "stationarity": 2.845723576799913e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 6.050026840034773e-06,
+            "step_norm_m": 0.005740991584648074,
+            "min_eigen": 0.04322939757884033,
+            "max_eigen": 25892.409097363496
+          },
+          "max_step_m": 0.0013627973777517533,
+          "actual_reduction_J": 5.044953813959673e-06,
+          "model_ratio": 0.8338729640959208,
+          "accepted": true
+        },
+        {
+          "iteration": 48,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.3588401618614655e-10,
+            "directional_relative_err": 4.7830022493427624e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.91486893188038e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 5.144179432595873e-06,
+            "step_norm_m": 0.0047682753243292195,
+            "min_eigen": 0.22928441589140455,
+            "max_eigen": 25806.21347547198
+          },
+          "max_step_m": 0.0010917377454695996,
+          "actual_reduction_J": 6.58749346752499e-06,
+          "model_ratio": 1.2805722572163054,
+          "accepted": true
+        },
+        {
+          "iteration": 49,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.2685597625066053e-10,
+            "directional_relative_err": 3.637910042055701e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 3.221263498027599e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 5.70148742461396e-06,
+            "step_norm_m": 0.007218219347229057,
+            "min_eigen": 0.14936729312102034,
+            "max_eigen": 25739.27981138971
+          },
+          "max_step_m": 0.0017304340582312105,
+          "actual_reduction_J": 3.8234295986326215e-06,
+          "model_ratio": 0.6706021278107969,
+          "accepted": true
+        },
+        {
+          "iteration": 50,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.204402500244913e-10,
+            "directional_relative_err": 5.244416345873815e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.6997026894221684e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 7.956568288417197e-06,
+            "step_norm_m": 0.003282302053460373,
+            "min_eigen": 0.21280798886162158,
+            "max_eigen": 25629.327231228945
+          },
+          "max_step_m": 0.0010122960221413796,
+          "actual_reduction_J": 8.645892942137057e-06,
+          "model_ratio": 1.086635925028551,
+          "accepted": true
+        },
+        {
+          "iteration": 51,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.2978883633801508e-10,
+            "directional_relative_err": 4.100797216498731e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.03172426905997513,
+            "stationarity": 5.0174438065970593e-14,
+            "comp": 1.6509850288963058e-19,
+            "predicted_reduction_J": 9.934923205806929e-06,
+            "step_norm_m": 0.011481983169296153,
+            "min_eigen": 0.05848338063209545,
+            "max_eigen": 25586.206928796855
+          },
+          "max_step_m": 0.002717897290763548,
+          "actual_reduction_J": -3.219941969849358e-05,
+          "model_ratio": -3.2410335773580137,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 51,
+          "attempt": 1,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.2978883633801508e-10,
+            "directional_relative_err": 4.100797216498731e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.33724097429235184,
+            "stationarity": 1.5359872630534544e-14,
+            "comp": 1.462549587915584e-19,
+            "predicted_reduction_J": 4.280353739854309e-06,
+            "step_norm_m": 0.0028704957923240374,
+            "min_eigen": 0.05848338063209545,
+            "max_eigen": 25586.206928796855
+          },
+          "max_step_m": 0.0007014476081159965,
+          "actual_reduction_J": 4.386987650952228e-06,
+          "model_ratio": 1.0249124062119102,
+          "accepted": true
+        },
+        {
+          "iteration": 52,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.1820820730519051e-10,
+            "directional_relative_err": 4.766677503360594e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.12225881407734182,
+            "stationarity": 3.093731285798422e-14,
+            "comp": 3.1812785238757287e-19,
+            "predicted_reduction_J": 5.5941671499427315e-06,
+            "step_norm_m": 0.005740991584648071,
+            "min_eigen": 0.053611107121982665,
+            "max_eigen": 25544.919074276066
+          },
+          "max_step_m": 0.0013234920884767415,
+          "actual_reduction_J": 4.414538287370029e-06,
+          "model_ratio": 0.7891323532253093,
+          "accepted": true
+        },
+        {
+          "iteration": 53,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.2350540830363896e-10,
+            "directional_relative_err": 4.1675504024578475e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.979126238835608e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 4.972077554933293e-06,
+            "step_norm_m": 0.004461441667829951,
+            "min_eigen": 0.23126644844908614,
+            "max_eigen": 25457.79026131621
+          },
+          "max_step_m": 0.0010604091074800216,
+          "actual_reduction_J": 6.5868294274561276e-06,
+          "model_ratio": 1.3247640155815106,
+          "accepted": true
+        },
+        {
+          "iteration": 54,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.2176591351322428e-10,
+            "directional_relative_err": 4.467868005956482e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 3.512177142809999e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 5.131678535136732e-06,
+            "step_norm_m": 0.007795006826693249,
+            "min_eigen": 0.1013615981752226,
+            "max_eigen": 25389.184488103707
+          },
+          "max_step_m": 0.002109739051090998,
+          "actual_reduction_J": -1.1669878312288201e-05,
+          "model_ratio": -2.274085999811611,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 54,
+          "attempt": 1,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.2176591351322428e-10,
+            "directional_relative_err": 4.467868005956482e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.23590607298671168,
+            "stationarity": 1.1943805984784965e-14,
+            "comp": 1.0230795073388671e-19,
+            "predicted_reduction_J": 3.5074859873184488e-06,
+            "step_norm_m": 0.0028704957923240365,
+            "min_eigen": 0.1013615981752226,
+            "max_eigen": 25389.184488103707
+          },
+          "max_step_m": 0.0006400487984138633,
+          "actual_reduction_J": 3.9815025961235885e-06,
+          "model_ratio": 1.1351442630188626,
+          "accepted": true
+        },
+        {
+          "iteration": 55,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.1468732924280495e-10,
+            "directional_relative_err": 4.189495200873165e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.11977557235114683,
+            "stationarity": 2.4733295441121043e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 5.416578573735966e-06,
+            "step_norm_m": 0.005740991584648074,
+            "min_eigen": 0.0572839947057638,
+            "max_eigen": 25347.357656215358
+          },
+          "max_step_m": 0.0012889589300546054,
+          "actual_reduction_J": 4.1280917024808395e-06,
+          "model_ratio": 0.7621216320016528,
+          "accepted": true
+        },
+        {
+          "iteration": 56,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.2823894838746686e-10,
+            "directional_relative_err": 4.066261892603624e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 2.5459233788905623e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 4.781125527514028e-06,
+            "step_norm_m": 0.00425454160031082,
+            "min_eigen": 0.2199422257724052,
+            "max_eigen": 25259.33563692101
+          },
+          "max_step_m": 0.0009932902168121468,
+          "actual_reduction_J": 5.973045135775534e-06,
+          "model_ratio": 1.2492968656443646,
+          "accepted": true
+        },
+        {
+          "iteration": 57,
+          "attempt": 0,
+          "radius_m": 0.011481983169296148,
+          "hessian": {
+            "asymmetry": 1.2516748739416523e-10,
+            "directional_relative_err": 3.6789661382363247e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 3.365064014848294e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 5.53021197874778e-06,
+            "step_norm_m": 0.00829087947749018,
+            "min_eigen": 0.11842703796421675,
+            "max_eigen": 25194.218658081074
+          },
+          "max_step_m": 0.0019932404697771836,
+          "actual_reduction_J": -3.396050375198878e-06,
+          "model_ratio": -0.6140904522737398,
+          "rejected": "trust model ratio"
+        },
+        {
+          "iteration": 57,
+          "attempt": 1,
+          "radius_m": 0.002870495792324037,
+          "hessian": {
+            "asymmetry": 1.2516748739416523e-10,
+            "directional_relative_err": 3.6789661382363247e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.243483610544783,
+            "stationarity": 1.2486599710547675e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 3.6573528877382813e-06,
+            "step_norm_m": 0.002870495792324037,
+            "min_eigen": 0.11842703796421675,
+            "max_eigen": 25194.218658081074
+          },
+          "max_step_m": 0.000691467571626929,
+          "actual_reduction_J": 4.0299453694240856e-06,
+          "model_ratio": 1.1018749060105646,
+          "accepted": true
+        },
+        {
+          "iteration": 58,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.2416587329885124e-10,
+            "directional_relative_err": 4.340816132892009e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "boundary",
+            "shift": 0.1109612522014482,
+            "stationarity": 3.015069955524494e-14,
+            "comp": 9.624354455881768e-20,
+            "predicted_reduction_J": 5.12842649583514e-06,
+            "step_norm_m": 0.005740991584648075,
+            "min_eigen": 0.05434482475267801,
+            "max_eigen": 25152.509708410766
+          },
+          "max_step_m": 0.0012891735194395604,
+          "actual_reduction_J": 3.6978961755291194e-06,
+          "model_ratio": 0.721058628515438,
+          "accepted": true
+        },
+        {
+          "iteration": 59,
+          "attempt": 0,
+          "radius_m": 0.005740991584648074,
+          "hessian": {
+            "asymmetry": 1.2659124908201743e-10,
+            "directional_relative_err": 4.434107644219418e-09,
+            "fd_step_m": 3e-08,
+            "n_free_dof": 162
+          },
+          "model": {
+            "kind": "interior",
+            "shift": 0.0,
+            "stationarity": 1.9416921645717714e-14,
+            "comp": 0.0,
+            "predicted_reduction_J": 4.745645003629553e-06,
+            "step_norm_m": 0.004048260991124072,
+            "min_eigen": 0.23634706641998282,
+            "max_eigen": 25063.740506637565
+          },
+          "max_step_m": 0.0009500383900265585,
+          "actual_reduction_J": 6.2014479038308905e-06,
+          "model_ratio": 1.306766076916397,
+          "accepted": true
+        }
+      ],
+      "accepted": 60,
+      "last_residual": 43.74303040625459
+    }
+  ],
+  "accepted": [
+    {
+      "lam": 0,
+      "seed": true,
+      "proof": {
+        "passed": true,
+        "step_m": 1e-05,
+        "legacy": {
+          "material_chord_edge_min_bound": 1.0,
+          "material_chord_edge_max_bound": 1.0000000312499995,
+          "material_chord_face_min_bound": 0.9999999999999992,
+          "material_chord_face_max_bound": 1.000000031453056,
+          "total_area_ratio": 1.0000000100112034,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "1e219add088507d1ce7c035b56d95e2af6f354ccc33988f04a2ca2926ea1aa08",
+        "exact_face_count": 150,
+        "true_area_lower": 1.0,
+        "true_area_upper": 1.0000000314530553,
+        "exact_total_interval": [
+          1.000000010011203,
+          1.000000010011203
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.022781076962358853,
+          "proof_leaves": 56,
+          "broad_s": 0.006992832000833005,
+          "wall_s": 0.015077504998771474
+        }
+      }
+    },
+    {
+      "lam": 0.25,
+      "iteration": 0,
+      "energy_J": -2.974261566304712e-06,
+      "residual_before": 1.00012342320636,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0002597350947996969,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9999997409826522,
+          "material_chord_edge_max_bound": 1.0000371387269404,
+          "material_chord_face_min_bound": 0.9999998470049462,
+          "material_chord_face_max_bound": 1.000039840063743,
+          "total_area_ratio": 1.0000142024872425,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "160b27bbe4cc55447930c0bc92deb1411825ebb70d830815a41149376044a6ca",
+        "exact_face_count": 150,
+        "true_area_lower": 0.999999976822165,
+        "true_area_upper": 1.000039840063743,
+        "exact_total_interval": [
+          1.0000142024872423,
+          1.0000142024872423
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.022780942371861772,
+          "proof_leaves": 56,
+          "broad_s": 0.010918519001279492,
+          "wall_s": 0.024750793003477156
+        }
+      },
+      "model_ratio": 0.9829459585891015,
+      "radius_m": 0.0014352478961620185,
+      "max_warp": 3.641434266632437e-05,
+      "max_weft": 3.922348294072009e-05,
+      "compression": 4.440892098500626e-16,
+      "max_shear_rad": 3.858398223168318e-05
+    },
+    {
+      "lam": 0.25,
+      "iteration": 1,
+      "energy_J": -8.327710431851748e-06,
+      "residual_before": 8.335743074012756,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0005225730997408712,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9999081810844564,
+          "material_chord_edge_max_bound": 1.0002040694068004,
+          "material_chord_face_min_bound": 0.9999838830851996,
+          "material_chord_face_max_bound": 1.0001736872939884,
+          "total_area_ratio": 1.0000439364595703,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "20a97df5be3d163ff86340394a1c192234fba393d2ac53f466d54d61fe09db9f",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999906289271661,
+        "true_area_upper": 1.0001736872939877,
+        "exact_total_interval": [
+          1.0000439364595703,
+          1.0000439364595703
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.02278122925006412,
+          "proof_leaves": 56,
+          "broad_s": 0.013155685999663547,
+          "wall_s": 0.03570021899940912
+        }
+      },
+      "model_ratio": 0.9645857073205394,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 8.881041597064154e-05,
+      "max_weft": 0.00016604641146233945,
+      "compression": 1.696471617307349e-05,
+      "max_shear_rad": 0.00028556954185526097
+    },
+    {
+      "lam": 0.25,
+      "iteration": 2,
+      "energy_J": -1.7002031271010233e-05,
+      "residual_before": 24.755367040007187,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0009286371618467603,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9996154234559905,
+          "material_chord_edge_max_bound": 1.0006174986442966,
+          "material_chord_face_min_bound": 0.9999116176426341,
+          "material_chord_face_max_bound": 1.0004313338605975,
+          "total_area_ratio": 1.0000789327032085,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "669b6383892c9f2e9d322419a1b6e5a13c0639d943942ceb12c9cf8c43c60a0e",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999348433456661,
+        "true_area_upper": 1.0004313338605975,
+        "exact_total_interval": [
+          1.0000789327032082,
+          1.0000789327032082
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.022780711175156763,
+          "proof_leaves": 56,
+          "broad_s": 0.01043231799849309,
+          "wall_s": 0.02766241499921307
+        }
+      },
+      "model_ratio": 0.9867080283631773,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.00016229653101706987,
+      "max_weft": 0.0003817073204799293,
+      "compression": 7.009531311252815e-05,
+      "max_shear_rad": 0.0010146137721842555
+    },
+    {
+      "lam": 0.25,
+      "iteration": 3,
+      "energy_J": -2.2740997482612664e-05,
+      "residual_before": 40.73232602580379,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0005108104533954134,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9993258304194618,
+          "material_chord_edge_max_bound": 1.0006174986442966,
+          "material_chord_face_min_bound": 0.999852985502854,
+          "material_chord_face_max_bound": 1.0004313338605975,
+          "total_area_ratio": 1.0000128963859296,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "7fd9d0d0887aeaf7760fc2c7630fc0f336357a6d59f22a986898c822784a26c4",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9998747967356217,
+        "true_area_upper": 1.0004313338605975,
+        "exact_total_interval": [
+          1.0000128963859292,
+          1.0000128963859292
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.022780897313274727,
+          "proof_leaves": 56,
+          "broad_s": 0.02836140600265935,
+          "wall_s": 0.07063713700335938
+        }
+      },
+      "model_ratio": 1.0953483585123565,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00017410049092125846,
+      "max_weft": 0.00020998054923104803,
+      "compression": 0.00014205643939768642,
+      "max_shear_rad": 0.0013159578511418028
+    },
+    {
+      "lam": 0.25,
+      "iteration": 4,
+      "energy_J": -2.492369173622723e-05,
+      "residual_before": 12.367575248679485,
+      "proof": {
+        "passed": true,
+        "step_m": 0.00023187434007279097,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9991760431137015,
+          "material_chord_edge_max_bound": 1.0006347074821713,
+          "material_chord_face_min_bound": 0.9997940995366382,
+          "material_chord_face_max_bound": 1.0003703534390762,
+          "total_area_ratio": 0.999998311792356,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "7dd558aaa6cb691a12839e06f7db397435ae4cb84b98e919ec8ce2953081e2b5",
+        "exact_face_count": 150,
+        "true_area_lower": 0.999812689642293,
+        "true_area_upper": 1.0003703534390758,
+        "exact_total_interval": [
+          0.9999983117923559,
+          0.9999983117923559
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.022782734968031085,
+          "proof_leaves": 56,
+          "broad_s": 0.018414400998153724,
+          "wall_s": 0.040480335999745876
+        }
+      },
+      "model_ratio": 1.0248053424984358,
+      "radius_m": 0.0014352478961620185,
+      "max_warp": 0.00021365544376417134,
+      "max_weft": 0.00023821672661417104,
+      "compression": 0.00018307720489263435,
+      "max_shear_rad": 0.0015744601820923772
+    },
+    {
+      "lam": 0.25,
+      "iteration": 5,
+      "energy_J": -2.6647380928914704e-05,
+      "residual_before": 6.531007201425077,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0006835221814255317,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9990080050040148,
+          "material_chord_edge_max_bound": 1.0007647805241247,
+          "material_chord_face_min_bound": 0.9996920079518472,
+          "material_chord_face_max_bound": 1.0004381088434695,
+          "total_area_ratio": 1.0000637054530972,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "973d86ea28957c8b3d590838910ecddf8aad44d1f9a1a2910f51f67ef2d9102c",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9997112890700556,
+        "true_area_upper": 1.000438108843469,
+        "exact_total_interval": [
+          1.000063705453097,
+          1.000063705453097
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.022773987807956336,
+          "proof_leaves": 56,
+          "broad_s": 0.021756632995675318,
+          "wall_s": 0.033218338001461234
+        }
+      },
+      "model_ratio": 0.4649939156604629,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.0002554054480030654,
+      "max_weft": 0.00036766271289456753,
+      "compression": 0.0002887109299423152,
+      "max_shear_rad": 0.0018993176779794764
+    },
+    {
+      "lam": 0.25,
+      "iteration": 6,
+      "energy_J": -3.2490580743798126e-05,
+      "residual_before": 83.75112893232114,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0005561624245022721,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9989668944426144,
+          "material_chord_edge_max_bound": 1.0008588377748955,
+          "material_chord_face_min_bound": 0.999639666428486,
+          "material_chord_face_max_bound": 1.0004831413200939,
+          "total_area_ratio": 1.0000253114577808,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "65d8ff41fde6a2830a67dece18865f682a672b51826fe685afe92795b83c24e8",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9996884660277664,
+        "true_area_upper": 1.000483141320094,
+        "exact_total_interval": [
+          1.0000253114577806,
+          1.0000253114577806
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.02279502462598373,
+          "proof_leaves": 52,
+          "broad_s": 0.019598646002123132,
+          "wall_s": 0.034515462997660507
+        }
+      },
+      "model_ratio": 1.050420355805879,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00016416676326991286,
+      "max_weft": 0.0003501360545024035,
+      "compression": 0.0003095413043429085,
+      "max_shear_rad": 0.001999022265306839
+    },
+    {
+      "lam": 0.25,
+      "iteration": 7,
+      "energy_J": -3.693961121860426e-05,
+      "residual_before": 25.92440275576345,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0012778102087444875,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9987974043003301,
+          "material_chord_edge_max_bound": 1.0012861883968638,
+          "material_chord_face_min_bound": 0.9995043425236351,
+          "material_chord_face_max_bound": 1.0006170142501467,
+          "total_area_ratio": 1.0001197625789244,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "e638886942d5b4d49c27e338619191970a7affb10d531f381dff68b2d077e940",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9996165106373358,
+        "true_area_upper": 1.0006170142501467,
+        "exact_total_interval": [
+          1.0001197625789238,
+          1.0001197625789238
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022788600769736708,
+          "proof_leaves": 52,
+          "broad_s": 0.01571184700151207,
+          "wall_s": 0.02561433099617716
+        }
+      },
+      "model_ratio": 0.6407929268179282,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.00027454653406544516,
+      "max_weft": 0.0005674966425663897,
+      "compression": 0.000436561726274598,
+      "max_shear_rad": 0.0027407694684690983
+    },
+    {
+      "lam": 0.25,
+      "iteration": 8,
+      "energy_J": -4.115518650687168e-05,
+      "residual_before": 106.11665414591592,
+      "proof": {
+        "passed": true,
+        "step_m": 0.001672102714016385,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9983698271651308,
+          "material_chord_edge_max_bound": 1.001489625741222,
+          "material_chord_face_min_bound": 0.9993967403201156,
+          "material_chord_face_max_bound": 1.0012451521804946,
+          "total_area_ratio": 1.0000930389706781,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "49e5b50ce1f72b27d99cb3dbc648af23316a6e2cf22792930c9b497866f6b457",
+        "exact_face_count": 150,
+        "true_area_lower": 0.999546026499665,
+        "true_area_upper": 1.0012451521804953,
+        "exact_total_interval": [
+          1.0000930389706781,
+          1.0000930389706781
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022794341840041463,
+          "proof_leaves": 52,
+          "broad_s": 0.01734901699819602,
+          "wall_s": 0.055541749999974854
+        }
+      },
+      "model_ratio": 0.5741564395931587,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.0006750451197055085,
+      "max_weft": 0.0006948725007480672,
+      "compression": 0.00040579766455306476,
+      "max_shear_rad": 0.0033138644413868742
+    },
+    {
+      "lam": 0.25,
+      "iteration": 9,
+      "energy_J": -4.8726378302836615e-05,
+      "residual_before": 154.85710421124023,
+      "proof": {
+        "passed": true,
+        "step_m": 0.00035233557153422306,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9983698271651308,
+          "material_chord_edge_max_bound": 1.001489625741222,
+          "material_chord_face_min_bound": 0.9993721840169543,
+          "material_chord_face_max_bound": 1.0012451521804946,
+          "total_area_ratio": 1.0000139069149006,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "601b802cd811e70c7a778438647dcd25be4ccc80ccf7b87e11e8618bb59ec33f",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9994758352275264,
+        "true_area_upper": 1.0012451521804953,
+        "exact_total_interval": [
+          1.0000139069149,
+          1.0000139069149
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022795581132002442,
+          "proof_leaves": 52,
+          "broad_s": 0.01016008300211979,
+          "wall_s": 0.028044284001225606
+        }
+      },
+      "model_ratio": 1.0158987452301236,
+      "radius_m": 0.0014352478961620185,
+      "max_warp": 0.0001983457549854517,
+      "max_weft": 0.0005005721364421678,
+      "compression": 0.00047796534217980913,
+      "max_shear_rad": 0.0032922016676316793
+    },
+    {
+      "lam": 0.25,
+      "iteration": 10,
+      "energy_J": -5.190918967071157e-05,
+      "residual_before": 36.958192423638586,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0007673285941324727,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9985518600003593,
+          "material_chord_edge_max_bound": 1.0014502123127305,
+          "material_chord_face_min_bound": 0.9994765287375793,
+          "material_chord_face_max_bound": 1.00064055384374,
+          "total_area_ratio": 1.0000922246139852,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "68f405a36fbcc14162fbc36c47248bc5d92bfead81b2d7bb5613da5a4c14a5ba",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9994765287375786,
+        "true_area_upper": 1.0006405538437397,
+        "exact_total_interval": [
+          1.000092224613985,
+          1.000092224613985
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022793114066749727,
+          "proof_leaves": 52,
+          "broad_s": 0.008786627993686125,
+          "wall_s": 0.017607787005545106
+        }
+      },
+      "model_ratio": 0.6193816042557295,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00036819277788380234,
+      "max_weft": 0.00038127812428623287,
+      "compression": 0.00034879301774748406,
+      "max_shear_rad": 0.0029006163293612123
+    },
+    {
+      "lam": 0.25,
+      "iteration": 11,
+      "energy_J": -5.881012984970031e-05,
+      "residual_before": 103.25693831428113,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0005863530050963204,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9985946026122887,
+          "material_chord_edge_max_bound": 1.0012239739465143,
+          "material_chord_face_min_bound": 0.9995995943849424,
+          "material_chord_face_max_bound": 1.0004825372495638,
+          "total_area_ratio": 1.0000121696777895,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "3796d4b580776db2db66620646657114066d6f64b2f8698b916785ed624e5f08",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9996677929584231,
+        "true_area_upper": 1.000482537249564,
+        "exact_total_interval": [
+          1.0000121696777895,
+          1.0000121696777895
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022793842228958593,
+          "proof_leaves": 52,
+          "broad_s": 0.01949544999661157,
+          "wall_s": 0.036880131003272254
+        }
+      },
+      "model_ratio": 1.0882559201843154,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00011371221524503206,
+      "max_weft": 0.00034579185269478785,
+      "compression": 0.00043240921936216203,
+      "max_shear_rad": 0.0027768680941781263
+    },
+    {
+      "lam": 0.25,
+      "iteration": 12,
+      "energy_J": -6.138756439800645e-05,
+      "residual_before": 20.260598933581434,
+      "proof": {
+        "passed": true,
+        "step_m": 0.00033488883813881045,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9984151571575925,
+          "material_chord_edge_max_bound": 1.000955460205073,
+          "material_chord_face_min_bound": 0.9995575795583722,
+          "material_chord_face_max_bound": 1.0004219896784692,
+          "total_area_ratio": 1.000003436998501,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "8f1a710741285ee5b8be163d8fd7de5fb39ec59256d2b642e2f740811bed1f40",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9995644077166531,
+        "true_area_upper": 1.000421989678469,
+        "exact_total_interval": [
+          1.0000034369985007,
+          1.0000034369985007
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.02279768165938736,
+          "proof_leaves": 52,
+          "broad_s": 0.009190568001940846,
+          "wall_s": 0.018129796997527592
+        }
+      },
+      "model_ratio": 0.9796976778543787,
+      "radius_m": 0.0014352478961620185,
+      "max_warp": 0.00012352118966307835,
+      "max_weft": 0.00032530580308787194,
+      "compression": 0.00047506149726428415,
+      "max_shear_rad": 0.003053477859141532
+    },
+    {
+      "lam": 0.25,
+      "iteration": 13,
+      "energy_J": -6.569284843522565e-05,
+      "residual_before": 31.552849939878506,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0005926955595276597,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9981759200176685,
+          "material_chord_edge_max_bound": 1.0007266880138508,
+          "material_chord_face_min_bound": 0.9994770398326902,
+          "material_chord_face_max_bound": 1.0003546196826958,
+          "total_area_ratio": 1.0000198239417233,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "db0ae0e6f4df959a9efbfa3251d42881e410845ff578a10c04993447d31c5d6e",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9995328781595446,
+        "true_area_upper": 1.0003546196826956,
+        "exact_total_interval": [
+          1.0000198239417228,
+          1.0000198239417228
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.02278991025961083,
+          "proof_leaves": 52,
+          "broad_s": 0.021401537000201643,
+          "wall_s": 0.03636009000183549
+        }
+      },
+      "model_ratio": 0.9953054270670296,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.0001106492836908668,
+      "max_weft": 0.00032668180923645096,
+      "compression": 0.0005557142849718089,
+      "max_shear_rad": 0.003523396751545666
+    },
+    {
+      "lam": 0.25,
+      "iteration": 14,
+      "energy_J": -7.141981267580713e-05,
+      "residual_before": 30.059968842138563,
+      "proof": {
+        "passed": true,
+        "step_m": 0.001536698445695279,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9978802998549176,
+          "material_chord_edge_max_bound": 1.000705658771382,
+          "material_chord_face_min_bound": 0.99938379754882,
+          "material_chord_face_max_bound": 1.000452133161675,
+          "total_area_ratio": 1.0000925892805355,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "853d9d3108645599200eb7f4cdf4aff61cf672a04d8359d3890f204182214ce7",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9994873817016502,
+        "true_area_upper": 1.0004521331616745,
+        "exact_total_interval": [
+          1.0000925892805352,
+          1.0000925892805352
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022783570059818025,
+          "proof_leaves": 52,
+          "broad_s": 0.009787250004592352,
+          "wall_s": 0.01944019900111016
+        }
+      },
+      "model_ratio": 0.8155590610041142,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.0002773879579738292,
+      "max_weft": 0.00043524226829627644,
+      "compression": 0.0006512084661335349,
+      "max_shear_rad": 0.004048105830979963
+    },
+    {
+      "lam": 0.25,
+      "iteration": 15,
+      "energy_J": -7.923703266668968e-05,
+      "residual_before": 83.62374603373136,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0010860697063243515,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9973862363975871,
+          "material_chord_edge_max_bound": 1.0009312823805907,
+          "material_chord_face_min_bound": 0.9992365644933369,
+          "material_chord_face_max_bound": 1.000635567924785,
+          "total_area_ratio": 1.0000616892107423,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "f54d108e57e3539a2f337c399416fb99739a4e43905c5acf6ae1258e28036b51",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9993837970279652,
+        "true_area_upper": 1.0006355679247845,
+        "exact_total_interval": [
+          1.0000616892107421,
+          1.0000616892107421
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.02278166670463983,
+          "proof_leaves": 52,
+          "broad_s": 0.009136763001151849,
+          "wall_s": 0.01812587399763288
+        }
+      },
+      "model_ratio": 1.2468670580620902,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.00020932395944450732,
+      "max_weft": 0.0005773578758512254,
+      "compression": 0.0008035619836017638,
+      "max_shear_rad": 0.005000364355108493
+    },
+    {
+      "lam": 0.25,
+      "iteration": 16,
+      "energy_J": -8.380043182246712e-05,
+      "residual_before": 53.0863125246349,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0009115018804369394,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9971635839880327,
+          "material_chord_edge_max_bound": 1.0009312823805907,
+          "material_chord_face_min_bound": 0.9991954008297332,
+          "material_chord_face_max_bound": 1.000635567924785,
+          "total_area_ratio": 1.0000239629638046,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "d6417490817ec4dc1194b4528b0a25937d150ea4569ee0e562593af33bf0f6bf",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9992181054743337,
+        "true_area_upper": 1.0006355679247845,
+        "exact_total_interval": [
+          1.0000239629638044,
+          1.0000239629638044
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022785215235852155,
+          "proof_leaves": 52,
+          "broad_s": 0.010729647001426201,
+          "wall_s": 0.022000577999278903
+        }
+      },
+      "model_ratio": 0.9389603332645649,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.0003443099260433957,
+      "max_weft": 0.0005268583280484407,
+      "compression": 0.0008502825784807433,
+      "max_shear_rad": 0.005323025708256271
+    },
+    {
+      "lam": 0.25,
+      "iteration": 17,
+      "energy_J": -8.853977811497722e-05,
+      "residual_before": 80.077885763234,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0013836754954625954,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.996686308946342,
+          "material_chord_edge_max_bound": 1.0008385296303821,
+          "material_chord_face_min_bound": 0.9990090691728444,
+          "material_chord_face_max_bound": 1.0006412193829999,
+          "total_area_ratio": 1.0000814390612067,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "90e5a37cd54818f8a0ade903408565817b6d6857af446cedb56f78f56caab4ee",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9991658403388394,
+        "true_area_upper": 1.0006412193830005,
+        "exact_total_interval": [
+          1.0000814390612067,
+          1.0000814390612067
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022769680969431442,
+          "proof_leaves": 52,
+          "broad_s": 0.020532080001430586,
+          "wall_s": 0.052299369002867024
+        }
+      },
+      "model_ratio": 0.741005915422583,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.000374364004027683,
+      "max_weft": 0.0006020424637511734,
+      "compression": 0.0010345653368873942,
+      "max_shear_rad": 0.006361213214612114
+    },
+    {
+      "lam": 0.25,
+      "iteration": 18,
+      "energy_J": -8.925297519643132e-05,
+      "residual_before": 76.05886918648599,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0017603067121387873,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9962854403216334,
+          "material_chord_edge_max_bound": 1.0011653413283226,
+          "material_chord_face_min_bound": 0.9989450384855354,
+          "material_chord_face_max_bound": 1.0007708678184686,
+          "total_area_ratio": 1.0001326885201192,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "58a067d4fd3327c721c103a0cdc0ce088b40a033dfc1ecca86bdcbc8ec46fd5d",
+        "exact_face_count": 150,
+        "true_area_lower": 0.998951981614372,
+        "true_area_upper": 1.0007708678184686,
+        "exact_total_interval": [
+          1.0001326885201192,
+          1.0001326885201192
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022781594583026137,
+          "proof_leaves": 52,
+          "broad_s": 0.008932420998462476,
+          "wall_s": 0.018036581001069862
+        }
+      },
+      "model_ratio": 0.10628181701340289,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.0006136490604400358,
+      "max_weft": 0.0006471277737454262,
+      "compression": 0.0011097691416945832,
+      "max_shear_rad": 0.006898414156633244
+    },
+    {
+      "lam": 0.25,
+      "iteration": 19,
+      "energy_J": -9.949705923053993e-05,
+      "residual_before": 186.57941155072663,
+      "proof": {
+        "passed": true,
+        "step_m": 0.00031568074594478883,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9962109427317335,
+          "material_chord_edge_max_bound": 1.0011653413283226,
+          "material_chord_face_min_bound": 0.9989229408573431,
+          "material_chord_face_max_bound": 1.0007708678184686,
+          "total_area_ratio": 0.9999781647216516,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "6e76e1b9b139009a8fb4bd7fdd27aed47963268fc2aef34b8f294dda1fb62121",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9989288196956305,
+        "true_area_upper": 1.0007708678184686,
+        "exact_total_interval": [
+          0.9999781647216515,
+          0.9999781647216515
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.0227813251802164,
+          "proof_leaves": 52,
+          "broad_s": 0.008065942005487159,
+          "wall_s": 0.01718955100659514
+        }
+      },
+      "model_ratio": 1.026741800853978,
+      "radius_m": 0.0014352478961620185,
+      "max_warp": 0.0001244503620805304,
+      "max_weft": 0.0006441725371064688,
+      "compression": 0.0011316896220389117,
+      "max_shear_rad": 0.007033273011899084
+    },
+    {
+      "lam": 0.25,
+      "iteration": 20,
+      "energy_J": -0.00010192433810007883,
+      "residual_before": 4.393688752533652,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0008449373008403439,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9961565709603294,
+          "material_chord_edge_max_bound": 1.0011523178910187,
+          "material_chord_face_min_bound": 0.9989074362629907,
+          "material_chord_face_max_bound": 1.000799279575498,
+          "total_area_ratio": 1.0000188594264827,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "70345721a6652d8aff2d67c628a205825b4d60599029348b53e4ec6b0a1a8657",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9989081346579751,
+        "true_area_upper": 1.0007992795754983,
+        "exact_total_interval": [
+          1.0000188594264825,
+          1.0000188594264825
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022778151482565193,
+          "proof_leaves": 52,
+          "broad_s": 0.00784922500315588,
+          "wall_s": 0.016698469000402838
+        }
+      },
+      "model_ratio": 0.7273608077940003,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00031817257467414706,
+      "max_weft": 0.0007549751026474372,
+      "compression": 0.0011470318822396353,
+      "max_shear_rad": 0.00709408925932114
+    },
+    {
+      "lam": 0.25,
+      "iteration": 21,
+      "energy_J": -0.00010587068878775532,
+      "residual_before": 66.89703229777268,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0007754050419901545,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9960383091252445,
+          "material_chord_edge_max_bound": 1.0011523178910187,
+          "material_chord_face_min_bound": 0.9988712721960296,
+          "material_chord_face_max_bound": 1.000799279575498,
+          "total_area_ratio": 0.9999980463796732,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "a1ad1bac3f81791c644e55f0af4c12705e529150779a86e59b867d5fad7e406c",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9988724246967339,
+        "true_area_upper": 1.0007992795754983,
+        "exact_total_interval": [
+          0.999998046379673,
+          0.999998046379673
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.02277792426280583,
+          "proof_leaves": 52,
+          "broad_s": 0.011908114996913355,
+          "wall_s": 0.03549893400486326
+        }
+      },
+      "model_ratio": 1.0864151552756887,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00012012652864723528,
+      "max_weft": 0.0007464277133584218,
+      "compression": 0.0011820178665505887,
+      "max_shear_rad": 0.007302169590749775
+    },
+    {
+      "lam": 0.25,
+      "iteration": 22,
+      "energy_J": -0.0001077520276882014,
+      "residual_before": 14.750162724244573,
+      "proof": {
+        "passed": true,
+        "step_m": 0.00046380260079627463,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9960383091252445,
+          "material_chord_edge_max_bound": 1.0011674875969372,
+          "material_chord_face_min_bound": 0.9988724246967334,
+          "material_chord_face_max_bound": 1.0007903764370545,
+          "total_area_ratio": 0.9999850862324192,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "9774abc2a2faadb3b968c4c450f3b04237c850c816a4cf35d1149cb20bf73155",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9988724246967339,
+        "true_area_upper": 1.000790376437055,
+        "exact_total_interval": [
+          0.999985086232419,
+          0.999985086232419
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.02277555842650025,
+          "proof_leaves": 52,
+          "broad_s": 0.016728145004890393,
+          "wall_s": 0.02964430200518109
+        }
+      },
+      "model_ratio": 1.0124022889169875,
+      "radius_m": 0.0014352478961620185,
+      "max_warp": 0.00014938941804265582,
+      "max_weft": 0.0007769049858061816,
+      "compression": 0.0011699097364591404,
+      "max_shear_rad": 0.007199950942769035
+    },
+    {
+      "lam": 0.25,
+      "iteration": 23,
+      "energy_J": -0.00011109437522134257,
+      "residual_before": 20.03343240233648,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0007794713823242823,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9960779525209568,
+          "material_chord_edge_max_bound": 1.0012106384094364,
+          "material_chord_face_min_bound": 0.9988822104300342,
+          "material_chord_face_max_bound": 1.0008313081917788,
+          "total_area_ratio": 1.0000154788918387,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "d23e0515fe077294fb615360284d385080782487a84ac6bf753e250b36e71ea7",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9988822104300346,
+        "true_area_upper": 1.0008313081917792,
+        "exact_total_interval": [
+          1.0000154788918383,
+          1.0000154788918383
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022769023133825863,
+          "proof_leaves": 52,
+          "broad_s": 0.02509536699653836,
+          "wall_s": 0.03861147000134224
+        }
+      },
+      "model_ratio": 0.9610874879540917,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00023960251965293722,
+      "max_weft": 0.0007983724704185846,
+      "compression": 0.001130102361099783,
+      "max_shear_rad": 0.00690760741503244
+    },
+    {
+      "lam": 0.25,
+      "iteration": 24,
+      "energy_J": -0.00011627816749247304,
+      "residual_before": 45.92558212224769,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0015777431610832897,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9962138752512326,
+          "material_chord_edge_max_bound": 1.0012106384094364,
+          "material_chord_face_min_bound": 0.9989255638959961,
+          "material_chord_face_max_bound": 1.0008313081917788,
+          "total_area_ratio": 1.0000945489162338,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "013dee8fec1b2cd862bcbe96ff347b65a917a16edb67f3584c39bd889f1c4f77",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9989255638959964,
+        "true_area_upper": 1.0008313081917792,
+        "exact_total_interval": [
+          1.0000945489162336,
+          1.0000945489162336
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022764388111462516,
+          "proof_leaves": 52,
+          "broad_s": 0.060918615003174637,
+          "wall_s": 0.0875779859998147
+        }
+      },
+      "model_ratio": 0.8839811096638194,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.00024620474464809305,
+      "max_weft": 0.0007220736372282044,
+      "compression": 0.0011084091731257129,
+      "max_shear_rad": 0.006733603532300151
+    },
+    {
+      "lam": 0.25,
+      "iteration": 25,
+      "energy_J": -0.00012349656235369967,
+      "residual_before": 71.71617838799021,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0010289413831109505,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9962822850098665,
+          "material_chord_edge_max_bound": 1.001137277622864,
+          "material_chord_face_min_bound": 0.9989378326931256,
+          "material_chord_face_max_bound": 1.0008255783057596,
+          "total_area_ratio": 1.000049942464279,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "e4b95c15a11f6ac048dc5213c3917a464ce51417ee7181fb15fe9e0806b4b6d1",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9989378326931259,
+        "true_area_upper": 1.00082557830576,
+        "exact_total_interval": [
+          1.0000499424642788,
+          1.0000499424642788
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.022755051144305285,
+          "proof_leaves": 56,
+          "broad_s": 0.0333471939957235,
+          "wall_s": 0.1081052380031906
+        }
+      },
+      "model_ratio": 1.311992560465184,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.00030703564874623446,
+      "max_weft": 0.0006208763237844916,
+      "compression": 0.001025295786119429,
+      "max_shear_rad": 0.006164181139566969
+    },
+    {
+      "lam": 0.25,
+      "iteration": 26,
+      "energy_J": -0.00012510503854240462,
+      "residual_before": 69.80738441173662,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0023623213192303857,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.996557092681417,
+          "material_chord_edge_max_bound": 1.00182149304807,
+          "material_chord_face_min_bound": 0.9990102304778633,
+          "material_chord_face_max_bound": 1.0009743226425094,
+          "total_area_ratio": 1.000201449943158,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "2f7b3bdd7d7342faa4d6b9955982ffda0fa2e0e11866fec08c89c89e03f80c2d",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9990102304778635,
+        "true_area_upper": 1.0009743226425094,
+        "exact_total_interval": [
+          1.0002014499431577,
+          1.0002014499431577
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.022738608518992783,
+          "proof_leaves": 60,
+          "broad_s": 0.013411519001238048,
+          "wall_s": 0.03120534100162331
+        }
+      },
+      "model_ratio": 0.2533717884365731,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.0006284246348478018,
+      "max_weft": 0.0007537350450901315,
+      "compression": 0.0008882917216840314,
+      "max_shear_rad": 0.005215478129258316
+    },
+    {
+      "lam": 0.25,
+      "iteration": 27,
+      "energy_J": -0.00013666141533198273,
+      "residual_before": 141.57233234043713,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0008408725528569268,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9970140285178665,
+          "material_chord_edge_max_bound": 1.0023342426116657,
+          "material_chord_face_min_bound": 0.9991372226953411,
+          "material_chord_face_max_bound": 1.0009856254435383,
+          "total_area_ratio": 1.0000866881058743,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "70b367dd069b1d6f98b3ae520272902eb2955713a54035a3bcb6c00b4b017b7e",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9991372226953413,
+        "true_area_upper": 1.0009856254435385,
+        "exact_total_interval": [
+          1.000086688105874,
+          1.000086688105874
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.022726585403386658,
+          "proof_leaves": 56,
+          "broad_s": 0.00812614499591291,
+          "wall_s": 0.018666767995455302
+        }
+      },
+      "model_ratio": 0.8837665642047996,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00036494929998132086,
+      "max_weft": 0.0006220893401538419,
+      "compression": 0.0004627493362249213,
+      "max_shear_rad": 0.00461525054115983
+    },
+    {
+      "lam": 0.25,
+      "iteration": 28,
+      "energy_J": -0.00014564175493984955,
+      "residual_before": 131.59159777843604,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0016614444635465492,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9985183771692723,
+          "material_chord_edge_max_bound": 1.0023342426116657,
+          "material_chord_face_min_bound": 0.9995555957627015,
+          "material_chord_face_max_bound": 1.0009856254435383,
+          "total_area_ratio": 1.0001144044397199,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "294c5cd9a64355e46fb7200defdc4b1a8def610ab15af0875dccc35f65da2274",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9996345282935727,
+        "true_area_upper": 1.0009856254435385,
+        "exact_total_interval": [
+          1.0001144044397197,
+          1.0001144044397197
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.022720890096917534,
+          "proof_leaves": 60,
+          "broad_s": 0.010614033999445383,
+          "wall_s": 0.039606705999176484
+        }
+      },
+      "model_ratio": 0.8413596754808002,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.00034908712733972,
+      "max_weft": 0.0004934942034851009,
+      "compression": 0.0004281286530751771,
+      "max_shear_rad": 0.003525779332115386
+    },
+    {
+      "lam": 0.25,
+      "iteration": 29,
+      "energy_J": -0.00015051291070203985,
+      "residual_before": 93.60948980098166,
+      "proof": {
+        "passed": true,
+        "step_m": 0.00018150162561266807,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9989355535879892,
+          "material_chord_edge_max_bound": 1.0017984733342256,
+          "material_chord_face_min_bound": 0.9996656661181139,
+          "material_chord_face_max_bound": 1.0005214882431117,
+          "total_area_ratio": 1.0000033511175808,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "8ec3efa3ab2cb58450b60e06affca83c0dab828e587fe8183c9e69fcadc428bd",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9996660015376718,
+        "true_area_upper": 1.0005214882431122,
+        "exact_total_interval": [
+          1.0000033511175803,
+          1.0000033511175803
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.022741698105156635,
+          "proof_leaves": 60,
+          "broad_s": 0.01280185300129233,
+          "wall_s": 0.027106194000225514
+        }
+      },
+      "model_ratio": 1.0100804519286293,
+      "radius_m": 0.0007176239480810092,
+      "max_warp": 7.080550228089066e-05,
+      "max_weft": 0.00039075372853902834,
+      "compression": 0.0003493714883310295,
+      "max_shear_rad": 0.0029593460145890356
+    },
+    {
+      "lam": 0.25,
+      "iteration": 30,
+      "energy_J": -0.00015314524884464583,
+      "residual_before": 12.662685390440668,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0003879714522566474,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9990757608325437,
+          "material_chord_edge_max_bound": 1.0015027975024549,
+          "material_chord_face_min_bound": 0.999710555580001,
+          "material_chord_face_max_bound": 1.0002921172810504,
+          "total_area_ratio": 1.000015398919486,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "34e9d8c0e4d824644a3b910327e7ca68308b617c7c5c380c3611523ea767ab63",
+        "exact_face_count": 150,
+        "true_area_lower": 0.999710555580001,
+        "true_area_upper": 1.0002921172810497,
+        "exact_total_interval": [
+          1.0000153989194858,
+          1.0000153989194858
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.022746566348142788,
+          "proof_leaves": 60,
+          "broad_s": 0.009581915997841861,
+          "wall_s": 0.015682878001825884
+        }
+      },
+      "model_ratio": 0.9883524829678022,
+      "radius_m": 0.0014352478961620185,
+      "max_warp": 9.404121952871769e-05,
+      "max_weft": 0.00030445607562601396,
+      "compression": 0.00018887512518739324,
+      "max_shear_rad": 0.001977288225181569
+    },
+    {
+      "lam": 0.25,
+      "iteration": 31,
+      "energy_J": -0.00015748613781251672,
+      "residual_before": 21.068664451855557,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0006832652362366762,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9992614475939307,
+          "material_chord_edge_max_bound": 1.0010118981627203,
+          "material_chord_face_min_bound": 0.999856304179894,
+          "material_chord_face_max_bound": 1.0002226817537796,
+          "total_area_ratio": 1.000028811390187,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "26ea7ec495c0a5c0b7a7ef8fc38c21b479f4d974be57e9a6e63be5abaeee52cb",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9998583266643161,
+        "true_area_upper": 1.000222681753779,
+        "exact_total_interval": [
+          1.0000288113901865,
+          1.0000288113901865
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.02275408894271056,
+          "proof_leaves": 60,
+          "broad_s": 0.0368457330041565,
+          "wall_s": 0.06888216600054875
+        }
+      },
+      "model_ratio": 0.9976719086914315,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00014887822734710454,
+      "max_weft": 0.0002507191457743474,
+      "compression": 0.00013460268595666403,
+      "max_shear_rad": 0.0014964266719876005
+    },
+    {
+      "lam": 0.25,
+      "iteration": 32,
+      "energy_J": -0.00016395071109914777,
+      "residual_before": 33.63092591370599,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0013123738824909778,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9994394046218161,
+          "material_chord_edge_max_bound": 1.0007554282138997,
+          "material_chord_face_min_bound": 0.9998395102101879,
+          "material_chord_face_max_bound": 1.0003181128225915,
+          "total_area_ratio": 1.0001040589380787,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "1d04c7ed65057cf159018d80cbbeeb9cef96b148ba6e4375c870f43ec7b8e11e",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9998973823560671,
+        "true_area_upper": 1.0003181128225915,
+        "exact_total_interval": [
+          1.0001040589380787,
+          1.0001040589380787
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.02275435743164356,
+          "proof_leaves": 60,
+          "broad_s": 0.010838738999154884,
+          "wall_s": 0.026047921004646923
+        }
+      },
+      "model_ratio": 0.8885598288911782,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.00026092889157913746,
+      "max_weft": 0.00029828409392562705,
+      "compression": 0.00015000885322347113,
+      "max_shear_rad": 0.0014305992569930573
+    },
+    {
+      "lam": 0.25,
+      "iteration": 33,
+      "energy_J": -0.00017209079238182008,
+      "residual_before": 80.26094234330573,
+      "proof": {
+        "passed": true,
+        "step_m": 0.001455845060595056,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9992802510930116,
+          "material_chord_edge_max_bound": 1.0007413925987156,
+          "material_chord_face_min_bound": 0.9997952067290534,
+          "material_chord_face_max_bound": 1.0003595629897024,
+          "total_area_ratio": 1.0001056789513052,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "a677df42bbfef88b2c57d89202db34152c4b0c5587227f9b87d2ca6a657738cf",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9998980427974498,
+        "true_area_upper": 1.000359562989703,
+        "exact_total_interval": [
+          1.000105678951305,
+          1.000105678951305
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.022757507648605912,
+          "proof_leaves": 60,
+          "broad_s": 0.025167327003146056,
+          "wall_s": 0.041984686999057885
+        }
+      },
+      "model_ratio": 1.3141284055405156,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.0002173638252906951,
+      "max_weft": 0.00032484954156641876,
+      "compression": 0.00018977496258676396,
+      "max_shear_rad": 0.001647089650227126
+    },
+    {
+      "lam": 0.25,
+      "iteration": 34,
+      "energy_J": -0.00017961116399172657,
+      "residual_before": 70.73485828777306,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0012160755449858382,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9992802510930116,
+          "material_chord_edge_max_bound": 1.0007322878865437,
+          "material_chord_face_min_bound": 0.9998174308465997,
+          "material_chord_face_max_bound": 1.0003595629897024,
+          "total_area_ratio": 1.0001078602953608,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "0c4e364a4c43a4da87341d940af79ec220a5c82407f6cb48f4ab7451da253635",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9998872055296882,
+        "true_area_upper": 1.000359562989703,
+        "exact_total_interval": [
+          1.0001078602953606,
+          1.0001078602953606
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.022751540363917022,
+          "proof_leaves": 60,
+          "broad_s": 0.008878537999407854,
+          "wall_s": 0.02441099700081395
+        }
+      },
+      "model_ratio": 1.2174898570592925,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.0002996928235070584,
+      "max_weft": 0.00028653724239968703,
+      "compression": 0.00017259892324295034,
+      "max_shear_rad": 0.0015188410472552968
+    },
+    {
+      "lam": 0.25,
+      "iteration": 35,
+      "energy_J": -0.00018749361460558594,
+      "residual_before": 104.12521972562652,
+      "proof": {
+        "passed": true,
+        "step_m": 0.001624933033130659,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9993086367578049,
+          "material_chord_edge_max_bound": 1.0007053405620259,
+          "material_chord_face_min_bound": 0.9998084267726193,
+          "material_chord_face_max_bound": 1.000452280943622,
+          "total_area_ratio": 1.0001167589330253,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "2df41c0fb9ffa67683e84d53118b5f79187535c57301b861ad2ada250199b86e",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9998902639603306,
+        "true_area_upper": 1.0004522809436225,
+        "exact_total_interval": [
+          1.0001167589330249,
+          1.0001167589330249
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.022763530691380148,
+          "proof_leaves": 60,
+          "broad_s": 0.009919365998939611,
+          "wall_s": 0.0194615140062524
+        }
+      },
+      "model_ratio": 1.189505513117804,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.00027386268114737433,
+      "max_weft": 0.0003561591589940072,
+      "compression": 0.00017930722231707108,
+      "max_shear_rad": 0.0015463033379936968
+    },
+    {
+      "lam": 0.25,
+      "iteration": 36,
+      "energy_J": -0.00019392417678794206,
+      "residual_before": 77.02352736648055,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0006923685126568655,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9993086367578049,
+          "material_chord_edge_max_bound": 1.000673198843212,
+          "material_chord_face_min_bound": 0.9998914328689511,
+          "material_chord_face_max_bound": 1.000452280943622,
+          "total_area_ratio": 1.0000312773664306,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "8b3ac8ebd968511cdcfa03ec8b1ca7ecef1096525e8dedd4179d9d98da1951cd",
+        "exact_face_count": 150,
+        "true_area_lower": 0.999891726261741,
+        "true_area_upper": 1.0004522809436225,
+        "exact_total_interval": [
+          1.0000312773664302,
+          1.0000312773664302
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.022759120585449776,
+          "proof_leaves": 60,
+          "broad_s": 0.005731555997044779,
+          "wall_s": 0.012546685000415891
+        }
+      },
+      "model_ratio": 1.1013061715830752,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00013504048194157292,
+      "max_weft": 0.0001591589446532371,
+      "compression": 0.00010321305055149832,
+      "max_shear_rad": 0.0008694825506713483
+    },
+    {
+      "lam": 0.25,
+      "iteration": 37,
+      "energy_J": -0.0001999178759281062,
+      "residual_before": 44.5850767682206,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0013834230794599715,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9995779547101223,
+          "material_chord_edge_max_bound": 1.000474062835436,
+          "material_chord_face_min_bound": 0.9998907677567899,
+          "material_chord_face_max_bound": 1.0003410886870152,
+          "total_area_ratio": 1.0001084943860312,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "9567b1ec931023e014fe295938f020f61af91342bc344b1944b08bcf40a60ae5",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999306848753701,
+        "true_area_upper": 1.0003410886870152,
+        "exact_total_interval": [
+          1.0001084943860308,
+          1.0001084943860308
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.02276315770451967,
+          "proof_leaves": 60,
+          "broad_s": 0.009479914995608851,
+          "wall_s": 0.020269152002583724
+        }
+      },
+      "model_ratio": 0.8625749721113558,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.00022805927734226294,
+      "max_weft": 0.0003352017807600749,
+      "compression": 0.00010551060154284642,
+      "max_shear_rad": 0.0010149875697254955
+    },
+    {
+      "lam": 0.25,
+      "iteration": 38,
+      "energy_J": -0.00020592917909661857,
+      "residual_before": 75.73062210558331,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0012559777771559732,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.999521094314654,
+          "material_chord_edge_max_bound": 1.0005306392139905,
+          "material_chord_face_min_bound": 0.9998697486458895,
+          "material_chord_face_max_bound": 1.0004209152121932,
+          "total_area_ratio": 1.0001163487856228,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "b22aa78699bde3658a78a9874a953e406b2e57a4f68bf7d45442e64ae12c7b0c",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999622962435568,
+        "true_area_upper": 1.0004209152121928,
+        "exact_total_interval": [
+          1.0001163487856224,
+          1.0001163487856224
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.02274715492683129,
+          "proof_leaves": 60,
+          "broad_s": 0.01550091699755285,
+          "wall_s": 0.030615995994594414
+        }
+      },
+      "model_ratio": 0.987756766914413,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.0004030918976767328,
+      "max_weft": 0.0003204367392333207,
+      "compression": 0.0001247056673389091,
+      "max_shear_rad": 0.0011470666306556997
+    },
+    {
+      "lam": 0.25,
+      "iteration": 39,
+      "energy_J": -0.00021486096565506504,
+      "residual_before": 140.02454361316177,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0015055035986003907,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9994807143791689,
+          "material_chord_edge_max_bound": 1.0005651978563506,
+          "material_chord_face_min_bound": 0.9998670091250342,
+          "material_chord_face_max_bound": 1.0004209152121932,
+          "total_area_ratio": 1.0001237324629222,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "645f8720c13c5fff9ad9ec098c8bee119f3b85ee2cd3e6f4de12c60a4338614b",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999491540628598,
+        "true_area_upper": 1.0004209152121928,
+        "exact_total_interval": [
+          1.000123732462922,
+          1.000123732462922
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.022770060506421438,
+          "proof_leaves": 60,
+          "broad_s": 0.007403114999760874,
+          "wall_s": 0.017848673996923026
+        }
+      },
+      "model_ratio": 1.136297074248333,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.00023923853397755934,
+      "max_weft": 0.00037080806716049963,
+      "compression": 0.00012645566643354478,
+      "max_shear_rad": 0.001226361038927994
+    },
+    {
+      "lam": 0.25,
+      "iteration": 40,
+      "energy_J": -0.00021887453051235503,
+      "residual_before": 85.97941559497389,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0014036493456462832,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9994807143791689,
+          "material_chord_edge_max_bound": 1.0005781358720534,
+          "material_chord_face_min_bound": 0.9998862635596232,
+          "material_chord_face_max_bound": 1.0006393752513905,
+          "total_area_ratio": 1.0001119746596185,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "ac81980b5fb012382e550a9ecedbe560fc2bde2f443b9b619b40ec3a45b2e16b",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999599028573551,
+        "true_area_upper": 1.0006393752513902,
+        "exact_total_interval": [
+          1.0001119746596183,
+          1.0001119746596183
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 60,
+          "lower_m": 0.022743274158756398,
+          "proof_leaves": 60,
+          "broad_s": 0.008679309998115059,
+          "wall_s": 0.01632635200076038
+        }
+      },
+      "model_ratio": 0.6324120096511802,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.0005796743955717165,
+      "max_weft": 0.00043450047974169514,
+      "compression": 0.00011099918514567708,
+      "max_shear_rad": 0.0010259969139066328
+    },
+    {
+      "lam": 0.25,
+      "iteration": 41,
+      "energy_J": -0.00022755590876679974,
+      "residual_before": 186.8678414921536,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0020088237959321555,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9995265402538541,
+          "material_chord_edge_max_bound": 1.0006130248545204,
+          "material_chord_face_min_bound": 0.9998781395975184,
+          "material_chord_face_max_bound": 1.0006671580839859,
+          "total_area_ratio": 1.0001847839341724,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "67d6df184d9a5bc4564110f73ad1547cfb9cea7e0038f99afa50a6223ded53df",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999591570305928,
+        "true_area_upper": 1.0006671580839863,
+        "exact_total_interval": [
+          1.0001847839341722,
+          1.0001847839341722
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.02277156536692372,
+          "proof_leaves": 56,
+          "broad_s": 0.010026067000580952,
+          "wall_s": 0.0204256630022428
+        }
+      },
+      "model_ratio": 0.8354454091086845,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.0004112112728067441,
+      "max_weft": 0.0005589368419152141,
+      "compression": 0.00011530615876453876,
+      "max_shear_rad": 0.0011705697191907963
+    },
+    {
+      "lam": 0.25,
+      "iteration": 42,
+      "energy_J": -0.00023532431204219555,
+      "residual_before": 120.02368315304379,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0012671317442542063,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9995265402538541,
+          "material_chord_edge_max_bound": 1.0006130248545204,
+          "material_chord_face_min_bound": 0.9999032808312871,
+          "material_chord_face_max_bound": 1.0006671580839859,
+          "total_area_ratio": 1.0000674107982908,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "f5b65897a130d1835ec363bd9c2f874746830bc0ace62653aa2878774903819f",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999489093852854,
+        "true_area_upper": 1.0006671580839863,
+        "exact_total_interval": [
+          1.0000674107982905,
+          1.0000674107982905
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 56,
+          "lower_m": 0.022745547810658646,
+          "proof_leaves": 56,
+          "broad_s": 0.009471885998209473,
+          "wall_s": 0.02023793499392923
+        }
+      },
+      "model_ratio": 0.8860834204183181,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.0004953294417453513,
+      "max_weft": 0.00029751743879913306,
+      "compression": 0.00010439397840178444,
+      "max_shear_rad": 0.00087918395480947
+    },
+    {
+      "lam": 0.25,
+      "iteration": 43,
+      "energy_J": -0.00024231519991732122,
+      "residual_before": 149.47457319798178,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0006624044512969911,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9996111938618001,
+          "material_chord_edge_max_bound": 1.000493911473288,
+          "material_chord_face_min_bound": 0.9999427980792924,
+          "material_chord_face_max_bound": 1.00054283633737,
+          "total_area_ratio": 1.0000304871862757,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "9efb65f7914266efa81b008d2943aa806c06f29240b2d57f77a799278142e47b",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999489093852854,
+        "true_area_upper": 1.0005428363373703,
+        "exact_total_interval": [
+          1.0000304871862753,
+          1.0000304871862753
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022774326095250833,
+          "proof_leaves": 52,
+          "broad_s": 0.014215196002623998,
+          "wall_s": 0.022018133000528906
+        }
+      },
+      "model_ratio": 1.0452340012061356,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 7.98324109263504e-05,
+      "max_weft": 0.00010996490525516656,
+      "compression": 5.816761567289941e-05,
+      "max_shear_rad": 0.0004858493144497374
+    },
+    {
+      "lam": 0.25,
+      "iteration": 44,
+      "energy_J": -0.00024740491808961665,
+      "residual_before": 26.03514240498109,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0012791006937493046,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9997941739104076,
+          "material_chord_edge_max_bound": 1.0003931567345754,
+          "material_chord_face_min_bound": 0.9999562077715148,
+          "material_chord_face_max_bound": 1.0003360280721447,
+          "total_area_ratio": 1.0001100980569682,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "54951a5773e279a528b8b47f9ea6e8fcd1e43a1448f929abc881c669d8c921e5",
+        "exact_face_count": 150,
+        "true_area_lower": 0.999957403867126,
+        "true_area_upper": 1.0003360280721447,
+        "exact_total_interval": [
+          1.0001100980569677,
+          1.0001100980569677
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.02275228819137546,
+          "proof_leaves": 52,
+          "broad_s": 0.008116090000839904,
+          "wall_s": 0.01529911100078607
+        }
+      },
+      "model_ratio": 0.8064352215319941,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.0002568775252009825,
+      "max_weft": 0.000319524224954959,
+      "compression": 3.827273573253631e-05,
+      "max_shear_rad": 0.00046938602168008294
+    },
+    {
+      "lam": 0.25,
+      "iteration": 45,
+      "energy_J": -0.00025477193822239815,
+      "residual_before": 95.69159989431444,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0013001417185755744,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9996354722849391,
+          "material_chord_edge_max_bound": 1.0003931567345754,
+          "material_chord_face_min_bound": 0.9999139832443951,
+          "material_chord_face_max_bound": 1.0003360280721447,
+          "total_area_ratio": 1.000081711233495,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "b0df878162bfbf17ae9b35968d9e52be76b70f2fdf4ae3efaf6d65d98e1b8351",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999766984386165,
+        "true_area_upper": 1.0003360280721447,
+        "exact_total_interval": [
+          1.0000817112334948,
+          1.0000817112334948
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 52,
+          "lower_m": 0.022770394510633236,
+          "proof_leaves": 52,
+          "broad_s": 0.010154331001103856,
+          "wall_s": 0.02022862200101372
+        }
+      },
+      "model_ratio": 1.3162730822130444,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.00016940757403682838,
+      "max_weft": 0.00026012312875711707,
+      "compression": 8.27767517643796e-05,
+      "max_shear_rad": 0.0008299078931827234
+    },
+    {
+      "lam": 0.25,
+      "iteration": 46,
+      "energy_J": -0.0002594848484878802,
+      "residual_before": 52.945164478619965,
+      "proof": {
+        "passed": true,
+        "step_m": 0.000672195542142096,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9996354722849391,
+          "material_chord_edge_max_bound": 1.0003727708478318,
+          "material_chord_face_min_bound": 0.9999585682840139,
+          "material_chord_face_max_bound": 1.0002968434414798,
+          "total_area_ratio": 1.0000301615528313,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "96235ad1cd6b40feac7509f86b6b18c8518b4cb5ba8806c3e195314d91d133f5",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999753766992816,
+        "true_area_upper": 1.0002968434414803,
+        "exact_total_interval": [
+          1.000030161552831,
+          1.000030161552831
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.022763004162272997,
+          "proof_leaves": 48,
+          "broad_s": 0.008063171997491736,
+          "wall_s": 0.014382831999682821
+        }
+      },
+      "model_ratio": 1.1346095994438528,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 9.532479074136901e-05,
+      "max_weft": 0.00010960796930370442,
+      "compression": 3.86600883521826e-05,
+      "max_shear_rad": 0.0003784236517575103
+    },
+    {
+      "lam": 0.25,
+      "iteration": 47,
+      "energy_J": -0.0002645298023018399,
+      "residual_before": 30.789759035428105,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0013627973777517533,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9998019892267157,
+          "material_chord_edge_max_bound": 1.0004032869813473,
+          "material_chord_face_min_bound": 0.9999600558543156,
+          "material_chord_face_max_bound": 1.000376581516107,
+          "total_area_ratio": 1.000110337550235,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "a2430f419b82a12f792df379d1efd49231a80b012db6132bc6f6a37535ab7767",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999684718513072,
+        "true_area_upper": 1.0003765815161072,
+        "exact_total_interval": [
+          1.0001103375502347,
+          1.0001103375502347
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.022761557869630362,
+          "proof_leaves": 48,
+          "broad_s": 0.008737239004403818,
+          "wall_s": 0.021775386994704604
+        }
+      },
+      "model_ratio": 0.8338729640959208,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.00022629965527931617,
+      "max_weft": 0.00037374434418735447,
+      "compression": 4.244906713524177e-05,
+      "max_shear_rad": 0.0005540908853721449
+    },
+    {
+      "lam": 0.25,
+      "iteration": 48,
+      "energy_J": -0.00027111729576936486,
+      "residual_before": 79.79545329278979,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0010917377454695996,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9997177291277268,
+          "material_chord_edge_max_bound": 1.0004032869813473,
+          "material_chord_face_min_bound": 0.9999344139356733,
+          "material_chord_face_max_bound": 1.000376581516107,
+          "total_area_ratio": 1.000078194682392,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "399bd9030baf9a1fedc048bc1df446b050bcacffc62a7a8c63e1381b492a6ead",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999870289752495,
+        "true_area_upper": 1.0003765815161072,
+        "exact_total_interval": [
+          1.0000781946823916,
+          1.0000781946823916
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.02274664337932886,
+          "proof_leaves": 48,
+          "broad_s": 0.011583252999116667,
+          "wall_s": 0.025847835997410584
+        }
+      },
+      "model_ratio": 1.2805722572163054,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.0002023167552118732,
+      "max_weft": 0.0002238269155723227,
+      "compression": 6.637502588990873e-05,
+      "max_shear_rad": 0.0006695439517424351
+    },
+    {
+      "lam": 0.25,
+      "iteration": 49,
+      "energy_J": -0.0002749407253679975,
+      "residual_before": 77.08402697593267,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0017304340582312105,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9997175722976893,
+          "material_chord_edge_max_bound": 1.0006632046934425,
+          "material_chord_face_min_bound": 0.9999430166480476,
+          "material_chord_face_max_bound": 1.0006001280409933,
+          "total_area_ratio": 1.0001768819418007,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "2dc99473d9021c2218c037488250eb8bf840d4600da538fd7c292aaad847bd79",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999831550712366,
+        "true_area_upper": 1.0006001280409933,
+        "exact_total_interval": [
+          1.0001768819418004,
+          1.0001768819418004
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.02270329029840537,
+          "proof_leaves": 48,
+          "broad_s": 0.00729575000150362,
+          "wall_s": 0.016375503997551277
+        }
+      },
+      "model_ratio": 0.6706021278107969,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.00042443519894685977,
+      "max_weft": 0.0005949288067716996,
+      "compression": 6.0853534570082246e-05,
+      "max_shear_rad": 0.000790147319864056
+    },
+    {
+      "lam": 0.25,
+      "iteration": 50,
+      "energy_J": -0.00028358661831013454,
+      "residual_before": 133.24472364387938,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0010122960221413796,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.999696699515006,
+          "material_chord_edge_max_bound": 1.0006632046934425,
+          "material_chord_face_min_bound": 0.9999279075378222,
+          "material_chord_face_max_bound": 1.0006001280409933,
+          "total_area_ratio": 1.000044883390881,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "39a272267f47a830be2aa49de15d8e011a249a80c6537d76f837d1dbadc3ee57",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999506724109904,
+        "true_area_upper": 1.0006001280409933,
+        "exact_total_interval": [
+          1.0000448833908806,
+          1.0000448833908806
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.022733347521591382,
+          "proof_leaves": 48,
+          "broad_s": 0.013436123001156375,
+          "wall_s": 0.03489149599772645
+        }
+      },
+      "model_ratio": 1.086635925028551,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.0003277755166162244,
+      "max_weft": 0.00018781323381555914,
+      "compression": 7.106821289248888e-05,
+      "max_shear_rad": 0.0006533485244324107
+    },
+    {
+      "lam": 0.25,
+      "iteration": 51,
+      "energy_J": -0.00028797360596108677,
+      "residual_before": 85.09720791108138,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0007014476081159965,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.999696699515006,
+          "material_chord_edge_max_bound": 1.000326948145277,
+          "material_chord_face_min_bound": 0.9999506724109911,
+          "material_chord_face_max_bound": 1.0003645558413006,
+          "total_area_ratio": 1.0000322663084078,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "d38989fb0c219c2e67031a25635ee5e0e4e8535bd1ccf3a86b926373cebb02d6",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999506724109904,
+        "true_area_upper": 1.0003645558413008,
+        "exact_total_interval": [
+          1.0000322663084074,
+          1.0000322663084074
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.022715594338580194,
+          "proof_leaves": 48,
+          "broad_s": 0.015316720004193485,
+          "wall_s": 0.03246260000014445
+        }
+      },
+      "model_ratio": 1.0249124062119102,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00010113425709601387,
+      "max_weft": 0.00010719864716790539,
+      "compression": 3.4686042581943966e-05,
+      "max_shear_rad": 0.00027529319285646053
+    },
+    {
+      "lam": 0.25,
+      "iteration": 52,
+      "energy_J": -0.0002923881442484568,
+      "residual_before": 29.144371454738796,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0013234920884767415,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9998542887874046,
+          "material_chord_edge_max_bound": 1.0003927477603924,
+          "material_chord_face_min_bound": 0.9999660908808234,
+          "material_chord_face_max_bound": 1.0003428626519182,
+          "total_area_ratio": 1.000113146425273,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "0744aca4db52756898d5985bdb2c34897b7431a2cb6d5984507cd9d80fe871ba",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999704080700573,
+        "true_area_upper": 1.0003428626519186,
+        "exact_total_interval": [
+          1.0001131464252728,
+          1.0001131464252728
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.022621756436622044,
+          "proof_leaves": 48,
+          "broad_s": 0.017478332003520336,
+          "wall_s": 0.038201590003154706
+        }
+      },
+      "model_ratio": 0.7891323532253093,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.00022532914780160063,
+      "max_weft": 0.00033968592722644075,
+      "compression": 3.272852189184494e-05,
+      "max_shear_rad": 0.0004490703046617958
+    },
+    {
+      "lam": 0.25,
+      "iteration": 53,
+      "energy_J": -0.00029897497367591293,
+      "residual_before": 94.1259716608991,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0010604091074800216,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9997429783173679,
+          "material_chord_edge_max_bound": 1.0003927477603924,
+          "material_chord_face_min_bound": 0.9999455536218335,
+          "material_chord_face_max_bound": 1.0003428626519182,
+          "total_area_ratio": 1.0000674022132598,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "e26f32498c114c2993af66fd4a2835a0222e11c178afa29c91760a75402fbbf8",
+        "exact_face_count": 150,
+        "true_area_lower": 0.999985490837427,
+        "true_area_upper": 1.0003428626519186,
+        "exact_total_interval": [
+          1.0000674022132598,
+          1.0000674022132598
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.02259296456515733,
+          "proof_leaves": 48,
+          "broad_s": 0.013190532001317479,
+          "wall_s": 0.04548588000034215
+        }
+      },
+      "model_ratio": 1.3247640155815106,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.0001597467070306724,
+      "max_weft": 0.000220931456555995,
+      "compression": 5.612405110400065e-05,
+      "max_shear_rad": 0.0005998691109470396
+    },
+    {
+      "lam": 0.25,
+      "iteration": 54,
+      "energy_J": -0.0003029564762720365,
+      "residual_before": 50.27957399045382,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0006400487984138633,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9997429783173679,
+          "material_chord_edge_max_bound": 1.0003308017870916,
+          "material_chord_face_min_bound": 0.9999664886934226,
+          "material_chord_face_max_bound": 1.0002455184640546,
+          "total_area_ratio": 1.000030693417327,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "432ac945d6b97d5ee7257cd6317915f98ce6dbf5f9619d0d26194a7d512f79ab",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999790778399421,
+        "true_area_upper": 1.0002455184640544,
+        "exact_total_interval": [
+          1.0000306934173269,
+          1.0000306934173269
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.02259298668196958,
+          "proof_leaves": 48,
+          "broad_s": 0.018409737000183668,
+          "wall_s": 0.042054041994560976
+        }
+      },
+      "model_ratio": 1.1351442630188626,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 8.262156165228518e-05,
+      "max_weft": 0.0001107804539155488,
+      "compression": 3.2697490572330956e-05,
+      "max_shear_rad": 0.0003421532335220434
+    },
+    {
+      "lam": 0.25,
+      "iteration": 55,
+      "energy_J": -0.00030708456797451736,
+      "residual_before": 28.068226437933127,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0012889589300546054,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9998573667157928,
+          "material_chord_edge_max_bound": 1.0004204484749049,
+          "material_chord_face_min_bound": 0.999964460060593,
+          "material_chord_face_max_bound": 1.0003835757722306,
+          "total_area_ratio": 1.000113813450351,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "a763cffefe6a0c8b200c5553bbae2fec53e81fa95e36e0086de1493747aea5f5",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999717689235567,
+        "true_area_upper": 1.0003835757722306,
+        "exact_total_interval": [
+          1.0001138134503509,
+          1.0001138134503509
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.022496519719116714,
+          "proof_leaves": 48,
+          "broad_s": 0.016181114995561074,
+          "wall_s": 0.03966050099552376
+        }
+      },
+      "model_ratio": 0.7621216320016528,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.0002827340698934311,
+      "max_weft": 0.00037587958463736193,
+      "compression": 2.476217328262198e-05,
+      "max_shear_rad": 0.0004341736770643563
+    },
+    {
+      "lam": 0.25,
+      "iteration": 56,
+      "energy_J": -0.0003130576131102929,
+      "residual_before": 88.63152945769158,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0009932902168121468,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9997541423451042,
+          "material_chord_edge_max_bound": 1.0004204484749049,
+          "material_chord_face_min_bound": 0.9999437136999907,
+          "material_chord_face_max_bound": 1.0003835757722306,
+          "total_area_ratio": 1.000066159841975,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "8722e8b19ceaf3cb23c5056a9292d2f2bfcad0aaf9eada1fec6a34ac0109e937",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999874885554837,
+        "true_area_upper": 1.0003835757722306,
+        "exact_total_interval": [
+          1.0000661598419749,
+          1.0000661598419749
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.02247126215979644,
+          "proof_leaves": 48,
+          "broad_s": 0.018280597003467847,
+          "wall_s": 0.03088577799644554
+        }
+      },
+      "model_ratio": 1.2492968656443646,
+      "radius_m": 0.011481983169296148,
+      "max_warp": 0.00022563096886352163,
+      "max_weft": 0.00019023600820977649,
+      "compression": 5.709892683092299e-05,
+      "max_shear_rad": 0.0005665524159271054
+    },
+    {
+      "lam": 0.25,
+      "iteration": 57,
+      "energy_J": -0.000317087558479717,
+      "residual_before": 71.05901976380368,
+      "proof": {
+        "passed": true,
+        "step_m": 0.000691467571626929,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9997541423451042,
+          "material_chord_edge_max_bound": 1.0002807033303567,
+          "material_chord_face_min_bound": 0.9999614466311805,
+          "material_chord_face_max_bound": 1.0002307424361199,
+          "total_area_ratio": 1.0000312132302982,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "1352a8667cab19ca5940e7287d1f01521192037839f1c213bba37c9abef78b57",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999779890998237,
+        "true_area_upper": 1.0002307424361196,
+        "exact_total_interval": [
+          1.000031213230298,
+          1.000031213230298
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.022467462462640614,
+          "proof_leaves": 48,
+          "broad_s": 0.01310194799589226,
+          "wall_s": 0.023185603000456467
+        }
+      },
+      "model_ratio": 1.1018749060105646,
+      "radius_m": 0.002870495792324037,
+      "max_warp": 0.00010015195837165258,
+      "max_weft": 0.00011048950973990834,
+      "compression": 2.7656116333041325e-05,
+      "max_shear_rad": 0.0002987759671549934
+    },
+    {
+      "lam": 0.25,
+      "iteration": 58,
+      "energy_J": -0.0003207854546552461,
+      "residual_before": 27.037239765119374,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0012891735194395604,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9998757055761096,
+          "material_chord_edge_max_bound": 1.0003892493853093,
+          "material_chord_face_min_bound": 0.9999740410058439,
+          "material_chord_face_max_bound": 1.0003532575662595,
+          "total_area_ratio": 1.0001164636458364,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "cbebcd7a01daa609c80fd8beab2953e781982cdf7748d6acdaef7964c40fd536",
+        "exact_face_count": 150,
+        "true_area_lower": 0.999977840768396,
+        "true_area_upper": 1.0003532575662597,
+        "exact_total_interval": [
+          1.0001164636458362,
+          1.0001164636458362
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.022365203202072366,
+          "proof_leaves": 48,
+          "broad_s": 0.01260929799900623,
+          "wall_s": 0.03010455500043463
+        }
+      },
+      "model_ratio": 0.721058628515438,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.0002381044504915497,
+      "max_weft": 0.0003457111237183952,
+      "compression": 2.6111634459202726e-05,
+      "max_shear_rad": 0.00039983199195149974
+    },
+    {
+      "lam": 0.25,
+      "iteration": 59,
+      "energy_J": -0.000326986902559077,
+      "residual_before": 101.49710267324083,
+      "proof": {
+        "passed": true,
+        "step_m": 0.0009500383900265585,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9997741762554956,
+          "material_chord_edge_max_bound": 1.0003892493853093,
+          "material_chord_face_min_bound": 0.9999536003471853,
+          "material_chord_face_max_bound": 1.0003532575662595,
+          "total_area_ratio": 1.0000572117512592,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "5881bbb2304c0dc838c7dd8363724b8d7f7180fd515934ca005a89dd6566c3f0",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999866635895744,
+        "true_area_upper": 1.0003532575662597,
+        "exact_total_interval": [
+          1.0000572117512587,
+          1.0000572117512587
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.02234147299238321,
+          "proof_leaves": 48,
+          "broad_s": 0.012439079997420777,
+          "wall_s": 0.021120122997672297
+        }
+      },
+      "model_ratio": 1.306766076916397,
+      "radius_m": 0.005740991584648074,
+      "max_warp": 0.00014103947090871038,
+      "max_weft": 0.0001878082515263113,
+      "compression": 4.89071628361204e-05,
+      "max_shear_rad": 0.0005236526158821736
+    }
+  ],
+  "accepted_segments": 61,
+  "last_residual": 43.74303040625459,
+  "last_energy": {
+    "mem_J": 7.218321190736664e-07,
+    "bend_J": 1.7230818221596437e-05,
+    "gravity_J": -0.0003449395528997471,
+    "energy_J": -0.000326986902559077,
+    "max_warp_tensile": 0.00014103947090871038,
+    "max_weft_tensile": 0.0001878082515263113,
+    "max_compression": 4.89071628361204e-05,
+    "max_shear_rad": 0.0005236526158821736,
+    "max_curvature_m_inv": 13.446406286144786
+  },
+  "ideal_weight": 0.027844551102151272,
+  "pin_reaction_N": [
+    0.019046483111026753,
+    -5.006996342798303e-07,
+    0.11627774808753501
+  ],
+  "wall_s": 43.90030514600221,
+  "source_sha256": "c6d01b0d21e0cf5ecbc6f989724d8ad3c1713227ec3ba364da6435d0b8b4a717"
+}

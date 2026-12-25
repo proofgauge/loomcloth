@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "name": "SPD",
+      "step": [
+        0.5,
+        0.09999999999999999
+      ],
+      "kind": "interior",
+      "shift": 0.0,
+      "stationarity": 0.0,
+      "comp": 0.0,
+      "predicted_reduction_J": 0.265,
+      "step_norm_m": 0.5099019513592785,
+      "min_eigen": 2.0,
+      "max_eigen": 3.0
+    },
+    {
+      "name": "bound",
+      "step": [
+        0.0964547583839093,
+        0.026390899664499496
+      ],
+      "kind": "boundary",
+      "shift": 8.367554869815747,
+      "stationarity": 0.0,
+      "comp": 1.1612315095354745e-16,
+      "predicted_reduction_J": 0.0940237884907083,
+      "step_norm_m": 0.09999999999999999,
+      "min_eigen": 2.0,
+      "max_eigen": 3.0
+    },
+    {
+      "name": "negative_mode",
+      "step": [
+        -0.699744302332043,
+        0.018918545235863258
+      ],
+      "kind": "boundary",
+      "shift": 2.2858186902465065,
+      "stationarity": 0.0,
+      "comp": 1.5226611240181143e-15,
+      "predicted_reduction_J": 0.6309459366053904,
+      "step_norm_m": 0.6999999999999993,
+      "min_eigen": -2.0,
+      "max_eigen": 3.0
+    },
+    {
+      "name": "hard",
+      "step": [
+        -0.6928203230275508,
+        0.1
+      ],
+      "kind": "hard_case",
+      "shift": 2.0,
+      "stationarity": 0.0,
+      "comp": 0.0,
+      "predicted_reduction_J": 0.5149999999999999,
+      "step_norm_m": 0.7,
+      "min_eigen": -2.0,
+      "max_eigen": 3.0
+    }
+  ],
+  "hessian": {
+    "asymmetry": 1.3545272703443645e-10,
+    "directional_relative_err": 4.551433647511867e-09,
+    "fd_step_m": 3e-08,
+    "n_free_dof": 162
+  },
+  "geometry_model": {
+    "kind": "interior",
+    "shift": 0.0,
+    "stationarity": 1.6786349735944365e-13,
+    "comp": 0.0,
+    "predicted_reduction_J": 5.25257940864383e-05,
+    "step_norm_m": 0.05312505600108676,
+    "min_eigen": 0.03223321603826313,
+    "max_eigen": 27376.957327803313
+  },
+  "scope": "research numerical unit only"
+}

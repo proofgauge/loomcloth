@@ -1,0 +1,104 @@
+{
+  "source_sha": "9c0928707a756dd8fd83870579e1d62ede2a2bbcf63f998d6494c5091ba4e63a",
+  "input_npz_sha": "1af2b7c9dd9a5da7d959bcda4f804f308f6264f7938490c639bb49d67420b681",
+  "input_evidence_sha": "3742a465e539d6323333a776fb07c4e9699e94da1f22fbeec5b051b770909777",
+  "scope": "frozen xy block diagnostic only; no cloth advance",
+  "initial_residual": {
+    "xy": 30.53876183573733,
+    "z": 31.31831308775468,
+    "full": 43.74303040625458
+  },
+  "final_residual": {
+    "xy": 0.017126346224290084,
+    "z": 1.6110808409173065,
+    "full": 1.611171867835896
+  },
+  "initial_energy_J": -0.000326986902559077,
+  "final_energy_J": -0.00032765242597202436,
+  "accepted": [
+    {
+      "energy_J": -0.00032765242597202436,
+      "residual": {
+        "xy": 0.017126346224290084,
+        "z": 1.6110808409173065,
+        "full": 1.611171867835896
+      },
+      "proof": {
+        "passed": true,
+        "step_m": 1.6641919972995128e-05,
+        "legacy": {
+          "material_chord_edge_min_bound": 0.9997741762554956,
+          "material_chord_edge_max_bound": 1.0002859635091532,
+          "material_chord_face_min_bound": 0.9999486517394355,
+          "material_chord_face_max_bound": 1.000209425447281,
+          "total_area_ratio": 0.9999987043057272,
+          "material_gate": true
+        },
+        "edge_proof_sha256": "9f04e2f27dab5fbcdd48c9505aa0a7693bf985c7ba6c2bd583612e913eebb32b",
+        "exact_face_count": 150,
+        "true_area_lower": 0.9999486561856925,
+        "true_area_upper": 1.000209425447281,
+        "exact_total_interval": [
+          0.9999987043057269,
+          0.9999987043057269
+        ],
+        "guard": {
+          "passed": true,
+          "graph": {
+            "certified": true,
+            "reason": null
+          },
+          "vf": 0,
+          "ee": 48,
+          "lower_m": 0.02240117317046494,
+          "proof_leaves": 48,
+          "broad_s": 0.01295881500118412,
+          "wall_s": 0.019835004000924528
+        }
+      }
+    }
+  ],
+  "attempts": [
+    {
+      "it": 0,
+      "attempt": 0,
+      "model": {
+        "kind": "interior",
+        "shift": 0.0,
+        "stationarity": 4.738004293018371e-16,
+        "comp": 0.0,
+        "predicted_reduction_J": 6.651889815220991e-07,
+        "step_norm_m": 5.8790329807880006e-05,
+        "min_eigen": 25.6362272254799,
+        "max_eigen": 22925.489321589048
+      },
+      "radius": 0.09185586535436918,
+      "hessian_asymmetry": 1.2905199103081755e-10,
+      "model_ratio": 1.0005027615227686,
+      "actual_reduction_J": 6.65523412947378e-07,
+      "accepted": true
+    }
+  ],
+  "z_fixed_bytes": true,
+  "max_full_move_m": 1.6641919972995128e-05,
+  "pin_reaction_N": [
+    4.486811720039502e-06,
+    -6.753233948615656e-10,
+    0.021261184296296944
+  ],
+  "diagnostic_support": true,
+  "schur": {
+    "xy_min_eigen": 25.541870916203514,
+    "xy_max_eigen": 22923.71539587063,
+    "reduced_min_eigen": -0.012886544656777525,
+    "reduced_max_eigen": 1575.0112545694021,
+    "hessian_audit": {
+      "asymmetry": 1.0824533415336807e-10,
+      "directional_relative_err": 4.317525540505665e-09,
+      "fd_step_m": 3e-08,
+      "n_free_dof": 162
+    }
+  },
+  "stop": null,
+  "wall_s": 1.4583695999972406
+}
