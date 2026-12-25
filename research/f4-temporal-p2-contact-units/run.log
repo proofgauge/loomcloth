@@ -1,0 +1,1 @@
+UNIT_SCREEN_GO_EXPECTED_CLASSIFICATIONS_ONLY [('affine_common_clear', 'CLEAR'), ('curved_time_space_clear', 'CLEAR'), ('curvature_changes_clear', 'CLEAR'), ('interior_time_overlap', 'NEGATIVE_ACTUAL_OFFSET_OVERLAP'), ('guard_only_hold', 'HOLD_GUARD'), ('affine_cross_negative', 'NEGATIVE_ACTUAL_OFFSET_OVERLAP')] 4.00330688199756 62
