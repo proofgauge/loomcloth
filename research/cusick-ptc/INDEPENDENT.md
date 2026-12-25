@@ -1,0 +1,9 @@
+# Independent fixed-load PTC readback — HOLD
+
+Source/same F4, old zero-root pose and material arrays exact. Independent analytic gradient: probe center symmetry1.64e-21m; Newton max node motion.076794743446m, epsilon.000390651738 (30um); initial normalized r.02499999999959. Second directional defect estimate73061.56186677 vs saved73061.56191513; alpha1.7108859543e-7, tau1.7108862470e-7. First actual displacement matches alpha*probe direction to8.70e-18m. 31 observed residual and SER steps agree (max2.43e-17/2.12e-22); residual reduction fraction5.30305e-6, tau final1.710895e-7, max node sag .4073um. Final old normalized residual .99999469693052, independent freeL2/grav.99999469670895; freeInf3.74110e-5N vs2.78446e-8N limit; pinZ.00136675263N vs weight.00278445511N, net−.00141770248N (50.9149% imbalance). Source capped exactly32 solves.
+
+Actual D matrix not stored so no byte identity claimed. Independent ideal-flat limiting Hessian via rest LS stencils mass-congruent min/max .01407684470156/632600.744542715, condition44,939,100.91 versus reported actual D .01407684549207/632600.744542717, near-flat stored q0 difference1.13993e-11m. Numerical spectrum agreement, not rigorous Hessian interval.
+
+Independent exact geometry all33 archived chords (2 probes+31 updates) PASS: 7920 edge,4950 projected face,33 total, graph/boundary/pins, VF0 and EE1848 separating-axis checks; separation lower22.7810769mm>.440mm, probe max30um, accepted max13.1387nm. The frozen numerical step stagnates, not geometry/contact rejection. No equilibrated positive load, no same-load success, no retune.
+
+Evidence compressed Base64+gzip decoded SHA25634432ad915dd4217dd46bd4d9ce2c8bc7ad34712ad40a8436c6a5327ec92938c. NPZ decoded SHA2564fc90d38b8ad38111fa9e3b3532cebb44e0e11a4975916f4946932b4c1bc91cc. No dynamic cloth, real curtain, drape, or production claim.
