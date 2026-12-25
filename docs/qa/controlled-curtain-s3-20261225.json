@@ -1,0 +1,1642 @@
+{
+  "status": "HOLD: guide release shifts instability into settling, no static artistic gain",
+  "base_b0_material_sha256": "8142bdbaaeea505fccfaeef79bd4898c4b305c355aeb3c17ab9b0015e2886903",
+  "rest_sha256": "6eabdf75e66085b75b460b351a41c856cb0b6e3e4593b91ca8e203548386c5b2",
+  "constraint_targets_sha256": "11f91b4c347c8d6e6e4fde94720c34d68f687fa8c924caa63ab67f1ac36cd6c8",
+  "material_mass_sha256": "fdcbdacb262b7b79bc152681a8c71f5ad4d9ec7a9c2000b6e68541c4c0bc042c",
+  "params": {
+    "gravity": 9.81,
+    "damping": 1.3,
+    "wind": [
+      0,
+      0,
+      0
+    ],
+    "wind_speed": 1,
+    "turbulence": 0,
+    "structural": 1,
+    "shear": 0.97,
+    "bending": 0.018,
+    "drag": 1.1,
+    "tangent_drag": 0.04,
+    "substeps": 1,
+    "iterations": 8,
+    "seed": 20261225,
+    "mass": 2.5
+  },
+  "initial": {
+    "material_chord_edge_min_bound": 0.999999999999999,
+    "material_chord_edge_max_bound": 1.0000000000000033,
+    "material_chord_face_min_bound": 0.9999999999999988,
+    "material_chord_face_max_bound": 1.0000000000000033,
+    "total_area_ratio": 1.0000000000000007,
+    "material_gate": true
+  },
+  "initial_arc_spans": [
+    {
+      "start": 0,
+      "end": 3,
+      "rest_arc_m": 1.62,
+      "target_chord_m": 1.3502314616390778,
+      "amplitude_rad": 0.8341674150304825,
+      "max_abs_angle_rad": 0.7409265744936042
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "rest_arc_m": 1.62,
+      "target_chord_m": 1.3506846412097828,
+      "amplitude_rad": 0.8334343491216163,
+      "max_abs_angle_rad": 0.753616405465735
+    },
+    {
+      "start": 6,
+      "end": 10,
+      "rest_arc_m": 2.16,
+      "target_chord_m": 1.8002499826412999,
+      "amplitude_rad": 0.8342010323587159,
+      "max_abs_angle_rad": 0.787366383509944
+    },
+    {
+      "start": 10,
+      "end": 14,
+      "rest_arc_m": 2.16,
+      "target_chord_m": 1.8004443895883038,
+      "amplitude_rad": 0.8339653055074869,
+      "max_abs_angle_rad": 0.7927020419096085
+    },
+    {
+      "start": 14,
+      "end": 17,
+      "rest_arc_m": 1.6200000000000028,
+      "target_chord_m": 1.3508530638081988,
+      "amplitude_rad": 0.8331617729636334,
+      "max_abs_angle_rad": 0.7570798446769903
+    },
+    {
+      "start": 17,
+      "end": 20,
+      "rest_arc_m": 1.6200000000000028,
+      "target_chord_m": 1.350148140020199,
+      "amplitude_rad": 0.8343021390960039,
+      "max_abs_angle_rad": 0.737340578000739
+    }
+  ],
+  "guide_end_tick": 288,
+  "guide_off_exact_one_step": true,
+  "guide_dofs": "x,z independent point XPBD constraints; no y nor row lock; no guide pass after t=2s",
+  "guide_measurements": {
+    "max_per_projection_m": 0.04324579253527994,
+    "sum_mass_displacement_kg_m": 3610.476121125773,
+    "sum_provisional_kinetic_change_J": -409925.9649153536,
+    "guide_update_count": 2304
+  },
+  "source_force_not_calibrated": true,
+  "same_initial_conditions_as_B0": false,
+  "thin_only": true,
+  "no_self_collision_solver": true,
+  "represented_projected_graph_only": true,
+  "causal": {
+    "0": {
+      "tick": 0,
+      "mean_depth_delta_m": 0,
+      "rms_delta_m": 0,
+      "hem_mean_depth_delta_m": 0,
+      "rms_delta_speed_m_s": 0
+    },
+    "48": {
+      "tick": 288,
+      "mean_depth_delta_m": 0,
+      "rms_delta_m": 0,
+      "hem_mean_depth_delta_m": 0,
+      "rms_delta_speed_m_s": 0
+    },
+    "96": {
+      "tick": 576,
+      "mean_depth_delta_m": 0,
+      "rms_delta_m": 0,
+      "hem_mean_depth_delta_m": 0,
+      "rms_delta_speed_m_s": 0
+    },
+    "108": {
+      "tick": 648,
+      "mean_depth_delta_m": 0.03271054155180018,
+      "rms_delta_m": 0.03476118266796018,
+      "hem_mean_depth_delta_m": 0.03831168786651483,
+      "rms_delta_speed_m_s": 0.21527055830065012
+    },
+    "120": {
+      "tick": 720,
+      "mean_depth_delta_m": 0.15420548418259833,
+      "rms_delta_m": 0.17177413921920487,
+      "hem_mean_depth_delta_m": 0.2253386544956594,
+      "rms_delta_speed_m_s": 0.23001900658327323
+    },
+    "143": {
+      "tick": 858,
+      "mean_depth_delta_m": 0.19463918256314985,
+      "rms_delta_m": 0.2331379964493256,
+      "hem_mean_depth_delta_m": 0.4218231342309704,
+      "rms_delta_speed_m_s": 0.05502415448197615
+    }
+  },
+  "summary": {
+    "control": {
+      "tick_count": 865,
+      "projected_graph_uncertified_ticks": [],
+      "material_hold_ticks": [],
+      "pin_fail_ticks": [],
+      "maximum_edge_bound": 1.0412842563612372,
+      "minimum_edge_bound": 0.9892294884572965,
+      "maximum_area_bound": 1.0714176303466312,
+      "minimum_area_bound": 0.9887734367822313,
+      "total_area_min": 1.0000000000000007,
+      "total_area_max": 1.0032009466210217,
+      "max_pin_error_m": 0,
+      "max_step_m": 0.04248891402277407,
+      "pulse_work_J": 0,
+      "final": {
+        "material_chord_edge_min_bound": 0.9950211133447916,
+        "material_chord_edge_max_bound": 1.0327915473636855,
+        "material_chord_face_min_bound": 0.9963492790408561,
+        "material_chord_face_max_bound": 1.0550800634275372,
+        "total_area_ratio": 1.001338398948572,
+        "material_gate": true,
+        "tick": 864,
+        "time_s": 6,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0009902581609795061,
+        "speed_max_m_s": 0.1425971751810489,
+        "speed_p95_m_s": 0.06295447413676201,
+        "hem_depth_mean_m": 0.040802567880702266,
+        "mean_depth_m": 0.00743232958257034,
+        "top_sag_m": 0.034684402389802936,
+        "hem_height_range_m": 0.07392291430691245,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0336346904562168,
+          0.8721856856969763,
+          0.5504699873270539
+        ],
+        "fold_vertical_station_widths_m": [
+          9.843159973534192,
+          10.407079705219559,
+          10.662150335736913
+        ],
+        "depth_range_m": 1.0954665897958162,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0,
+        "pulse_work_cumulative_J": 0
+      }
+    },
+    "pulse": {
+      "tick_count": 865,
+      "projected_graph_uncertified_ticks": [],
+      "material_hold_ticks": [],
+      "pin_fail_ticks": [],
+      "maximum_edge_bound": 1.0412842563612372,
+      "minimum_edge_bound": 0.9892294884572965,
+      "maximum_area_bound": 1.0714176303466312,
+      "minimum_area_bound": 0.9887734367822313,
+      "total_area_min": 1.0000000000000007,
+      "total_area_max": 1.0032009466210217,
+      "max_pin_error_m": 0,
+      "max_step_m": 0.04248891402277407,
+      "pulse_work_J": 53.716952886282044,
+      "final": {
+        "material_chord_edge_min_bound": 0.9951413298752705,
+        "material_chord_edge_max_bound": 1.0326431651844468,
+        "material_chord_face_min_bound": 0.9962227527622003,
+        "material_chord_face_max_bound": 1.0548275236167122,
+        "total_area_ratio": 1.0013382706794116,
+        "material_gate": true,
+        "tick": 864,
+        "time_s": 6,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.002193576995656512,
+        "speed_max_m_s": 0.3158750873745378,
+        "speed_p95_m_s": 0.11221374469863954,
+        "hem_depth_mean_m": 0.46391135301129827,
+        "mean_depth_m": 0.20051601652400397,
+        "top_sag_m": 0.04157801479542049,
+        "hem_height_range_m": 0.07811677803360695,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0334263207004788,
+          0.8743693927170242,
+          0.5096339037796729
+        ],
+        "fold_vertical_station_widths_m": [
+          9.842914180563623,
+          10.4079923567479,
+          10.663425985798721
+        ],
+        "depth_range_m": 1.2377365331659793,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0,
+        "pulse_work_cumulative_J": 53.716952886282044
+      }
+    }
+  },
+  "clock_S2": {
+    "max_internal_step": {
+      "tick": 87,
+      "node": 4,
+      "m": 0.07974854436477233,
+      "equivalent_speed_m_s": 11.483790388527215
+    },
+    "display_motion": {
+      "displacement_m": {
+        "max": 0.31388981389642684,
+        "p95": 0.02061996302995406,
+        "rms": 0.010569724906977019
+      },
+      "speed_m_s": {
+        "max": 7.533355533514244,
+        "p95": 0.4948791127188975,
+        "rms": 0.25367339776744846
+      },
+      "acceleration_m_s2": {
+        "max": 161.38588951677485,
+        "p95": 5.763117966334438,
+        "rms": 3.4691510860295005
+      },
+      "jerk_m_s3": {
+        "max": 6430.283216431832,
+        "p95": 167.48037005034647,
+        "rms": 115.95056039915005
+      }
+    },
+    "jerk_by_phase_m_s3": {
+      "formation": {
+        "max": 6430.283216431832,
+        "p95": 342.7478389548663,
+        "rms": 200.6010140842695
+      },
+      "hold": {
+        "max": 732.9961262707167,
+        "p95": 48.58875174075181,
+        "rms": 30.310751109187766
+      },
+      "pulse": {
+        "max": 56.739370550335444,
+        "p95": 6.769189467546661,
+        "rms": 3.820233852117668
+      },
+      "postpulse": {
+        "max": 68.43904287168436,
+        "p95": 4.592289324643017,
+        "rms": 2.587111780132536
+      }
+    }
+  },
+  "clock_S3": {
+    "max_internal_step": {
+      "tick": 289,
+      "node": 650,
+      "m": 0.04248891402277407,
+      "equivalent_speed_m_s": 6.118403619279466
+    },
+    "display_motion": {
+      "displacement_m": {
+        "max": 0.24088762952482703,
+        "p95": 0.04591424808848309,
+        "rms": 0.024686256410406185
+      },
+      "speed_m_s": {
+        "max": 5.781303108595849,
+        "p95": 1.101941954123594,
+        "rms": 0.5924701538497484
+      },
+      "acceleration_m_s2": {
+        "max": 100.24348531881083,
+        "p95": 13.157865507442272,
+        "rms": 6.994682222371324
+      },
+      "jerk_m_s3": {
+        "max": 3058.369739349835,
+        "p95": 314.21090736160284,
+        "rms": 155.9756984098335
+      }
+    },
+    "jerk_by_phase_m_s3": {
+      "formation": {
+        "max": 1152.0357265362863,
+        "p95": 108.92770677172972,
+        "rms": 62.394828805686885
+      },
+      "hold": {
+        "max": 3058.369739349835,
+        "p95": 569.089185151446,
+        "rms": 259.7787447422024
+      },
+      "pulse": {
+        "max": 298.6514315362548,
+        "p95": 40.578829008081684,
+        "rms": 21.543134875272596
+      },
+      "postpulse": {
+        "max": 106.26934551204039,
+        "p95": 11.660904385553243,
+        "rms": 5.917383673659047
+      }
+    }
+  },
+  "settle_S2": {
+    "288": {
+      "max": 1.2786657805979704,
+      "p95": 0.5313633471108287,
+      "rms": 0.2536688183226628
+    },
+    "432": {
+      "max": 0.6658104126478886,
+      "p95": 0.17134331936204275,
+      "rms": 0.08206581871941025
+    },
+    "576": {
+      "max": 0.20003478922980042,
+      "p95": 0.07240916979078457,
+      "rms": 0.03701738012722487
+    }
+  },
+  "settle_S3": {
+    "288": {
+      "max": 5.776596154355179,
+      "p95": 4.489399565521447,
+      "rms": 1.8616983760156038
+    },
+    "432": {
+      "max": 1.7167095494400535,
+      "p95": 0.8546990394259764,
+      "rms": 0.4274085045797947
+    },
+    "576": {
+      "max": 0.8992910037482895,
+      "p95": 0.34266156757882704,
+      "rms": 0.1816367119394409
+    }
+  },
+  "energy_window_S2": {
+    "release": {
+      "start_tick": 276,
+      "end_tick": 300,
+      "kinetic_peak_J": 17.983308303666355,
+      "kinetic_mean_J": 15.507367279231362,
+      "kinetic_end_J": 11.816080129377273,
+      "gravity_potential_start_J": -42788.44647760175,
+      "gravity_potential_end_J": -42792.13426475422,
+      "mass_rms_speed_m_s": 0.2531821884841148,
+      "mass_rms_end_speed_m_s": 0.22100435248025524,
+      "speed": {
+        "max": 1.3104569945179876,
+        "p95": 0.5440661444682037,
+        "rms": 0.2511600805970159
+      },
+      "accel": {
+        "max": 41.88204334453265,
+        "p95": 6.311440928270194,
+        "rms": 3.115278840173204
+      },
+      "jerk": {
+        "max": 2395.9594879115107,
+        "p95": 231.96027483148532,
+        "rms": 117.12137028158477
+      },
+      "mass_rms_displacement_m": 0.038577853228713474
+    },
+    "settle": {
+      "start_tick": 504,
+      "end_tick": 576,
+      "kinetic_peak_J": 0.4421531950163469,
+      "kinetic_mean_J": 0.3119748691616086,
+      "kinetic_end_J": 0.2756122894055674,
+      "gravity_potential_start_J": -42796.543505340356,
+      "gravity_potential_end_J": -42796.4696013505,
+      "mass_rms_speed_m_s": 0.03591070395999153,
+      "mass_rms_end_speed_m_s": 0.03375307950662311,
+      "speed": {
+        "max": 0.43916989651254146,
+        "p95": 0.08050684603642196,
+        "rms": 0.03986341441946687
+      },
+      "accel": {
+        "max": 3.6828479994691037,
+        "p95": 0.5850082355464798,
+        "rms": 0.28395005481843766
+      },
+      "jerk": {
+        "max": 88.04418496484743,
+        "p95": 9.325836216367607,
+        "rms": 5.057594143681061
+      },
+      "mass_rms_displacement_m": 0.01376245227523733
+    }
+  },
+  "energy_window_S3": {
+    "release": {
+      "start_tick": 276,
+      "end_tick": 300,
+      "kinetic_peak_J": 1468.8693337700015,
+      "kinetic_mean_J": 635.287362755088,
+      "kinetic_end_J": 1468.8693337700015,
+      "gravity_potential_start_J": -42891.73912035291,
+      "gravity_potential_end_J": -42861.93478881784,
+      "mass_rms_speed_m_s": 1.620500693662583,
+      "mass_rms_end_speed_m_s": 2.4640850572481283,
+      "speed": {
+        "max": 6.118403619279466,
+        "p95": 3.8447512071141436,
+        "rms": 1.7471602057121993
+      },
+      "accel": {
+        "max": 128.7117608722049,
+        "p95": 50.22044385630503,
+        "rms": 25.00758195871627
+      },
+      "jerk": {
+        "max": 10940.473738784358,
+        "p95": 1369.9702076048882,
+        "rms": 802.9905821852318
+      },
+      "mass_rms_displacement_m": 0.22423366845981973
+    },
+    "settle": {
+      "start_tick": 504,
+      "end_tick": 576,
+      "kinetic_peak_J": 17.165451931754944,
+      "kinetic_mean_J": 11.445981384551274,
+      "kinetic_end_J": 7.275666401457796,
+      "gravity_potential_start_J": -42785.56891035953,
+      "gravity_potential_end_J": -42796.60488801036,
+      "mass_rms_speed_m_s": 0.21751571075874476,
+      "mass_rms_end_speed_m_s": 0.17342052715532316,
+      "speed": {
+        "max": 1.3603385746903032,
+        "p95": 0.47665194283738005,
+        "rms": 0.22274070826577855
+      },
+      "accel": {
+        "max": 34.22776149046677,
+        "p95": 4.177923940469304,
+        "rms": 2.223072755877792
+      },
+      "jerk": {
+        "max": 1922.6192792545746,
+        "p95": 130.6932895659123,
+        "rms": 78.50105477516814
+      },
+      "mass_rms_displacement_m": 0.08315692545822066
+    }
+  },
+  "images": [
+    {
+      "frame": 0,
+      "oblique": false,
+      "name": "pulse_000.png",
+      "sha256": "9b01323bc92d93f923c72befd1593a0a0468def072d6803cc5b79517c194df4c",
+      "wall_s": 2.3176693369969144
+    },
+    {
+      "frame": 48,
+      "oblique": false,
+      "name": "pulse_048.png",
+      "sha256": "05c434c301c63b3bd6ce717409aab400be33ab8f91f07153063587b621f4950c",
+      "wall_s": 2.111302800003614
+    },
+    {
+      "frame": 96,
+      "oblique": false,
+      "name": "pulse_096.png",
+      "sha256": "a79cf19ac1111b56ee3ed66aa28d0578437184d8685a721921d04ddf5782ed8f",
+      "wall_s": 2.31220639100502
+    },
+    {
+      "frame": 96,
+      "oblique": true,
+      "name": "pulse_096_oblique.png",
+      "sha256": "b63b5cb96f420eadd28cde6b6ede616c95ee47be36f3000f796623cfc7eddfd9",
+      "wall_s": 2.2367529520051903
+    },
+    {
+      "frame": 108,
+      "oblique": false,
+      "name": "pulse_108.png",
+      "sha256": "d6f8f0a065888191fdc7379dba58044cbcb4ccd784458fda1b60b56d5fe3ebea",
+      "wall_s": 3.8755042139964644
+    },
+    {
+      "frame": 120,
+      "oblique": false,
+      "name": "pulse_120.png",
+      "sha256": "69581cf6b1b7a38bf864002d816a5c3e75d6696452161c21cddaab0314b93d3e",
+      "wall_s": 3.819723189000797
+    },
+    {
+      "frame": 143,
+      "oblique": false,
+      "name": "pulse_143.png",
+      "sha256": "ce720b9d1a68fb2afa2ac8f1fff7b2b5ac17c871f3b16071087700e5c837168e",
+      "wall_s": 5.57306400899688
+    }
+  ],
+  "wall_s": 75.01309779599978,
+  "maxrss_KiB": 404840,
+  "actual_npz_sha256": {
+    "control-actual.npz": "290b7f435aa3ef288aa03490e9ea08709519184c901f5ed6cb3924753a117395",
+    "material.npz": "2c00af18d5ca1416a4b5e751249b3edfd60f704a1c307a21cf08f42f3394d817",
+    "pulse-actual.npz": "38dbfbea750d7bb5acd32cd64871f559d9b0d35409233a64308eac8a5358c0b9"
+  },
+  "selected_actual_records": {
+    "control": [
+      {
+        "material_chord_edge_min_bound": 0.999999999999999,
+        "material_chord_edge_max_bound": 1.0000000000000033,
+        "material_chord_face_min_bound": 0.9999999999999988,
+        "material_chord_face_max_bound": 1.0000000000000033,
+        "total_area_ratio": 1.0000000000000007,
+        "material_gate": true,
+        "tick": 0,
+        "time_s": 0,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0,
+        "speed_max_m_s": 0,
+        "speed_p95_m_s": 0,
+        "hem_depth_mean_m": 0.001048604130419702,
+        "mean_depth_m": 0.001048604130419694,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0959759794147326,
+          1.0959759794147326,
+          1.0959759794147326
+        ],
+        "fold_vertical_station_widths_m": [
+          9,
+          9,
+          9
+        ],
+        "depth_range_m": 1.0959759794147326,
+        "guide_strength_previous": null,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9998065961148194,
+        "material_chord_edge_max_bound": 1.0003385136949803,
+        "material_chord_face_min_bound": 0.999806596114819,
+        "material_chord_face_max_bound": 1.0003385136949803,
+        "total_area_ratio": 1.0000194403404434,
+        "material_gate": true,
+        "tick": 1,
+        "time_s": 0.006944444444444444,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0004734541638065082,
+        "speed_max_m_s": 0.06817739958813718,
+        "speed_p95_m_s": 0.06752308998375156,
+        "hem_depth_mean_m": 0.001048604130419702,
+        "mean_depth_m": 0.001048604130419694,
+        "top_sag_m": 0.00024215538653820154,
+        "hem_height_range_m": 0.000004981439424511791,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0959759794147326,
+          1.0959759794147326,
+          1.0959759794147326
+        ],
+        "fold_vertical_station_widths_m": [
+          9,
+          9,
+          9
+        ],
+        "depth_range_m": 1.0959759794147326,
+        "guide_passes": 8,
+        "guide_displacement_max_m": 0.04324579253527994,
+        "guide_mass_displacement_kg_m": 14.911983411628153,
+        "guide_provisional_kinetic_change_J": -1826.3094038484176,
+        "guide_strength_previous": 1
+      },
+      {
+        "material_chord_edge_min_bound": 0.9975477618370698,
+        "material_chord_edge_max_bound": 1.0045617976896288,
+        "material_chord_face_min_bound": 0.998063451523172,
+        "material_chord_face_max_bound": 1.0045772740446473,
+        "total_area_ratio": 1.0009125293906735,
+        "material_gate": true,
+        "tick": 87,
+        "time_s": 0.6041666666666666,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0003898961142663778,
+        "speed_max_m_s": 0.0561450404543584,
+        "speed_p95_m_s": 0.05517819566647693,
+        "hem_depth_mean_m": 0.0010486007894889183,
+        "mean_depth_m": 0.0010486219103035261,
+        "top_sag_m": 0.002930438659665026,
+        "hem_height_range_m": 0.00014479308400083823,
+        "fold_vertical_station_depth_ranges_m": [
+          1.096218852093589,
+          1.0962068988817646,
+          1.0962448443223958
+        ],
+        "fold_vertical_station_widths_m": [
+          9.00058318736945,
+          9.000613390454333,
+          9.000596997667014
+        ],
+        "depth_range_m": 1.0962657319814486,
+        "guide_passes": 8,
+        "guide_displacement_max_m": 0.04309309378460047,
+        "guide_mass_displacement_kg_m": 14.363907668520804,
+        "guide_provisional_kinetic_change_J": -1726.2192779501981,
+        "guide_strength_previous": 0.7857476798268176
+      },
+      {
+        "material_chord_edge_min_bound": 0.9974179917421199,
+        "material_chord_edge_max_bound": 1.004321391880491,
+        "material_chord_face_min_bound": 0.9975095787815359,
+        "material_chord_face_max_bound": 1.006451456365294,
+        "total_area_ratio": 1.001283315857692,
+        "material_gate": true,
+        "tick": 144,
+        "time_s": 1,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.00005352707712166109,
+        "speed_max_m_s": 0.007707899105519197,
+        "speed_p95_m_s": 0.006178660545439101,
+        "hem_depth_mean_m": 0.0010488682992719955,
+        "mean_depth_m": 0.001048800016817324,
+        "top_sag_m": 0.0028074332542394735,
+        "hem_height_range_m": 0.000613775708380615,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0967700826547198,
+          1.0967003727368256,
+          1.0968611395581855
+        ],
+        "fold_vertical_station_widths_m": [
+          9.002035685852377,
+          9.002081261735434,
+          9.002085146022836
+        ],
+        "depth_range_m": 1.0969743931272589,
+        "guide_passes": 8,
+        "guide_displacement_max_m": 0.04284207246761672,
+        "guide_mass_displacement_kg_m": 13.830306284142244,
+        "guide_provisional_kinetic_change_J": -1594.3597764294368,
+        "guide_strength_previous": 0.505208249608839
+      },
+      {
+        "material_chord_edge_min_bound": 0.9906157124611331,
+        "material_chord_edge_max_bound": 1.0146321762557902,
+        "material_chord_face_min_bound": 0.994509646991897,
+        "material_chord_face_max_bound": 1.027060881161525,
+        "total_area_ratio": 1.0018016530379739,
+        "material_gate": true,
+        "tick": 287,
+        "time_s": 1.9930555555555556,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.03815159989111246,
+        "speed_max_m_s": 5.493830384320194,
+        "speed_p95_m_s": 4.194430281213453,
+        "hem_depth_mean_m": 0.001269499120346165,
+        "mean_depth_m": 0.0009944017051207157,
+        "top_sag_m": 0.009433492788673439,
+        "hem_height_range_m": 0.010954563599575806,
+        "fold_vertical_station_depth_ranges_m": [
+          1.1006904120967804,
+          1.1060372352986891,
+          1.114704078664361
+        ],
+        "fold_vertical_station_widths_m": [
+          9.369744962291385,
+          9.37864204955616,
+          9.386771719405605
+        ],
+        "depth_range_m": 1.1299643203809073,
+        "guide_passes": 8,
+        "guide_displacement_max_m": 0.00629327352950503,
+        "guide_mass_displacement_kg_m": 0.17824469455295525,
+        "guide_provisional_kinetic_change_J": -53.837568360865916,
+        "guide_strength_previous": 0.00014400612997256257
+      },
+      {
+        "material_chord_edge_min_bound": 0.9906553978722562,
+        "material_chord_edge_max_bound": 1.0163579248681478,
+        "material_chord_face_min_bound": 0.9946736176249833,
+        "material_chord_face_max_bound": 1.0301087548934558,
+        "total_area_ratio": 1.001784899959947,
+        "material_gate": true,
+        "tick": 288,
+        "time_s": 2,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.04011525107191096,
+        "speed_max_m_s": 5.776596154355179,
+        "speed_p95_m_s": 4.479278954231305,
+        "hem_depth_mean_m": 0.0011729432573602855,
+        "mean_depth_m": 0.0009794176456348353,
+        "top_sag_m": 0.009870314082600506,
+        "hem_height_range_m": 0.011828359053655646,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0992616420338766,
+          1.1064116625289664,
+          1.1154466537638181
+        ],
+        "fold_vertical_station_widths_m": [
+          9.410359326168676,
+          9.424969032200268,
+          9.432535170772173
+        ],
+        "depth_range_m": 1.131421742059007,
+        "guide_passes": 8,
+        "guide_displacement_max_m": 0.005095378131967788,
+        "guide_mass_displacement_kg_m": 0.13720609842697445,
+        "guide_provisional_kinetic_change_J": -45.287579018067326,
+        "guide_strength_previous": 0.00003608525698728382
+      },
+      {
+        "material_chord_edge_min_bound": 0.9908108644410835,
+        "material_chord_edge_max_bound": 1.017998950797475,
+        "material_chord_face_min_bound": 0.9948847353912933,
+        "material_chord_face_max_bound": 1.0329718883049903,
+        "total_area_ratio": 1.0017654772759967,
+        "material_gate": true,
+        "tick": 289,
+        "time_s": 2.0069444444444446,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.04248891402277407,
+        "speed_max_m_s": 6.118403619279466,
+        "speed_p95_m_s": 4.796376820201157,
+        "hem_depth_mean_m": 0.0010669555689709791,
+        "mean_depth_m": 0.000964319249126855,
+        "top_sag_m": 0.01032817545080199,
+        "hem_height_range_m": 0.012927924186431738,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0971388038121277,
+          1.1060400416917737,
+          1.1155363935453737
+        ],
+        "fold_vertical_station_widths_m": [
+          9.450212965713614,
+          9.473042998252376,
+          9.478462133640672
+        ],
+        "depth_range_m": 1.1323841670308412,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.994883874762283,
+        "material_chord_edge_max_bound": 1.0337657400596785,
+        "material_chord_face_min_bound": 0.9947917528898408,
+        "material_chord_face_max_bound": 1.056979320323649,
+        "total_area_ratio": 1.0014803270205668,
+        "material_gate": true,
+        "tick": 432,
+        "time_s": 3,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.011921594093333704,
+        "speed_max_m_s": 1.7167095494400535,
+        "speed_p95_m_s": 0.8526810161199678,
+        "hem_depth_mean_m": -0.007275150449334366,
+        "mean_depth_m": 0.022713773010454144,
+        "top_sag_m": 0.026796482667367377,
+        "hem_height_range_m": 0.10484128993129005,
+        "fold_vertical_station_depth_ranges_m": [
+          1.107105958837084,
+          0.951457212494287,
+          0.5619009204519672
+        ],
+        "fold_vertical_station_widths_m": [
+          9.886447112223344,
+          10.485753827846374,
+          10.660262545185162
+        ],
+        "depth_range_m": 1.335852608771789,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9951425823578309,
+        "material_chord_edge_max_bound": 1.031559549097628,
+        "material_chord_face_min_bound": 0.9959064095631441,
+        "material_chord_face_max_bound": 1.0534437581207623,
+        "total_area_ratio": 1.0013614089534941,
+        "material_gate": true,
+        "tick": 576,
+        "time_s": 4,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.006245076414918678,
+        "speed_max_m_s": 0.8992910037482895,
+        "speed_p95_m_s": 0.3413669058377069,
+        "hem_depth_mean_m": -0.029740124006358067,
+        "mean_depth_m": 0.001018367271458585,
+        "top_sag_m": 0.0319915330783544,
+        "hem_height_range_m": 0.08720496942009603,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0491665966590769,
+          0.8819195969530825,
+          0.607409619908325
+        ],
+        "fold_vertical_station_widths_m": [
+          9.834377299454536,
+          10.40911672456103,
+          10.64753932992469
+        ],
+        "depth_range_m": 1.0954735366904154,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9948636571410708,
+        "material_chord_edge_max_bound": 1.0322836965479902,
+        "material_chord_face_min_bound": 0.9960845413072034,
+        "material_chord_face_max_bound": 1.054181800422429,
+        "total_area_ratio": 1.0013537576379845,
+        "material_gate": true,
+        "tick": 648,
+        "time_s": 4.5,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0024693585351989312,
+        "speed_max_m_s": 0.3555876290686461,
+        "speed_p95_m_s": 0.18685299713675732,
+        "hem_depth_mean_m": 0.015974291720857757,
+        "mean_depth_m": 0.002587080227966885,
+        "top_sag_m": 0.03659162189722055,
+        "hem_height_range_m": 0.07891766341941064,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0278065553130191,
+          0.8669561368025964,
+          0.5636115830463659
+        ],
+        "fold_vertical_station_widths_m": [
+          9.837601872344948,
+          10.393653707206974,
+          10.650078341111644
+        ],
+        "depth_range_m": 1.0955332807994247,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0,
+        "pulse_work_cumulative_J": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9950469306310157,
+        "material_chord_edge_max_bound": 1.0327395904131678,
+        "material_chord_face_min_bound": 0.9963479460682282,
+        "material_chord_face_max_bound": 1.0549807771030815,
+        "total_area_ratio": 1.0013453372289973,
+        "material_gate": true,
+        "tick": 720,
+        "time_s": 5,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0018379856708391723,
+        "speed_max_m_s": 0.2646699366008408,
+        "speed_p95_m_s": 0.13533997565538877,
+        "hem_depth_mean_m": 0.015491759525288265,
+        "mean_depth_m": 0.0031702897205907973,
+        "top_sag_m": 0.034397154362177135,
+        "hem_height_range_m": 0.07402537242530371,
+        "fold_vertical_station_depth_ranges_m": [
+          1.029917970997717,
+          0.861101172484398,
+          0.544436447194399
+        ],
+        "fold_vertical_station_widths_m": [
+          9.841187234989274,
+          10.403503397995166,
+          10.661925507070126
+        ],
+        "depth_range_m": 1.0956246861830001,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0,
+        "pulse_work_cumulative_J": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.99501954564467,
+        "material_chord_edge_max_bound": 1.0328100275575594,
+        "material_chord_face_min_bound": 0.9963706028088442,
+        "material_chord_face_max_bound": 1.0551108732831773,
+        "total_area_ratio": 1.00133865189433,
+        "material_gate": true,
+        "tick": 858,
+        "time_s": 5.958333333333333,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0008957374923009785,
+        "speed_max_m_s": 0.1289861988913409,
+        "speed_p95_m_s": 0.06450165695974625,
+        "hem_depth_mean_m": 0.04029136986733656,
+        "mean_depth_m": 0.0075421548409574,
+        "top_sag_m": 0.03473767871872751,
+        "hem_height_range_m": 0.07399088847186164,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0335500589928623,
+          0.8718495851981989,
+          0.5493220513384061
+        ],
+        "fold_vertical_station_widths_m": [
+          9.843336573060498,
+          10.40735686046595,
+          10.662697699018143
+        ],
+        "depth_range_m": 1.0954620980133603,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0,
+        "pulse_work_cumulative_J": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9950211133447916,
+        "material_chord_edge_max_bound": 1.0327915473636855,
+        "material_chord_face_min_bound": 0.9963492790408561,
+        "material_chord_face_max_bound": 1.0550800634275372,
+        "total_area_ratio": 1.001338398948572,
+        "material_gate": true,
+        "tick": 864,
+        "time_s": 6,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0009902581609795061,
+        "speed_max_m_s": 0.1425971751810489,
+        "speed_p95_m_s": 0.06295447413676201,
+        "hem_depth_mean_m": 0.040802567880702266,
+        "mean_depth_m": 0.00743232958257034,
+        "top_sag_m": 0.034684402389802936,
+        "hem_height_range_m": 0.07392291430691245,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0336346904562168,
+          0.8721856856969763,
+          0.5504699873270539
+        ],
+        "fold_vertical_station_widths_m": [
+          9.843159973534192,
+          10.407079705219559,
+          10.662150335736913
+        ],
+        "depth_range_m": 1.0954665897958162,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0,
+        "pulse_work_cumulative_J": 0
+      }
+    ],
+    "pulse": [
+      {
+        "material_chord_edge_min_bound": 0.999999999999999,
+        "material_chord_edge_max_bound": 1.0000000000000033,
+        "material_chord_face_min_bound": 0.9999999999999988,
+        "material_chord_face_max_bound": 1.0000000000000033,
+        "total_area_ratio": 1.0000000000000007,
+        "material_gate": true,
+        "tick": 0,
+        "time_s": 0,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0,
+        "speed_max_m_s": 0,
+        "speed_p95_m_s": 0,
+        "hem_depth_mean_m": 0.001048604130419702,
+        "mean_depth_m": 0.001048604130419694,
+        "top_sag_m": 0,
+        "hem_height_range_m": 0,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0959759794147326,
+          1.0959759794147326,
+          1.0959759794147326
+        ],
+        "fold_vertical_station_widths_m": [
+          9,
+          9,
+          9
+        ],
+        "depth_range_m": 1.0959759794147326,
+        "guide_strength_previous": null,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9998065961148194,
+        "material_chord_edge_max_bound": 1.0003385136949803,
+        "material_chord_face_min_bound": 0.999806596114819,
+        "material_chord_face_max_bound": 1.0003385136949803,
+        "total_area_ratio": 1.0000194403404434,
+        "material_gate": true,
+        "tick": 1,
+        "time_s": 0.006944444444444444,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0004734541638065082,
+        "speed_max_m_s": 0.06817739958813718,
+        "speed_p95_m_s": 0.06752308998375156,
+        "hem_depth_mean_m": 0.001048604130419702,
+        "mean_depth_m": 0.001048604130419694,
+        "top_sag_m": 0.00024215538653820154,
+        "hem_height_range_m": 0.000004981439424511791,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0959759794147326,
+          1.0959759794147326,
+          1.0959759794147326
+        ],
+        "fold_vertical_station_widths_m": [
+          9,
+          9,
+          9
+        ],
+        "depth_range_m": 1.0959759794147326,
+        "guide_passes": 8,
+        "guide_displacement_max_m": 0.04324579253527994,
+        "guide_mass_displacement_kg_m": 14.911983411628153,
+        "guide_provisional_kinetic_change_J": -1826.3094038484176,
+        "guide_strength_previous": 1
+      },
+      {
+        "material_chord_edge_min_bound": 0.9975477618370698,
+        "material_chord_edge_max_bound": 1.0045617976896288,
+        "material_chord_face_min_bound": 0.998063451523172,
+        "material_chord_face_max_bound": 1.0045772740446473,
+        "total_area_ratio": 1.0009125293906735,
+        "material_gate": true,
+        "tick": 87,
+        "time_s": 0.6041666666666666,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0003898961142663778,
+        "speed_max_m_s": 0.0561450404543584,
+        "speed_p95_m_s": 0.05517819566647693,
+        "hem_depth_mean_m": 0.0010486007894889183,
+        "mean_depth_m": 0.0010486219103035261,
+        "top_sag_m": 0.002930438659665026,
+        "hem_height_range_m": 0.00014479308400083823,
+        "fold_vertical_station_depth_ranges_m": [
+          1.096218852093589,
+          1.0962068988817646,
+          1.0962448443223958
+        ],
+        "fold_vertical_station_widths_m": [
+          9.00058318736945,
+          9.000613390454333,
+          9.000596997667014
+        ],
+        "depth_range_m": 1.0962657319814486,
+        "guide_passes": 8,
+        "guide_displacement_max_m": 0.04309309378460047,
+        "guide_mass_displacement_kg_m": 14.363907668520804,
+        "guide_provisional_kinetic_change_J": -1726.2192779501981,
+        "guide_strength_previous": 0.7857476798268176
+      },
+      {
+        "material_chord_edge_min_bound": 0.9974179917421199,
+        "material_chord_edge_max_bound": 1.004321391880491,
+        "material_chord_face_min_bound": 0.9975095787815359,
+        "material_chord_face_max_bound": 1.006451456365294,
+        "total_area_ratio": 1.001283315857692,
+        "material_gate": true,
+        "tick": 144,
+        "time_s": 1,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.00005352707712166109,
+        "speed_max_m_s": 0.007707899105519197,
+        "speed_p95_m_s": 0.006178660545439101,
+        "hem_depth_mean_m": 0.0010488682992719955,
+        "mean_depth_m": 0.001048800016817324,
+        "top_sag_m": 0.0028074332542394735,
+        "hem_height_range_m": 0.000613775708380615,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0967700826547198,
+          1.0967003727368256,
+          1.0968611395581855
+        ],
+        "fold_vertical_station_widths_m": [
+          9.002035685852377,
+          9.002081261735434,
+          9.002085146022836
+        ],
+        "depth_range_m": 1.0969743931272589,
+        "guide_passes": 8,
+        "guide_displacement_max_m": 0.04284207246761672,
+        "guide_mass_displacement_kg_m": 13.830306284142244,
+        "guide_provisional_kinetic_change_J": -1594.3597764294368,
+        "guide_strength_previous": 0.505208249608839
+      },
+      {
+        "material_chord_edge_min_bound": 0.9906157124611331,
+        "material_chord_edge_max_bound": 1.0146321762557902,
+        "material_chord_face_min_bound": 0.994509646991897,
+        "material_chord_face_max_bound": 1.027060881161525,
+        "total_area_ratio": 1.0018016530379739,
+        "material_gate": true,
+        "tick": 287,
+        "time_s": 1.9930555555555556,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.03815159989111246,
+        "speed_max_m_s": 5.493830384320194,
+        "speed_p95_m_s": 4.194430281213453,
+        "hem_depth_mean_m": 0.001269499120346165,
+        "mean_depth_m": 0.0009944017051207157,
+        "top_sag_m": 0.009433492788673439,
+        "hem_height_range_m": 0.010954563599575806,
+        "fold_vertical_station_depth_ranges_m": [
+          1.1006904120967804,
+          1.1060372352986891,
+          1.114704078664361
+        ],
+        "fold_vertical_station_widths_m": [
+          9.369744962291385,
+          9.37864204955616,
+          9.386771719405605
+        ],
+        "depth_range_m": 1.1299643203809073,
+        "guide_passes": 8,
+        "guide_displacement_max_m": 0.00629327352950503,
+        "guide_mass_displacement_kg_m": 0.17824469455295525,
+        "guide_provisional_kinetic_change_J": -53.837568360865916,
+        "guide_strength_previous": 0.00014400612997256257
+      },
+      {
+        "material_chord_edge_min_bound": 0.9906553978722562,
+        "material_chord_edge_max_bound": 1.0163579248681478,
+        "material_chord_face_min_bound": 0.9946736176249833,
+        "material_chord_face_max_bound": 1.0301087548934558,
+        "total_area_ratio": 1.001784899959947,
+        "material_gate": true,
+        "tick": 288,
+        "time_s": 2,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.04011525107191096,
+        "speed_max_m_s": 5.776596154355179,
+        "speed_p95_m_s": 4.479278954231305,
+        "hem_depth_mean_m": 0.0011729432573602855,
+        "mean_depth_m": 0.0009794176456348353,
+        "top_sag_m": 0.009870314082600506,
+        "hem_height_range_m": 0.011828359053655646,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0992616420338766,
+          1.1064116625289664,
+          1.1154466537638181
+        ],
+        "fold_vertical_station_widths_m": [
+          9.410359326168676,
+          9.424969032200268,
+          9.432535170772173
+        ],
+        "depth_range_m": 1.131421742059007,
+        "guide_passes": 8,
+        "guide_displacement_max_m": 0.005095378131967788,
+        "guide_mass_displacement_kg_m": 0.13720609842697445,
+        "guide_provisional_kinetic_change_J": -45.287579018067326,
+        "guide_strength_previous": 0.00003608525698728382
+      },
+      {
+        "material_chord_edge_min_bound": 0.9908108644410835,
+        "material_chord_edge_max_bound": 1.017998950797475,
+        "material_chord_face_min_bound": 0.9948847353912933,
+        "material_chord_face_max_bound": 1.0329718883049903,
+        "total_area_ratio": 1.0017654772759967,
+        "material_gate": true,
+        "tick": 289,
+        "time_s": 2.0069444444444446,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.04248891402277407,
+        "speed_max_m_s": 6.118403619279466,
+        "speed_p95_m_s": 4.796376820201157,
+        "hem_depth_mean_m": 0.0010669555689709791,
+        "mean_depth_m": 0.000964319249126855,
+        "top_sag_m": 0.01032817545080199,
+        "hem_height_range_m": 0.012927924186431738,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0971388038121277,
+          1.1060400416917737,
+          1.1155363935453737
+        ],
+        "fold_vertical_station_widths_m": [
+          9.450212965713614,
+          9.473042998252376,
+          9.478462133640672
+        ],
+        "depth_range_m": 1.1323841670308412,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.994883874762283,
+        "material_chord_edge_max_bound": 1.0337657400596785,
+        "material_chord_face_min_bound": 0.9947917528898408,
+        "material_chord_face_max_bound": 1.056979320323649,
+        "total_area_ratio": 1.0014803270205668,
+        "material_gate": true,
+        "tick": 432,
+        "time_s": 3,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.011921594093333704,
+        "speed_max_m_s": 1.7167095494400535,
+        "speed_p95_m_s": 0.8526810161199678,
+        "hem_depth_mean_m": -0.007275150449334366,
+        "mean_depth_m": 0.022713773010454144,
+        "top_sag_m": 0.026796482667367377,
+        "hem_height_range_m": 0.10484128993129005,
+        "fold_vertical_station_depth_ranges_m": [
+          1.107105958837084,
+          0.951457212494287,
+          0.5619009204519672
+        ],
+        "fold_vertical_station_widths_m": [
+          9.886447112223344,
+          10.485753827846374,
+          10.660262545185162
+        ],
+        "depth_range_m": 1.335852608771789,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9951425823578309,
+        "material_chord_edge_max_bound": 1.031559549097628,
+        "material_chord_face_min_bound": 0.9959064095631441,
+        "material_chord_face_max_bound": 1.0534437581207623,
+        "total_area_ratio": 1.0013614089534941,
+        "material_gate": true,
+        "tick": 576,
+        "time_s": 4,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.006245076414918678,
+        "speed_max_m_s": 0.8992910037482895,
+        "speed_p95_m_s": 0.3413669058377069,
+        "hem_depth_mean_m": -0.029740124006358067,
+        "mean_depth_m": 0.001018367271458585,
+        "top_sag_m": 0.0319915330783544,
+        "hem_height_range_m": 0.08720496942009603,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0491665966590769,
+          0.8819195969530825,
+          0.607409619908325
+        ],
+        "fold_vertical_station_widths_m": [
+          9.834377299454536,
+          10.40911672456103,
+          10.64753932992469
+        ],
+        "depth_range_m": 1.0954735366904154,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0
+      },
+      {
+        "material_chord_edge_min_bound": 0.9947276096156408,
+        "material_chord_edge_max_bound": 1.0321123317025427,
+        "material_chord_face_min_bound": 0.9962416115190256,
+        "material_chord_face_max_bound": 1.0538378552030185,
+        "total_area_ratio": 1.0013536809921066,
+        "material_gate": true,
+        "tick": 648,
+        "time_s": 4.5,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 1.1994289329491148,
+        "max_step_m": 0.004411641515136007,
+        "speed_max_m_s": 0.6352763781795849,
+        "speed_p95_m_s": 0.3864826567806737,
+        "hem_depth_mean_m": 0.05428597958737257,
+        "mean_depth_m": 0.035297621779767065,
+        "top_sag_m": 0.04008491982387267,
+        "hem_height_range_m": 0.0791957099900884,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0272285699241954,
+          0.867362066421437,
+          0.5617807702298472
+        ],
+        "fold_vertical_station_widths_m": [
+          9.837373404332181,
+          10.393236138962578,
+          10.65022141819706
+        ],
+        "depth_range_m": 1.0973371766658326,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0,
+        "pulse_work_cumulative_J": 16.25187173684959
+      },
+      {
+        "material_chord_edge_min_bound": 0.9949781120115798,
+        "material_chord_edge_max_bound": 1.0328246149275448,
+        "material_chord_face_min_bound": 0.996490560204754,
+        "material_chord_face_max_bound": 1.05512690989251,
+        "total_area_ratio": 1.0013469593533466,
+        "material_gate": true,
+        "tick": 720,
+        "time_s": 5,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0.0005710670508853708,
+        "max_step_m": 0.005166538162743356,
+        "speed_max_m_s": 0.7439814954350433,
+        "speed_p95_m_s": 0.45737749856565046,
+        "hem_depth_mean_m": 0.24083041402094774,
+        "mean_depth_m": 0.15737577390318913,
+        "top_sag_m": 0.04379553766620404,
+        "hem_height_range_m": 0.07905980235544519,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0290790087813975,
+          0.8632838911155357,
+          0.5391510203390422
+        ],
+        "fold_vertical_station_widths_m": [
+          9.839735016920237,
+          10.399082277755296,
+          10.662215818259885
+        ],
+        "depth_range_m": 1.1409059453268648,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0,
+        "pulse_work_cumulative_J": 53.716952886282044
+      },
+      {
+        "material_chord_edge_min_bound": 0.9951336705438476,
+        "material_chord_edge_max_bound": 1.0326744844063176,
+        "material_chord_face_min_bound": 0.9962452560260385,
+        "material_chord_face_max_bound": 1.054884993519363,
+        "total_area_ratio": 1.0013374739179406,
+        "material_gate": true,
+        "tick": 858,
+        "time_s": 5.958333333333333,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.0018719773440745119,
+        "speed_max_m_s": 0.2695647375467297,
+        "speed_p95_m_s": 0.10808716286807138,
+        "hem_depth_mean_m": 0.4621145040983069,
+        "mean_depth_m": 0.20218133740410726,
+        "top_sag_m": 0.04174640093447619,
+        "hem_height_range_m": 0.07770135462392957,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0334737385737474,
+          0.8744718084689302,
+          0.5085599980794141
+        ],
+        "fold_vertical_station_widths_m": [
+          9.843217025022511,
+          10.407876917668201,
+          10.663578005947901
+        ],
+        "depth_range_m": 1.229346469655737,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0,
+        "pulse_work_cumulative_J": 53.716952886282044
+      },
+      {
+        "material_chord_edge_min_bound": 0.9951413298752705,
+        "material_chord_edge_max_bound": 1.0326431651844468,
+        "material_chord_face_min_bound": 0.9962227527622003,
+        "material_chord_face_max_bound": 1.0548275236167122,
+        "total_area_ratio": 1.0013382706794116,
+        "material_gate": true,
+        "tick": 864,
+        "time_s": 6,
+        "pin_error_m": 0,
+        "pin_pass": true,
+        "exact_linear_projected_graph": {
+          "certified": true,
+          "reason": null
+        },
+        "external_depth_acceleration_previous_m_s2": 0,
+        "max_step_m": 0.002193576995656512,
+        "speed_max_m_s": 0.3158750873745378,
+        "speed_p95_m_s": 0.11221374469863954,
+        "hem_depth_mean_m": 0.46391135301129827,
+        "mean_depth_m": 0.20051601652400397,
+        "top_sag_m": 0.04157801479542049,
+        "hem_height_range_m": 0.07811677803360695,
+        "fold_vertical_station_depth_ranges_m": [
+          1.0334263207004788,
+          0.8743693927170242,
+          0.5096339037796729
+        ],
+        "fold_vertical_station_widths_m": [
+          9.842914180563623,
+          10.4079923567479,
+          10.663425985798721
+        ],
+        "depth_range_m": 1.2377365331659793,
+        "guide_passes": 0,
+        "guide_displacement_max_m": 0,
+        "guide_mass_displacement_kg_m": 0,
+        "guide_provisional_kinetic_change_J": 0,
+        "guide_strength_previous": 0,
+        "pulse_work_cumulative_J": 53.716952886282044
+      }
+    ]
+  },
+  "all_tick_scalar_checks": {
+    "control": {
+      "samples": 865,
+      "material_fail": 0,
+      "graph_uncertified": 0,
+      "pin_fail": 0,
+      "guide_active_after_release": 0
+    },
+    "pulse": {
+      "samples": 865,
+      "material_fail": 0,
+      "graph_uncertified": 0,
+      "pin_fail": 0,
+      "guide_active_after_release": 0
+    }
+  },
+  "raw_evidence_sha256": "d7961c5050b458ec0020e70bb31b9f9cfd1360856a71b0bada3e7479b9a03b6c",
+  "source_sha256": "0397ba3bb6d12aa68f25ac8339e9298c7fe7c3259827b8152a606a984bcc2677",
+  "independent_visual": {
+    "S2": 4,
+    "S3": 4,
+    "notes": "Same t4 front/oblique actual images: S3 slightly deeper central vertical shadow, upper left angular fold increased; no improvement in number of folds or flat lower part."
+  }
+}
