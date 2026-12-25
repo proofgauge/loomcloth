@@ -35,3 +35,18 @@ Actual:
 - cache-report.json 2cccd6bb05e9655bc8bb9b506f48b4a48897acdb5bb03a27b21f68406075fd07
 - concatenate evidence.gz.part00…02 0e9e0e092888df0d659f2ac5c268f7b43473d930265bcafcad10f07be8efc03d
 - all previous traces exactly same as SC7 archive, no duplicate.
+Independent actual audit: SC7 t9–15 outer arrays, 15 prior segments,
+3 raw trace SHA, old event arrays and static non-time diagnostics equal.
+New five subchords plus outer16: exact eligible VF/EE counts 210/210/210/
+210/190/292; conservative clearance lower mm 2.0727744 / 2.00715844 /
+2.00231004 / 2.00171927 / 2.00194657 / 2.00142509; strict crossings 0,
+1272/1272 thin adjacent pairs clear. True face .985083738–1.078913734,
+edge .984361811–1.078837206, old projected all new intervals PASS
+(outer16 minimum .982691026), total 1.00731–1.010494, pins exact,
+subchord integral <=9.80e-18m and outer16 1.863e-17m. T16 tail 2 soft alerts,
+zero extra impulse. T17 not complete. Motion free p95 secant jerk improves
+26281.20→24551.33 but stored free p95 25429.51→26445.68 worsens; no global pass.
+Cache QA scoped GO only for exact FAST valid finite f64 + integer shared
+calls; not general public API (malformed fractional shared could alias).
+No overall runtime ratio claimed because the compared runs do not cover
+identical numbers of actual completed ticks.
