@@ -1,0 +1,57 @@
+{
+  "input": "loomcloth-heavy-tear-visual-20261225/actual-v13-native-release/preview-poses.npz",
+  "input_sha": "6486e836f3a34ed655d347ed5cc3dbb2bfb55a77009f735e8a7a469a4f51c689",
+  "source_sha": "b3ffa2ffdfef3be6b835ba171b15847e2336747992cd29e305660024dc70d5bb",
+  "frames": [
+    {
+      "index": 0,
+      "source_pose": "02632858ffc823cc82ec150df8ee0e5280f939e1ea70ed644e29659bc0421d46",
+      "cloth_vertices": 884,
+      "cloth_faces": 1760,
+      "exposed_fibre_faces": 0,
+      "file": "frame_000.png",
+      "sha256": "119ed0a12bf8ce16174799d37ab2610bc403ede51511d908db6d2c5524bbe923",
+      "seconds": 0.7634147259959718
+    },
+    {
+      "index": 24,
+      "source_pose": "ccaf114dc194c96ae030ba2a5588b004ab9fd319be1f20264fc240dc12aa3d27",
+      "cloth_vertices": 884,
+      "cloth_faces": 1760,
+      "exposed_fibre_faces": 0,
+      "file": "frame_024.png",
+      "sha256": "116b98e1f8371dcd4d39c664490a09fce50dd7bfb6f0f90e304652e483212bef",
+      "seconds": 0.8220024820038816
+    },
+    {
+      "index": 47,
+      "source_pose": "2b96b1f94a858889c634f84217cf82c8c92f80b9dd3bb2b66505099e92c2f529",
+      "cloth_vertices": 884,
+      "cloth_faces": 1760,
+      "exposed_fibre_faces": 0,
+      "file": "frame_047.png",
+      "sha256": "78a1ee29d7597d593c2be39d9f36551be8744bab8369ab7fbba6f39e677f0c3f",
+      "seconds": 0.7746868559916038
+    }
+  ],
+  "resolution": [
+    320,
+    360
+  ],
+  "samples": 6,
+  "cpu_threads": 4,
+  "denoise": false,
+  "wall_seconds": 2.6114088040048955,
+  "material": "authored matte wool visual analog; supplied closed native 12mm coupon shell scaled 7.5x for display; actual 6 pin locations",
+  "preview_support": true,
+  "actual_pin_ids": [
+    0,
+    4,
+    8,
+    225,
+    229,
+    233
+  ],
+  "camera": "42deg vertical FOV fixed view full; neutral background compositor and actual shadow-catcher floor, no historic architecture",
+  "scope": "actual small 2.4m x 1.2m coupon positions display-scaled 7.5x; not an 18m physical simulation; no new geometry motion"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "frame": 0,
+    "weight_max_error": 0.0,
+    "initial_shape_max_error_m": 9.536743172944284e-08,
+    "active_pairs": 17
+  },
+  {
+    "frame": 24,
+    "weight_max_error": 0.0,
+    "initial_shape_max_error_m": 9.536743172944284e-08,
+    "active_pairs": 7
+  },
+  {
+    "frame": 47,
+    "weight_max_error": 0.0,
+    "initial_shape_max_error_m": 9.536743172944284e-08,
+    "active_pairs": 0
+  }
+]
