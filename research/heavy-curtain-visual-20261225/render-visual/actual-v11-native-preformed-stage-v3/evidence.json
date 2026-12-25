@@ -1,0 +1,40 @@
+{
+  "input": "loomcloth-heavy-tear-visual-20261225/actual-v11-native-preformed/preview-poses.npz",
+  "input_sha": "d90091b3fa023d9c4b8a30a231388258cde8ff9bc196a62b6744f982f66d028f",
+  "source_sha": "248370eea26ec4cddbf464e5b9095dde89acb1bd5a7a0458a647ee4b8ab09842",
+  "frames": [
+    {
+      "index": 30,
+      "source_pose": "8d9451bc14e8af1b191e7104bf27a020e8940af760c1b33a42dfe2691012b9b2",
+      "cloth_vertices": 2542,
+      "cloth_faces": 5080,
+      "exposed_fibre_faces": 0,
+      "file": "frame_030.png",
+      "sha256": "85e98dff19dfcfa8567e1f187493da55c6c02936fb5a648b4091b50e1c1c8a5e",
+      "seconds": 1.1338285219972022
+    }
+  ],
+  "resolution": [
+    320,
+    360
+  ],
+  "samples": 6,
+  "cpu_threads": 4,
+  "denoise": false,
+  "wall_seconds": 1.409931679998408,
+  "material": "authored matte wool visual analog; supplied closed native 90mm shell and actual 9 pin locations",
+  "preview_support": true,
+  "actual_pin_ids": [
+    0,
+    4,
+    9,
+    14,
+    20,
+    26,
+    31,
+    36,
+    40
+  ],
+  "camera": "42deg vertical FOV fixed view full; neutral background compositor and actual shadow-catcher floor, no historic architecture",
+  "scope": "actual provided positions only; no physics claim, no new geometry motion"
+}
