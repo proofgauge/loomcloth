@@ -1,0 +1,11 @@
+{
+  "RSS_KiB": 84568,
+  "cpu_s": 4.450882839,
+  "error": "need at least one array to concatenate",
+  "old_HOLD_unchanged": true,
+  "plan_sha256": "3b70dcdd07898fb36ef6725f7d4aeb8484db711a8dc7fe1318830b2f1ba51788",
+  "source_sha256": "01c3b94cb632ee4ea47967fa89a49f410a1cc3131b0974594501c1418d66d176",
+  "stage": "INDEPENDENT_ANGLE_IVP",
+  "status": "HOLD",
+  "wall_s": 4.510867278004298
+}
