@@ -1,0 +1,202 @@
+{
+  "status": "HOLD",
+  "synthetic": [
+    {
+      "name": "strict_parallel_clear",
+      "status": "CLEAR",
+      "witness": null
+    },
+    {
+      "name": "equality_retained",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "2209/250000",
+        "distance_m": 0.094,
+        "feature": "VF"
+      }
+    },
+    {
+      "name": "midpoint_cross_endpoints_clear",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "0",
+        "distance_m": 0.0,
+        "feature": "VF"
+      }
+    },
+    {
+      "name": "coplanar_overlap",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "0",
+        "distance_m": 0.0,
+        "feature": "VF"
+      }
+    },
+    {
+      "name": "coplanar_touch",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "0",
+        "distance_m": 0.0,
+        "feature": "VF"
+      }
+    },
+    {
+      "name": "interior_edge_face",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "0",
+        "distance_m": 0.0,
+        "feature": "finite_edge_face"
+      }
+    },
+    {
+      "name": "edge_edge_near",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "1/400",
+        "distance_m": 0.05,
+        "feature": "VF"
+      }
+    },
+    {
+      "name": "collapse_midchord",
+      "status": "HOLD_degenerate",
+      "witness": null
+    },
+    {
+      "name": "shared_edge_planar_opposite",
+      "status": "CLEAR"
+    },
+    {
+      "name": "shared_edge_same_side_overlap",
+      "status": "EXTRA_SHARED_EDGE_OVERLAP"
+    },
+    {
+      "name": "shared_vertex_opposite_cones",
+      "status": "CLEAR"
+    },
+    {
+      "name": "shared_vertex_extra_overlap",
+      "status": "HOLD_vertex_adjacency"
+    },
+    {
+      "name": "small exhaustive swept box equivalence",
+      "status": "PASS",
+      "pairs": 10
+    },
+    {
+      "name": "NaN input rejected",
+      "status": "PASS"
+    }
+  ],
+  "arms": [
+    {
+      "ticks": [
+        0,
+        1
+      ],
+      "source_sha256": "908a5a51db3aae463686eba8bda6d921e7ba7e11ae7215fa507e7f281677d204",
+      "candidate_count": 29528,
+      "candidate_sha256": "10e2498a108527e20b344f1388c3e555ed5f014a88ede7bf23c842914de6f48e",
+      "all_clear_verdict_sha256": "596e21957c1ff11d3e72decbe4f3b7b328c274405e97006659d647659a472488",
+      "exact_candidate_identity_equal": true,
+      "per_pair_verdict_equal_prior_all_clear": true,
+      "rank_filtered": 3600,
+      "rank_exact_fallback": 0,
+      "pair_exact_fallback": 0,
+      "pair_filtered": 29528,
+      "fallback": 0,
+      "coarse_x_pairs": 405903,
+      "rank_filter_wall_s": 0.010107807996973861,
+      "nonadj_filter_wall_s": 0.2906338090033387,
+      "vertex_filter_wall_s": 0.46297895399766276,
+      "edge_filter_wall_s": 0.023544723000668455,
+      "nonadj_attempts": 65056,
+      "vertex_attempts": 36721,
+      "nonadj_filtered": 5136,
+      "vertex_filtered": 19082,
+      "edge_filtered": 5310,
+      "nonadj_pairs": 5136,
+      "shared_vertex_pairs": 19082,
+      "shared_edge_pairs": 5310,
+      "prep_s": 0.04536791099963011,
+      "broad_wall_s": 0.07718133299931651,
+      "narrow_wall_s": 0.7873253430007026,
+      "exact_fallback_wall_s": 1.1146999895572662e-05,
+      "fast_wall_s": 0.9134152400001767,
+      "fast_cpu_s": 0.9124880740000001,
+      "exact_candidate_oracle_wall_s": 0.4467493500051205,
+      "exact_candidate_oracle_cpu_s": 0.446753019,
+      "including_candidate_oracle_wall_s": 1.3601910900033545,
+      "prior_exact_wall_s": 4.319550402004097,
+      "speedup": 4.72901065456633,
+      "speed_gate": false,
+      "actual_call_count": 29528,
+      "peak_rss_KiB": 89400
+    },
+    {
+      "ticks": [
+        10,
+        11
+      ],
+      "source_sha256": "908a5a51db3aae463686eba8bda6d921e7ba7e11ae7215fa507e7f281677d204",
+      "candidate_count": 29528,
+      "candidate_sha256": "10e2498a108527e20b344f1388c3e555ed5f014a88ede7bf23c842914de6f48e",
+      "all_clear_verdict_sha256": "596e21957c1ff11d3e72decbe4f3b7b328c274405e97006659d647659a472488",
+      "exact_candidate_identity_equal": true,
+      "per_pair_verdict_equal_prior_all_clear": true,
+      "rank_filtered": 3600,
+      "rank_exact_fallback": 0,
+      "pair_exact_fallback": 0,
+      "pair_filtered": 29528,
+      "fallback": 0,
+      "coarse_x_pairs": 411201,
+      "rank_filter_wall_s": 0.007573620998300612,
+      "nonadj_filter_wall_s": 0.24714633399707964,
+      "vertex_filter_wall_s": 0.17404055800579954,
+      "edge_filter_wall_s": 0.0106217669963371,
+      "nonadj_attempts": 65056,
+      "vertex_attempts": 34337,
+      "nonadj_filtered": 5136,
+      "vertex_filtered": 19082,
+      "edge_filtered": 5310,
+      "nonadj_pairs": 5136,
+      "shared_vertex_pairs": 19082,
+      "shared_edge_pairs": 5310,
+      "prep_s": 0.023331873999268282,
+      "broad_wall_s": 0.06177527500403812,
+      "narrow_wall_s": 0.4394522340007825,
+      "exact_fallback_wall_s": 1.2048003554809839e-05,
+      "fast_wall_s": 0.5287180589948548,
+      "fast_cpu_s": 0.528634176,
+      "exact_candidate_oracle_wall_s": 0.3034925729953102,
+      "exact_candidate_oracle_cpu_s": 0.3032850520000001,
+      "including_candidate_oracle_wall_s": 0.8322376829964924,
+      "prior_exact_wall_s": 4.027849081001477,
+      "speedup": 7.618141677738067,
+      "speed_gate": true,
+      "actual_call_count": 29528,
+      "peak_rss_KiB": 92324
+    }
+  ],
+  "failure": "predeclared 5x wall target unmet; no further tuning",
+  "interpretation": "same conditional nonadjacent 94mm represented chord + thin adjacent only, unknown thickness/local shell/solver history unchanged",
+  "synthetic_filter_counts": {
+    "clear": 3,
+    "fallback": 9
+  },
+  "synthetic_budget": {
+    "calls": 18,
+    "axes": 156,
+    "exact": 6,
+    "deep": 6,
+    "clear_axis": 0,
+    "split": 0
+  },
+  "synthetic_wall_s": 0.036686365005152766,
+  "wall_s": 2.2329230690011173,
+  "cpu_s": 2.231690069,
+  "peak_rss_KiB": 92324
+}
