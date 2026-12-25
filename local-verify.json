@@ -1,0 +1,19 @@
+{
+  "frames": 144,
+  "fps": 24,
+  "duration_s": 6.0,
+  "ordered_all": true,
+  "all_mesh_hashes": true,
+  "all_indices_UV_finite": true,
+  "front_back_edge_face_totals": [
+    1728000,
+    1728000,
+    102676
+  ],
+  "fray_faces_total": 2185960,
+  "max_fray_faces": 24840,
+  "source_pose_archive_sha256": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32",
+  "npz_bytes": 105996094,
+  "chunks": 12,
+  "restored_exact_original_npz_sha256": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32"
+}
