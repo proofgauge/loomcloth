@@ -1,0 +1,14 @@
+{
+  "scope": "one actual V10 midpoint, replace old local tension depth only, asymmetric broad left and short right, no full motion/physics",
+  "source_sha256": "ae95e3d9e3cac27ea8ccf8ade1b4630a5be87bac43f3342a77f8986b55497bab",
+  "preview_sha256": "206579c5e597e941e3b4de5d2121a79bc6cbab353a432505426ae8f3394fd464",
+  "frame": 72,
+  "time_s": 3.0,
+  "max_new_tip_depth_m": 0.29973696835998337,
+  "max_delta_from_v9_m": 0.22684897945616228,
+  "xy_seams_exact": true,
+  "edge_ratio_min": 0.8239008238869119,
+  "edge_ratio_max": 1.931619947356688,
+  "edge_abs_ratio_change_p95": 0.000431898239681655,
+  "elapsed_s": 0.09474610698816832
+}

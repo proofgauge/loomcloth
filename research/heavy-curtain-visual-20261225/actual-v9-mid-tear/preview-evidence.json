@@ -1,0 +1,18 @@
+{
+  "scope": "one actual selected midpoint: new V9 hand-sculpted rest, transferred V4 actual endpoint differences and tear clock, authored local V3 tip fold; no full motion or measured physics",
+  "static_sha256": "bcb2fc02bd802aede877e7e2e4fd9902e22c563d4eade71bbcd08740704d0334",
+  "motion_sha256": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32",
+  "preview_sha256": "ae95e3d9e3cac27ea8ccf8ade1b4630a5be87bac43f3342a77f8986b55497bab",
+  "frame": 72,
+  "time_s": 3.0,
+  "released_rows": 45,
+  "top_gap_m": 1.8236000000000354,
+  "min_gap_m": 0.0,
+  "positive_projected_f64_f32": true,
+  "unreleased_seam_exact": true,
+  "depth_tip_max_m": 0.19485481179946576,
+  "edge_ratio_min": 0.7647339401606418,
+  "edge_ratio_max": 1.9735710614038915,
+  "edge_abs_ratio_change_p95": 0.06720708544841998,
+  "elapsed_s": 0.16513182799099013
+}

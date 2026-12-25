@@ -1,0 +1,29 @@
+{
+  "input": "loomcloth-heavy-tear-visual-20261225/actual-v9-mid-tear/preview-poses.npz",
+  "input_sha": "ae95e3d9e3cac27ea8ccf8ade1b4630a5be87bac43f3342a77f8986b55497bab",
+  "source_sha": "dd7a1aebbf572cf475d2329f633bc8cb4d9226047e1a209db6c899691f5f0910",
+  "frames": [
+    {
+      "index": 72,
+      "source_pose": "a74e78e2527eb2287dc2f8e5bd41e40915a2f4cca96b3d44562760f23cab8e25",
+      "cloth_vertices": 14884,
+      "cloth_faces": 29700,
+      "exposed_fibre_faces": 17800,
+      "file": "frame_072.png",
+      "sha256": "f9d76de522aca824b021553965ceb2a4711ea84ab06eb06ee56d899ad37053b0",
+      "seconds": 1.776126335011213
+    }
+  ],
+  "resolution": [
+    320,
+    360
+  ],
+  "samples": 6,
+  "cpu_threads": 4,
+  "denoise": false,
+  "wall_seconds": 2.0244705389923183,
+  "material": "authored matte wool visual analog; uncalibrated appearance; actual 0.09m world-Z shell + fray",
+  "preview_support": true,
+  "camera": "42deg vertical FOV fixed view full; neutral background compositor and actual shadow-catcher floor, no historic architecture",
+  "scope": "actual provided positions only; no physics claim, no new geometry motion"
+}
