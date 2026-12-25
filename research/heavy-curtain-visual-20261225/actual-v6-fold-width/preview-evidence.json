@@ -1,0 +1,35 @@
+{
+  "scope": "selected V6 actual visual poses only; preserve original depth and boundaries via nonperiodic width reshaping",
+  "source_sha256": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32",
+  "preview_sha256": "25dbd4e0417b1361a65192995ffffc3ce7708801b72c38476aae871d6b4d8541",
+  "depth_y_bit_exact": true,
+  "outer_seam_support_exact": true,
+  "positive_f64_f32": true,
+  "frames": [
+    {
+      "frame": 0,
+      "time_s": 0.0,
+      "max_x_change_m": 0.6253418994963418,
+      "edge_ratio_min": 0.451968278644778,
+      "edge_ratio_max": 1.5315648238915918,
+      "edge_abs_ratio_change_p95": 0.3041831088350341
+    },
+    {
+      "frame": 72,
+      "time_s": 3.0,
+      "max_x_change_m": 0.6200414246760384,
+      "edge_ratio_min": 0.4588569713721756,
+      "edge_ratio_max": 1.5315885436929453,
+      "edge_abs_ratio_change_p95": 0.2880710432064736
+    },
+    {
+      "frame": 143,
+      "time_s": 5.958333333333333,
+      "max_x_change_m": 0.6007187001504812,
+      "edge_ratio_min": 0.4587980841094351,
+      "edge_ratio_max": 1.5294925812910807,
+      "edge_abs_ratio_change_p95": 0.28294542499457215
+    }
+  ],
+  "elapsed_s": 0.12711267700069584
+}
