@@ -1,0 +1,187 @@
+{
+  "RSS_KiB": 32256,
+  "arms": {
+    "n16_p2_q16": {
+      "boundary_N": -1.1904435e-05,
+      "boundary_complete_pass": true,
+      "fixed_dof": [
+        0,
+        0,
+        2
+      ],
+      "fixed_is_free": false,
+      "free_difference_complete_N": 7.56381735772309e-20,
+      "free_difference_original_N": 7.56381735772309e-20,
+      "free_force_inf_W": 3.7606685829173316e-11,
+      "free_force_l2_W": 8.726217630851419e-11,
+      "free_force_pass": true,
+      "new_max_N": 7.792703114739563e-20,
+      "old_max_N": 1.1904434999999922e-05,
+      "original_comparator_pass": false,
+      "original_tolerance_N": 9.449629785602175e-11
+    },
+    "n16_p2_q32": {
+      "boundary_N": -1.1904435e-05,
+      "boundary_complete_pass": true,
+      "fixed_dof": [
+        0,
+        0,
+        2
+      ],
+      "fixed_is_free": false,
+      "free_difference_complete_N": 2.297598548356524e-19,
+      "free_difference_original_N": 2.297598548356524e-19,
+      "free_force_inf_W": 3.080054557917696e-11,
+      "free_force_l2_W": 5.869690831331845e-11,
+      "free_force_pass": true,
+      "new_max_N": 2.297598548356524e-19,
+      "old_max_N": 1.190443499999983e-05,
+      "original_comparator_pass": false,
+      "original_tolerance_N": 9.449629785602192e-11
+    },
+    "n16_p2_q8": {
+      "boundary_N": -1.1904435e-05,
+      "boundary_complete_pass": true,
+      "fixed_dof": [
+        0,
+        0,
+        2
+      ],
+      "fixed_is_free": false,
+      "free_difference_complete_N": 7.74238425000714e-20,
+      "free_difference_original_N": 7.74238425000714e-20,
+      "free_force_inf_W": 3.687736154049645e-11,
+      "free_force_l2_W": 7.909722350165465e-11,
+      "free_force_pass": true,
+      "new_max_N": 1.0842021724855044e-19,
+      "old_max_N": 1.1904434999999954e-05,
+      "original_comparator_pass": false,
+      "original_tolerance_N": 9.449629785602183e-11
+    },
+    "n8_p2_q16": {
+      "boundary_N": -1.1904435e-05,
+      "boundary_complete_pass": true,
+      "fixed_dof": [
+        0,
+        0,
+        2
+      ],
+      "fixed_is_free": false,
+      "free_difference_complete_N": 9.124230486516938e-20,
+      "free_difference_original_N": 9.124230486516938e-20,
+      "free_force_inf_W": 2.3765097896214343e-11,
+      "free_force_l2_W": 4.287724279111149e-11,
+      "free_force_pass": true,
+      "new_max_N": 9.124230486516938e-20,
+      "old_max_N": 1.1904435000000022e-05,
+      "original_comparator_pass": false,
+      "original_tolerance_N": 4.724814892800747e-11
+    },
+    "n8_p2_q32": {
+      "boundary_N": -1.1904435e-05,
+      "boundary_complete_pass": true,
+      "fixed_dof": [
+        0,
+        0,
+        2
+      ],
+      "fixed_is_free": false,
+      "free_difference_complete_N": 2.051303054590741e-19,
+      "free_difference_original_N": 2.051303054590741e-19,
+      "free_force_inf_W": 9.35815712109802e-12,
+      "free_force_l2_W": 1.808626321911231e-11,
+      "free_force_pass": true,
+      "new_max_N": 2.051303054590741e-19,
+      "old_max_N": 1.1904434999999905e-05,
+      "original_comparator_pass": false,
+      "original_tolerance_N": 4.724814892800824e-11
+    },
+    "n8_p2_q8": {
+      "boundary_N": -1.1904435e-05,
+      "boundary_complete_pass": true,
+      "fixed_dof": [
+        0,
+        0,
+        2
+      ],
+      "fixed_is_free": false,
+      "free_difference_complete_N": 3.9776115017110725e-20,
+      "free_difference_original_N": 3.9776115017110725e-20,
+      "free_force_inf_W": 3.776991906620807e-11,
+      "free_force_l2_W": 5.811210885298575e-11,
+      "free_force_pass": true,
+      "new_max_N": 3.9776115017110725e-20,
+      "old_max_N": 1.1904434999999993e-05,
+      "original_comparator_pass": false,
+      "original_tolerance_N": 4.7248148928008044e-11
+    },
+    "n8_p4_q16": {
+      "boundary_N": -1.1904435e-05,
+      "boundary_complete_pass": true,
+      "fixed_dof": [
+        0,
+        0,
+        2
+      ],
+      "fixed_is_free": false,
+      "free_difference_complete_N": 9.124230486516938e-20,
+      "free_difference_original_N": 9.124230486516938e-20,
+      "free_force_inf_W": 2.3765097896214343e-11,
+      "free_force_l2_W": 4.2877242791111546e-11,
+      "free_force_pass": true,
+      "new_max_N": 9.124230486516938e-20,
+      "old_max_N": 1.1904435000000022e-05,
+      "original_comparator_pass": false,
+      "original_tolerance_N": 4.724814892800747e-11
+    },
+    "n8_p4_q32": {
+      "boundary_N": -1.1904435e-05,
+      "boundary_complete_pass": true,
+      "fixed_dof": [
+        0,
+        0,
+        2
+      ],
+      "fixed_is_free": false,
+      "free_difference_complete_N": 2.051303054590741e-19,
+      "free_difference_original_N": 2.051303054590741e-19,
+      "free_force_inf_W": 9.35815712109802e-12,
+      "free_force_l2_W": 1.8086263219112454e-11,
+      "free_force_pass": true,
+      "new_max_N": 2.051303054590741e-19,
+      "old_max_N": 1.1904434999999905e-05,
+      "original_comparator_pass": false,
+      "original_tolerance_N": 4.724814892800824e-11
+    },
+    "n8_p4_q8": {
+      "boundary_N": -1.1904435e-05,
+      "boundary_complete_pass": true,
+      "fixed_dof": [
+        0,
+        0,
+        2
+      ],
+      "fixed_is_free": false,
+      "free_difference_complete_N": 3.9776115017110725e-20,
+      "free_difference_original_N": 3.9776115017110725e-20,
+      "free_force_inf_W": 3.776991906620807e-11,
+      "free_force_l2_W": 5.811210885298575e-11,
+      "free_force_pass": true,
+      "new_max_N": 3.9776115017110725e-20,
+      "old_max_N": 1.1904434999999993e-05,
+      "original_comparator_pass": false,
+      "original_tolerance_N": 4.7248148928008044e-11
+    }
+  },
+  "cpu_s": 0.116666873,
+  "max_corrected_difference_N": 2.297598548356524e-19,
+  "original_raw_status_unchanged": "HOLD",
+  "plan_sha256": "8f83a5cc203234eb4bacda574eec53ff24ab692d58d6a48fd9d2eb1ee9ddcfc8",
+  "prior_geometry_modal_reaction_verified": true,
+  "raw_receipt_sha256": "e3d3e37e3bb7843dab247207c688f508c4bf19ae4e98894f437b21aacf99da16",
+  "scope": "analytic saved-only boundary-complete comparator for small symmetric F4 static numerical reference; prior geometry, finite modal stability, free-force and reaction evidence read-only; general cloth/dynamics/measurement unproved",
+  "source_sha256": "5584fccf044bdc85557587e2516482720fab7bd27f6cbebef786f0fe110c9b40",
+  "source_weight_N": 1.1904435e-05,
+  "status": "BOUNDARY_COMPLETE_SAVED_COMPARATOR_PASS__GENERAL_CLOTH_HOLD",
+  "wall_s": 0.12535023500095122
+}
