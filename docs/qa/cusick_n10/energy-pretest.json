@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "mesh": {
+    "vertices": 91,
+    "faces": 150,
+    "edges": 240,
+    "boundary_edges": 30,
+    "area_m2": 0.07017019565099378,
+    "min_angle_deg": 46.59137699362183,
+    "max_area_error_relative": 0.007294800392793224
+  },
+  "stencil_cond": 14.041466218887939,
+  "stencil_size": [
+    8,
+    18
+  ],
+  "gradient_relative_err": 7.725678528360765e-11,
+  "rigid_bend_energy_err": 8.040195554015429e-22,
+  "bend_net_force": 4.3411068153270134e-21,
+  "bend_net_torque": 3.4341093217075656e-22,
+  "descent": -0.0007047718350876933,
+  "preconditioner_nnz": 8586,
+  "scope": "F4 surrogate N5 gradient numerical pretest only; mixed and compression ours"
+}

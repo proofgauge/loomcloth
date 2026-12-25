@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "meta": {
+    "vertices": 331,
+    "faces": 600,
+    "edges": 930,
+    "boundary_edges": 60,
+    "area_m2": 0.07055671270566609,
+    "min_angle_deg": 45.12207573461183,
+    "max_area_error_relative": 0.0018267026292004516
+  },
+  "pins": 127,
+  "guard_m": 0.00044,
+  "controls": [
+    {
+      "name": "rest",
+      "passed": true,
+      "graph": {
+        "certified": true,
+        "reason": null
+      },
+      "vf": 0,
+      "ee": 212,
+      "lower_m": 0.011125762115765523,
+      "proof_leaves": 212,
+      "broad_s": 0.1800417189951986,
+      "wall_s": 0.24982027100486448
+    },
+    {
+      "name": "small_graph_sag",
+      "passed": true,
+      "graph": {
+        "certified": true,
+        "reason": null
+      },
+      "vf": 0,
+      "ee": 212,
+      "lower_m": 0.011124099011827164,
+      "proof_leaves": 212,
+      "broad_s": 0.1507513159958762,
+      "wall_s": 0.18831926499842666
+    },
+    {
+      "name": "inverted_projection_negative",
+      "passed": false,
+      "reason": "triangle projection orientation not certified",
+      "graph": {
+        "certified": false,
+        "reason": "triangle projection orientation not certified"
+      }
+    }
+  ],
+  "wall_s": 1.1212677129951771,
+  "scope": "geometry-only contact-free graph proof on N10; no static solve, disc material/physical adjacent thickness unproven"
+}
