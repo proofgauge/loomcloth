@@ -1,0 +1,1 @@
+UNIT_SCREEN_GO_EXPECTED_CLASSIFICATIONS_ONLY [('flat_clear', 'CLEAR'), ('curved_adaptive_clear', 'CLEAR'), ('actual_offset_centroid_overlap', 'NEGATIVE_ACTUAL_OFFSET_OVERLAP'), ('adjacent_C1_injectivity', 'CLEAR_INJECTIVE_OFFSET'), ('adjacent_C0_mismatch', 'HOLD_C0_SEAM'), ('actual_focal_singular', 'NEGATIVE_FOCAL_SINGULAR')] 0.04567328200209886 18
