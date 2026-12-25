@@ -1,0 +1,79 @@
+{
+  "input": "loomcloth-heavy-tear-visual-20261225/actual-v3-full/preview-poses.npz",
+  "input_sha": "04ea49a178a637f8e29b9b590529fa22422a2022bfb0f2a50f0eedb1530681c9",
+  "source_sha": "dd7a1aebbf572cf475d2329f633bc8cb4d9226047e1a209db6c899691f5f0910",
+  "frames": [
+    {
+      "index": 24,
+      "source_pose": "6ec649094029af8205308ee152abbb4c5fc4b0d176b74b5ed6be72555bd6da24",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24600,
+      "exposed_fibre_faces": 3040,
+      "file": "frame_024.png",
+      "sha256": "334bab78146605bb30d1a58b3e4b89f294aaa8631f0272bee473c98efb99f70a",
+      "seconds": 1.6202370099927066
+    },
+    {
+      "index": 70,
+      "source_pose": "285359d307c5a68574ef2d28142027e9935925eda964e7ba359a95f0551dea14",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24732,
+      "exposed_fibre_faces": 16880,
+      "file": "frame_070.png",
+      "sha256": "27970f2452c9e80bb931dbe0c8f04c96f996b563a602c965cf7cb2a3aef158ab",
+      "seconds": 2.380305906990543
+    },
+    {
+      "index": 71,
+      "source_pose": "2ec43045899eb65131a3f4fdbc6c970c831ec238c1c7c9308766344aa2d0d8aa",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24736,
+      "exposed_fibre_faces": 17320,
+      "file": "frame_071.png",
+      "sha256": "adb7ef18da4987906063766bf695e47bce578de23aba11d0fc4ab683049a609a",
+      "seconds": 1.3466734319954412
+    },
+    {
+      "index": 73,
+      "source_pose": "22a63b36e41b2e4d87446d069e33ce7bb1562b5bf67505584909a205318a7e4a",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24744,
+      "exposed_fibre_faces": 18120,
+      "file": "frame_073.png",
+      "sha256": "d9871672c45746c654da36062dc60f1d17de6fa66ddb7da0b20773c52e2b5a4f",
+      "seconds": 2.241482334007742
+    },
+    {
+      "index": 74,
+      "source_pose": "9fd34e8813dcda14b0373f4733112eba4a276b8c1267b4127ed66223760c5708",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24744,
+      "exposed_fibre_faces": 18160,
+      "file": "frame_074.png",
+      "sha256": "88eba5b98a5447482b1ab9c715476b259851e12777bfdc92a0ddb2171f987137",
+      "seconds": 2.0911511770100333
+    },
+    {
+      "index": 79,
+      "source_pose": "45bf5f9da8c6e71b1f914b60d4705eeeb20737d60027d15a09da331e43837d90",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24760,
+      "exposed_fibre_faces": 19880,
+      "file": "frame_079.png",
+      "sha256": "1a84261103b063f43409d9a6d29da12a14566331369727ec23115668038847fc",
+      "seconds": 2.229114439993282
+    }
+  ],
+  "resolution": [
+    320,
+    360
+  ],
+  "samples": 8,
+  "cpu_threads": 3,
+  "denoise": false,
+  "wall_seconds": 12.257909819003544,
+  "material": "authored matte wool visual analog; uncalibrated appearance; actual 0.09m world-Z shell + fray",
+  "preview_support": true,
+  "camera": "42deg vertical FOV fixed view full; neutral background compositor and actual shadow-catcher floor, no historic architecture",
+  "scope": "actual provided positions only; no physics claim, no new geometry motion"
+}
