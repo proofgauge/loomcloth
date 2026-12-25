@@ -11,11 +11,10 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import math
 import struct
 import time
 from collections.abc import Iterator
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from pathlib import Path
 
 import numpy as np
@@ -53,6 +52,7 @@ TENSION_RAMP_TICKS = 72
 # these are neither measured strain nor physical supports.
 ROW_MAX_VERTICAL_RATIO = 1.02
 ITERATIONS = 8
+SUPPORT_SHIFT_EACH_M = 0.75  # ours: cinematic external boundary trajectory, not a rail reconstruction
 
 
 def _norm(a: np.ndarray) -> np.ndarray:
@@ -73,6 +73,30 @@ def _state_hash(p: np.ndarray, v: np.ndarray, closed: np.ndarray) -> str:
     for x in (p, v, closed):
         h.update(np.ascontiguousarray(x).tobytes())
     return h.hexdigest()
+
+
+def _solve_logged(cloth: Cloth, name: str, x: np.ndarray, alpha: float, lam: list[np.ndarray], force_eq: np.ndarray, h: float) -> None:
+    # Same coloured XPBD arithmetic as existing Cloth._solve, with
+    # numerical pinned-reaction accumulation. Read-only tests compare
+    # exact projected state/multiplier bytes against the original.
+    for (pairs, rest_len), lm in zip(cloth.constraints[name], lam, strict=True):
+        i, j = pairs[:,0], pairs[:,1]
+        d=x[i]-x[j]
+        length=np.linalg.norm(d,axis=1)
+        ok=length>1e-12
+        n=np.zeros_like(d)
+        n[ok]=d[ok]/length[ok,None]
+        C=length-rest_len
+        wi,wj=cloth.inv_mass[i],cloth.inv_mass[j]
+        denom=wi+wj+alpha
+        dl=np.where(denom>0,(-C-alpha*lm)/np.where(denom>0,denom,1.0),0.0)
+        lm+=dl
+        corr=dl[:,None]*n
+        x[i]+=wi[:,None]*corr
+        x[j]-=wj[:,None]*corr
+        pp=cloth.pinned[i];qq=cloth.pinned[j]
+        force_eq[i[pp]]+=corr[pp]/(h*h)
+        force_eq[j[qq]]-=corr[qq]/(h*h)
 
 
 def _actual_fold_curve(cuts: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
@@ -127,13 +151,20 @@ class MeshFrame:
 
 
 class Curtain:
-    def __init__(self) -> None:
+    def __init__(self, *, moving_heading: bool = True) -> None:
+        if type(moving_heading) is not bool:
+            raise ValueError("moving_heading must be boolean")
+        self.moving_heading = moving_heading
         self.tick = 0
         self.rows = ROWS
         self.cols = COLS
         rows, cols = self.rows, self.cols
         self.count = rows * cols
         self.release_ticks = RELEASE_FIRST_TICK + RELEASE_SPACING_TICKS * np.arange(rows, dtype=np.int64)
+        # Release the last material strip as one event (two end nodes).
+        # A sole remaining vertex weld in a Z-extruded solid is only a
+        # shared vertical edge with 4 incident faces, not a manifold.
+        self.release_ticks[-2] = self.release_ticks[-1]
         assert self.release_ticks[-1] < (FRAMES - 1) * STEPS_PER_FRAME
         rng = np.random.default_rng(SEED)
         # Complementary fracture path in material space. No cut-out area:
@@ -214,12 +245,21 @@ class Curtain:
         self.events: list[dict] = []
         self.last_tick_audit = self._audit(self.initial_pos, self.initial_pos)
         self.metric_hold_ticks = []
+        self.work = dict(gravity_J=0.0, aerodynamic_J=0.0, outward_J=0.0, damping_impulse_J=0.0,
+                         prescribed_support_reaction_estimate_J=0.0)
         self._initial_material_hash = self._material_hash()
 
     def _material_hash(self) -> str:
         h = hashlib.sha256()
-        for a in (self.rest, self.faces, self.material_ids, self.mass, self.uv, self.pin_mask, self.weld_pairs):
+        for a in (self.rest, self.faces, self.material_ids, self.mass, self.uv, self.pin_mask, self.weld_pairs,
+                  self.rest_len,self.rest_areas,self.release_ticks,self.inv_mass):
             h.update(a.tobytes())
+        for c in self.panels:
+            h.update(json.dumps(asdict(c.params),sort_keys=True,allow_nan=False).encode())
+            for name, batches in c.constraints.items():
+                h.update(name.encode())
+                for pairs,targets in batches:
+                    h.update(pairs.tobytes());h.update(targets.tobytes())
         return h.hexdigest()
 
     def positions(self) -> np.ndarray:
@@ -227,6 +267,21 @@ class Curtain:
 
     def velocities(self) -> np.ndarray:
         return np.concatenate([c.vel for c in self.panels])
+
+    def support_target(self, tick: int) -> np.ndarray:
+        if type(tick) is not int or not 0 <= tick <= END_TICK:
+            raise ValueError("invalid integer support clock")
+        # Ours: smooth displacement of the existing upper suspension
+        # points during the exact commanded tear interval. No modeled
+        # rail or claim of a historical machine. Smoothstep velocity
+        # is zero at the start/end; support stays at the final location.
+        u = np.clip((tick - int(self.release_ticks[0])) /
+                    int(self.release_ticks[-1] - self.release_ticks[0]), 0.0, 1.0)
+        shift = SUPPORT_SHIFT_EACH_M * u*u*(3-2*u) if self.moving_heading else 0.0
+        p = self.initial_pos.copy()
+        i = np.flatnonzero(self.pin_mask)
+        p[i,0] += np.where(i < self.count, -shift, shift)
+        return p
 
     def _events_now(self) -> None:
         due = np.flatnonzero((self.release_ticks == self.tick) & self.active_weld)
@@ -252,7 +307,7 @@ class Curtain:
         p[i] = q
         p[j] = q
 
-    def _project_rows(self, p: np.ndarray) -> None:
+    def _project_rows(self, p: np.ndarray, old: np.ndarray, h: float) -> None:
         # Restricted vertical degree of freedom: mass-weighted equality
         # across the same material row even after tearing. Documented
         # artificial coupling; no arbitrary per-frame pose replacement.
@@ -267,7 +322,15 @@ class Curtain:
             y[k] = np.clip(y[k], y[k - 1] - self.row_height * ROW_MAX_VERTICAL_RATIO,
                            y[k - 1] - MIN_Y_GAP * 2)
         self.scalar_stats["row_vertical_projections"] += int(np.sum(y != raw))
-        p[self.row_ids, 1] = y[:, None, None]
+        # Actual equality correction and its provisional kinetic-energy
+        # change in the constraint iterations. This is not a physical
+        # force balance, and it couples the detached panels vertically.
+        before = p[self.row_ids, 1].copy()
+        after = np.broadcast_to(y[:,None,None],before.shape)
+        prev = old[self.row_ids,1]
+        self._tick_row_correction_kg_m += float(np.sum(mm*abs(after-before)))
+        self._tick_row_provisional_delta_K_J += float(.5*np.sum(mm*((after-prev)**2-(before-prev)**2))/(h*h))
+        p[self.row_ids, 1] = after
 
     def _project_x(self, p: np.ndarray) -> None:
         # Non-overlap of each horizontal strip is a geometric inequality,
@@ -304,8 +367,7 @@ class Curtain:
         if not np.isfinite(p).all():
             raise RuntimeError("non-finite simulation state")
         D = p[self.row_ids]
-        DD = old[self.row_ids]
-        if not np.array_equal(p[self.pin_mask], self.initial_pos[self.pin_mask]):
+        if not np.array_equal(p[self.pin_mask], self.support_target(int(self.tick))[self.pin_mask]):
             raise RuntimeError("heading pins moved")
         # All inequalities are affine in the represented state. Their
         # valid endpoint values are sufficient throughout the linear
@@ -364,6 +426,8 @@ class Curtain:
                     min_seam_gap_m=float(seamgap.min()), max_seam_gap_m=float(seamgap.max()),
                     max_release_gap_m=float(seamgap[~self.active_weld].max()) if np.any(~self.active_weld) else 0.0,
                     material_edge_min=float(er.min()), material_edge_max=float(er.max()),
+                    worst_edge_max_sim_ids=self.edge_ids[int(np.argmax(er))].tolist(),
+                    worst_face_max_material_id=int(np.argmax(ar)),
                     edge_p95_log_abs=float(np.quantile(abs(np.log(er)), .95)),
                     material_area_min=float(ar.min()), material_area_max=float(ar.max()),
                     total_area_ratio=total, material_chord_edge_min_bound=float(np.min(elow / self.rest_len)),
@@ -381,8 +445,18 @@ class Curtain:
         self._events_now()
         h = 1.0 / TICK_HZ
         old = self.positions()
+        old_v = self.velocities()
         x = old.copy()
+        pin_target = self.support_target(self.tick+1)
         lam_all = []
+        self._tick_row_correction_kg_m = 0.0
+        self._tick_row_provisional_delta_K_J = 0.0
+        support_force_equiv = np.zeros_like(x)
+        aero_force = np.zeros_like(x)
+        outward_force = np.zeros_like(x)
+        gravity_force = np.zeros_like(x)
+        gravity_force[:, 1] = -self.mass * 9.81
+        damping_equiv = np.zeros_like(x)
         # Existing XPBD constraint graph and pressure-law units, explicit
         # cinematic outward area-proportional load activates only behind
         # commanded tear frontier. No fracture-energy prediction.
@@ -399,38 +473,67 @@ class Curtain:
             speed = _norm(rel)
             f = n * (prm.drag * vn * abs(vn) * c.area)[:, None]
             f += (rel - vn[:, None] * n) * (prm.tangent_drag * speed * c.area)[:, None]
+            aero_force[sl] = f
             acc = f * c.inv_mass[:, None]
             acc[:, 1] -= prm.gravity
             distance = abs(self.rest[sl, 0] - np.repeat(self.rest[self.left_seam, 0], self.cols))
             weight = np.exp(-distance / 1.3) * np.repeat(age, self.cols)
-            acc[:, 0] += (-1.0 if side == 0 else 1.0) * TENSION_ACCEL_M_S2 * weight
-            vel = (c.vel + acc * h) * np.exp(-prm.damping * h)
+            outward = (-1.0 if side == 0 else 1.0) * TENSION_ACCEL_M_S2 * weight
+            acc[:, 0] += outward
+            outward_force[sl,0] = c.area*prm.mass*outward
+            undamped = c.vel + acc*h
+            vel = undamped * np.exp(-prm.damping*h)
+            damping_equiv[sl] = (vel-undamped)*(c.area*prm.mass)[:,None]/h
+            damping_equiv[sl][c.pinned] = 0.
             x[sl] = c.pos + vel * h
-            x[sl][c.pinned] = c.pos[c.pinned]
+            x[sl][c.pinned] = pin_target[sl][c.pinned]
             lam_all.append({key: [np.zeros(len(pair)) for pair, _ in batches] for key, batches in c.constraints.items()})
         for _ in range(ITERATIONS):
             for side, c in enumerate(self.panels):
                 sl = slice(side * self.count, (side + 1) * self.count)
                 for name, stiffness in (("struct", c.params.structural), ("shear", c.params.shear), ("bend", c.params.bending)):
-                    c._solve(name, x[sl], compliance(stiffness) / (h * h), lam_all[side][name])
+                    _solve_logged(c, name, x[sl], compliance(stiffness)/(h*h), lam_all[side][name], support_force_equiv[sl], h)
             self._project_x(x)
             self._project_weld(x)
             # Set shared y after the mass-weighted weld: the weld's
             # floating-point average could otherwise introduce an ULP
             # difference between equal row coordinates.
-            self._project_rows(x)
-            x[self.pin_mask] = self.initial_pos[self.pin_mask]
+            self._project_rows(x,old,h)
+            x[self.pin_mask] = pin_target[self.pin_mask]
         for side, c in enumerate(self.panels):
             sl = slice(side * self.count, (side + 1) * self.count)
             c.prev = c.pos.copy()
             c.pos = x[sl].copy()
             c.vel = (c.pos - c.prev) / h
-            c.vel[c.pinned] = 0.0
+            # A moving prescribed heading carries its actual discrete
+            # velocity; never reset it at a tear event.
+        new_v = self.velocities()
+        dpos = x-old
+        # Discrete force-work diagnostics in SI. XPBD multipliers are
+        # numerical reaction estimates; row coupling/dissipation are
+        # not a complete mechanical energy accounting.
+        physical = gravity_force + aero_force + outward_force + damping_equiv
+        support_reaction_est = (self.mass[:,None]*(new_v-old_v)/h - physical - support_force_equiv)
+        support_reaction_est[~self.pin_mask] = 0.
+        work = dict(gravity_J=float(np.sum(gravity_force*dpos)),
+                    aerodynamic_J=float(np.sum(aero_force*dpos)),
+                    outward_J=float(np.sum(outward_force*dpos)),
+                    damping_impulse_J=float(np.sum(damping_equiv*dpos)),
+                    prescribed_support_reaction_estimate_J=float(np.sum(support_reaction_est*dpos)))
+        for key,val in work.items():
+            self.work[key] += val
         self.tick += 1
         # Release at exactly the integer time, with unchanged motion
         # state, before the corresponding frame is exposed.
         self._events_now()
         rec = self._audit(x, old)
+        rec.update(work_step_J=work, work_cumulative_J=dict(self.work),
+                   heading_each_displacement_m=float(np.max(abs(pin_target[self.pin_mask,0]-self.initial_pos[self.pin_mask,0]))),
+                   heading_speed_max_m_s=float(np.max(_norm(new_v[self.pin_mask]))),
+                   kinetic_energy_J=float(.5*np.sum(self.mass*_norm(new_v)**2)),
+                   row_correction_sum_kg_m=self._tick_row_correction_kg_m,
+                   row_provisional_delta_K_J=self._tick_row_provisional_delta_K_J,
+                   support_reaction_is_solver_estimate_not_measured=True)
         if not rec["material_gate"]:
             self.metric_hold_ticks.append(self.tick)
         self.last_tick_audit = rec
@@ -466,8 +569,21 @@ class Curtain:
     def mesh(self, frame: FrameState) -> MeshFrame:
         p = frame.positions
         w = frame.active_weld
-        if p.shape != self.rest.shape or w.shape != self.active_weld.shape or not np.isfinite(p).all():
+        if (type(frame.index) is not int or type(frame.tick) is not int or not 0 <= frame.index < FRAMES or frame.tick != frame.index*STEPS_PER_FRAME
+                or p.shape != self.rest.shape or frame.velocities.shape != p.shape
+                or w.shape != self.active_weld.shape or w.dtype != np.bool_
+                or not np.isfinite(p).all() or not np.isfinite(frame.velocities).all()):
             raise ValueError("invalid frame")
+        if not np.array_equal(w,self.release_ticks > frame.tick):
+            raise ValueError("frame tear clock is invalid")
+        if not np.array_equal(p[self.pin_mask], self.support_target(int(frame.tick))[self.pin_mask]):
+            raise ValueError("altered support target")
+        D=p[self.row_ids]; yy=D[:,0,0,1]
+        if (not np.array_equal(D[...,1],np.broadcast_to(yy[:,None,None],D[...,1].shape))
+                or np.min(np.diff(D[...,0],axis=2)) <= MIN_X_GAP or np.min(-np.diff(yy)) <= MIN_Y_GAP
+                or np.min(p[self.right_seam,0]-p[self.left_seam,0]) < 0
+                or not np.array_equal(p[self.left_seam[w]],p[self.right_seam[w]])):
+            raise ValueError("frame violates projected domain or weld geometry")
         if frame.state_sha256 != _state_hash(p, frame.velocities, w):
             raise ValueError("frame state digest mismatch")
         n = len(p)
@@ -481,7 +597,6 @@ class Curtain:
         positions = np.vstack([p + [0, 0, THICKNESS_Z_M/2], p - [0, 0, THICKNESS_Z_M/2]])
         side_f = []
         sides_ids = []
-        all_ids = []
         # Original oriented boundary of each panel. Omit duplicate
         # interior wall for an intact seam. Tear edge segment becomes
         # exposed when either endpoint has released.
@@ -628,8 +743,8 @@ def render_frame(mesh: MeshFrame, width: int = WIDTH_PX, height: int = HEIGHT_PX
                         specular=0.035,sheen=0.16,sheen_color=(0.8,0.50,0.38),
                         weave=0.1,weave_freq=900.,weave_kind="plain",fuzz=0.025)
     # Texture-free, neutral backdrop. Fold light/shadow from actual
-    # normals; no painted crease or cut. Hard cap normal is a rendering
-    # normal convention, but shell geometry is unchanged.
+    # normals; no painted crease or cut. Shared shell vertex normals
+    # remain smooth at the caps (a documented visualization limit).
     attrs = np.concatenate([mesh.normals,mesh.uv,np.ones((len(mesh.positions),1)),mesh.positions],axis=1).astype(np.float32)
     a, cov, depth = rasterize(mesh.positions,mesh.faces,attrs,camera,width,height)
     color = shade(a,cov,camera,material,lighting,None,MATERIAL_WIDTH_M/HEIGHT_M)
@@ -641,13 +756,17 @@ def render_frame(mesh: MeshFrame, width: int = WIDTH_PX, height: int = HEIGHT_PX
 
 def _write_main(args) -> int:
     from loomcloth.export import save_png
+    if not (16 <= args.width <= 1280 and 16 <= args.height <= 1440 and args.width*args.height <= 1_843_200):
+        raise ValueError("bounded CPU curtain raster dimensions required")
     if args.output.exists():
         raise ValueError("output directory already exists; choose a new path")
     args.output.mkdir(parents=True, exist_ok=False)
-    curtain = Curtain()
+    curtain = Curtain(moving_heading=not args.fixed_heading)
     frame_manifest = []
     started = time.monotonic()
     for f in curtain.frames():
+        if curtain.metric_hold_ticks and not args.research_hold_exports:
+            raise RuntimeError("material gate HOLD; only --research-hold-exports permits explicit evidence output")
         mesh = curtain.mesh(f)
         top = topology_report(mesh, 1 if f.active_weld.any() else 2)
         stem = args.output / f"frame_{f.index:03d}"
@@ -671,6 +790,8 @@ def main() -> int:
     parser.add_argument("--output",type=Path,required=True)
     parser.add_argument("--mesh",choices=("obj","glb","both","none"),default="both")
     parser.add_argument("--png",action="store_true")
+    parser.add_argument("--fixed-heading",action="store_true",help="fixed-heading V2 comparison")
+    parser.add_argument("--research-hold-exports",action="store_true",help="export geometrically safe but material-gate HOLD evidence, not accepted animation")
     parser.add_argument("--width",type=int,default=WIDTH_PX)
     parser.add_argument("--height",type=int,default=HEIGHT_PX)
     return _write_main(parser.parse_args())
@@ -678,3 +799,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
