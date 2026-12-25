@@ -1,0 +1,861 @@
+{
+  "additional_common_768_absolute": [
+    6.341764679178687e-10,
+    1.8022250358740166e-12,
+    6.592635021340884e-08,
+    1.1529272214892263e-07
+  ],
+  "pairs": {
+    "384_768": {
+      "actual_abs_components": [
+        1.0846180425284424e-09,
+        1.3239409568654992e-12,
+        1.428535405825998e-07,
+        4.756372296669804e-08
+      ],
+      "diagnostic_subtracted_abs_components_NOT_new_solution": [
+        1.0488666453433322e-09,
+        1.1997585929647036e-12,
+        1.5150532287440403e-07,
+        4.7517532150291834e-08
+      ],
+      "modal_squared_difference": {
+        "0": {
+          "dominant_modes": [
+            {
+              "Hz": 16.414868532593403,
+              "alias_a_Hz": 16.414868532593403,
+              "alias_b_Hz": 16.414868532593403,
+              "id": 12,
+              "share": 0.3056486043073268
+            },
+            {
+              "Hz": 17.968172583591336,
+              "alias_a_Hz": 17.968172583591336,
+              "alias_b_Hz": 17.968172583591336,
+              "id": 13,
+              "share": 0.20734180975893404
+            },
+            {
+              "Hz": 14.848453273817253,
+              "alias_a_Hz": 14.848453273817253,
+              "alias_b_Hz": 14.848453273817253,
+              "id": 11,
+              "share": 0.20528080640727783
+            },
+            {
+              "Hz": 13.287614792601012,
+              "alias_a_Hz": 13.287614792601012,
+              "alias_b_Hz": 13.287614792601012,
+              "id": 10,
+              "share": 0.04810677623242408
+            },
+            {
+              "Hz": 19.67411118315506,
+              "alias_a_Hz": 19.67411118315506,
+              "alias_b_Hz": 19.67411118315506,
+              "id": 14,
+              "share": 0.03412772956752842
+            },
+            {
+              "Hz": 49.6527712642311,
+              "alias_a_Hz": 49.6527712642311,
+              "alias_b_Hz": 49.6527712642311,
+              "id": 27,
+              "share": 0.028857038077699036
+            },
+            {
+              "Hz": 48.06285529176796,
+              "alias_a_Hz": 48.06285529176796,
+              "alias_b_Hz": 48.06285529176796,
+              "id": 26,
+              "share": 0.025894098824704437
+            },
+            {
+              "Hz": 11.77878847387268,
+              "alias_a_Hz": 11.77878847387268,
+              "alias_b_Hz": 11.77878847387268,
+              "id": 9,
+              "share": 0.018932800711055468
+            }
+          ],
+          "power_above_common_Nyquist": 0.0
+        },
+        "1": {
+          "dominant_modes": [
+            {
+              "Hz": 2695.553904623182,
+              "alias_a_Hz": 7.553904623182007,
+              "alias_b_Hz": 376.446095376818,
+              "id": 47,
+              "share": 0.43605541297637623
+            },
+            {
+              "Hz": 433.4845877605773,
+              "alias_a_Hz": 49.48458776057731,
+              "alias_b_Hz": 334.5154122394227,
+              "id": 34,
+              "share": 0.2073474418101153
+            },
+            {
+              "Hz": 1127.10842256062,
+              "alias_a_Hz": 24.891577439379944,
+              "alias_b_Hz": 359.10842256062006,
+              "id": 38,
+              "share": 0.13101781519175662
+            },
+            {
+              "Hz": 260.090702960714,
+              "alias_a_Hz": 123.909297039286,
+              "alias_b_Hz": 260.090702960714,
+              "id": 33,
+              "share": 0.09528279017588964
+            },
+            {
+              "Hz": 8432.041029924745,
+              "alias_a_Hz": 15.95897007525491,
+              "alias_b_Hz": 15.95897007525491,
+              "id": 64,
+              "share": 0.08389227320721893
+            },
+            {
+              "Hz": 3413.718790569546,
+              "alias_a_Hz": 42.281209430454055,
+              "alias_b_Hz": 341.71879056954594,
+              "id": 51,
+              "share": 0.007443779905873508
+            },
+            {
+              "Hz": 4182.818149373423,
+              "alias_a_Hz": 41.181850626577216,
+              "alias_b_Hz": 342.8181493734228,
+              "id": 55,
+              "share": 0.006546932984778403
+            },
+            {
+              "Hz": 1995.5217791481207,
+              "alias_a_Hz": 75.52177914812069,
+              "alias_b_Hz": 308.4782208518793,
+              "id": 43,
+              "share": 0.005476235626509332
+            }
+          ],
+          "power_above_common_Nyquist": 0.9945890038514085
+        }
+      },
+      "root_defect_only_abs_components": [
+        1.629973960394745e-10,
+        3.8030185147179333e-13,
+        4.162412914143354e-08,
+        8.221426134154871e-10
+      ]
+    },
+    "768_1536": {
+      "actual_abs_components": [
+        6.341764679178687e-10,
+        1.8022250358740166e-12,
+        6.592635021340884e-08,
+        1.1527533676210993e-07
+      ],
+      "diagnostic_subtracted_abs_components_NOT_new_solution": [
+        5.714565937698787e-10,
+        1.4369219153877176e-12,
+        6.917462841101584e-08,
+        1.143244976600572e-07
+      ],
+      "modal_squared_difference": {
+        "0": {
+          "dominant_modes": [
+            {
+              "Hz": 16.414868532593403,
+              "alias_a_Hz": 16.414868532593403,
+              "alias_b_Hz": 16.414868532593403,
+              "id": 12,
+              "share": 0.3330479015851422
+            },
+            {
+              "Hz": 14.848453273817253,
+              "alias_a_Hz": 14.848453273817253,
+              "alias_b_Hz": 14.848453273817253,
+              "id": 11,
+              "share": 0.22062257882575842
+            },
+            {
+              "Hz": 17.968172583591336,
+              "alias_a_Hz": 17.968172583591336,
+              "alias_b_Hz": 17.968172583591336,
+              "id": 13,
+              "share": 0.19571012464934429
+            },
+            {
+              "Hz": 13.287614792601012,
+              "alias_a_Hz": 13.287614792601012,
+              "alias_b_Hz": 13.287614792601012,
+              "id": 10,
+              "share": 0.0520949117521036
+            },
+            {
+              "Hz": 49.6527712642311,
+              "alias_a_Hz": 49.6527712642311,
+              "alias_b_Hz": 49.6527712642311,
+              "id": 27,
+              "share": 0.02743425531254345
+            },
+            {
+              "Hz": 19.67411118315506,
+              "alias_a_Hz": 19.67411118315506,
+              "alias_b_Hz": 19.67411118315506,
+              "id": 14,
+              "share": 0.027351797815827132
+            },
+            {
+              "Hz": 48.06285529176796,
+              "alias_a_Hz": 48.06285529176796,
+              "alias_b_Hz": 48.06285529176796,
+              "id": 26,
+              "share": 0.018645463568979472
+            },
+            {
+              "Hz": 11.77878847387268,
+              "alias_a_Hz": 11.77878847387268,
+              "alias_b_Hz": 11.77878847387268,
+              "id": 9,
+              "share": 0.01667639543572107
+            }
+          ],
+          "power_above_common_Nyquist": 0.0
+        },
+        "1": {
+          "dominant_modes": [
+            {
+              "Hz": 780.2766665481175,
+              "alias_a_Hz": 12.276666548117532,
+              "alias_b_Hz": 755.7233334518825,
+              "id": 36,
+              "share": 0.6814325780630824
+            },
+            {
+              "Hz": 8432.041029924745,
+              "alias_a_Hz": 15.95897007525491,
+              "alias_b_Hz": 752.0410299247451,
+              "id": 64,
+              "share": 0.2920938189695902
+            },
+            {
+              "Hz": 2344.5390459371984,
+              "alias_a_Hz": 40.53904593719835,
+              "alias_b_Hz": 727.4609540628016,
+              "id": 45,
+              "share": 0.008577808941674338
+            },
+            {
+              "Hz": 606.8791575989811,
+              "alias_a_Hz": 161.12084240101888,
+              "alias_b_Hz": 606.8791575989811,
+              "id": 35,
+              "share": 0.0069601880821143726
+            },
+            {
+              "Hz": 3788.276604626079,
+              "alias_a_Hz": 51.723395373920994,
+              "alias_b_Hz": 716.276604626079,
+              "id": 53,
+              "share": 0.0025673311323169993
+            },
+            {
+              "Hz": 953.6827527953974,
+              "alias_a_Hz": 185.6827527953974,
+              "alias_b_Hz": 582.3172472046026,
+              "id": 37,
+              "share": 0.0020950628385127605
+            },
+            {
+              "Hz": 433.4845877605773,
+              "alias_a_Hz": 334.5154122394227,
+              "alias_b_Hz": 433.4845877605773,
+              "id": 34,
+              "share": 0.0019086504472727512
+            },
+            {
+              "Hz": 260.090702960714,
+              "alias_a_Hz": 260.090702960714,
+              "alias_b_Hz": 260.090702960714,
+              "id": 33,
+              "share": 0.0014877992027358458
+            }
+          ],
+          "power_above_common_Nyquist": 0.9995967403984678
+        }
+      },
+      "root_defect_only_abs_components": [
+        1.593560315690297e-10,
+        7.698453476553474e-13,
+        4.2154080597896815e-08,
+        1.16052222488266e-09
+      ]
+    }
+  },
+  "rows": {
+    "hz1536_A60um": {
+      "critical_modes": {
+        "12": {
+          "alias_distance_Hz": 16.414868532593403,
+          "axial": false,
+          "endpoint_F_max": 2.261424690972959e-08,
+          "freq_Hz": 16.414868532593403,
+          "mid_F_max": 1.8945429482296315e-08,
+          "root_defect_modal_max": 1.5737726199534258e-08,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 2.2718150048581093e-09,
+            "peak_Hz": 751.0221066319896,
+            "share_above_hz8": 0.989397909889956
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 2.2692602942519655e-09,
+            "peak_Hz": 754.0,
+            "share_above_hz8": 0.9906988554097428
+          }
+        },
+        "32": {
+          "alias_distance_Hz": 86.69690013487786,
+          "axial": true,
+          "endpoint_F_max": 2.9307616175868805e-05,
+          "freq_Hz": 86.69690013487786,
+          "mid_F_max": 2.9307542112227937e-05,
+          "root_defect_modal_max": 3.878865406376283e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 1.3641341681079455e-06,
+            "peak_Hz": 1.9973992197659298,
+            "share_above_hz8": 0.00013119557652727765
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 1.359515302898287e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00013112388921256483
+          }
+        },
+        "33": {
+          "alias_distance_Hz": 260.090702960714,
+          "axial": true,
+          "endpoint_F_max": 7.597739669538186e-05,
+          "freq_Hz": 260.090702960714,
+          "mid_F_max": 7.597720451651205e-05,
+          "root_defect_modal_max": 1.0055049816062629e-08,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.536414185472673e-06,
+            "peak_Hz": 1.9973992197659298,
+            "share_above_hz8": 0.00013119531937835546
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.524440175946207e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00013112355435068496
+          }
+        },
+        "34": {
+          "alias_distance_Hz": 433.4845877605773,
+          "axial": true,
+          "endpoint_F_max": 6.891158348423256e-05,
+          "freq_Hz": 433.4845877605773,
+          "mid_F_max": 6.891140886881532e-05,
+          "root_defect_modal_max": 9.124197379534655e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.207545111632076e-06,
+            "peak_Hz": 1.9973992197659298,
+            "share_above_hz8": 0.0001311850217625113
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.196684708668183e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.000131112958256043
+          }
+        },
+        "36": {
+          "alias_distance_Hz": 755.7233334518825,
+          "axial": true,
+          "endpoint_F_max": 7.070990990289964e-05,
+          "freq_Hz": 780.2766665481175,
+          "mid_F_max": 7.070973618406766e-05,
+          "root_defect_modal_max": 9.37544904343351e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.2913868447417595e-06,
+            "peak_Hz": 1.9973992197659298,
+            "share_above_hz8": 0.00013122530610760135
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.2802424791620433e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00013115292687616568
+          }
+        },
+        "47": {
+          "alias_distance_Hz": 376.446095376818,
+          "axial": true,
+          "endpoint_F_max": 8.485048201902649e-05,
+          "freq_Hz": 2695.553904623182,
+          "mid_F_max": 8.48501861783874e-05,
+          "root_defect_modal_max": 1.1121984065930272e-08,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.948707166103621e-06,
+            "peak_Hz": 1.9973992197659298,
+            "share_above_hz8": 0.00013246393639890921
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.935331050537103e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00013242394385295527
+          }
+        },
+        "64": {
+          "alias_distance_Hz": 752.0410299247451,
+          "axial": true,
+          "endpoint_F_max": 0.0006435052894607515,
+          "freq_Hz": 8432.041029924745,
+          "mid_F_max": 0.0006435037116472584,
+          "root_defect_modal_max": 8.50363181463159e-08,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 2.9945382903056452e-05,
+            "peak_Hz": 1.9973992197659298,
+            "share_above_hz8": 0.0001322568386974017
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 2.9843932121096162e-05,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.0001321944424435925
+          }
+        }
+      },
+      "independent_midpoint_gradient_max_delta_N": 1.2218286278564694e-12,
+      "raw_endpoint_force_readback_sha": "95d53a0e7a74e0bd354ea17081aeba15e54cb480ecf92c76702f039d50b5350f",
+      "raw_sha": "34bb15f1de663e5476cdec07d974e6f16fd53d35e801e474dc7dd2ef30fbc141",
+      "root_defect_probe_component_max": [
+        3.836527998235302e-11,
+        6.39153849126243e-13,
+        1.2766084206196878e-08,
+        1.1004736646916545e-09
+      ],
+      "root_residual_free_physical_max_N": 4.711429561739336e-10
+    },
+    "hz384_A0um": {
+      "critical_modes": {
+        "12": {
+          "alias_distance_Hz": 16.414868532593403,
+          "axial": false,
+          "endpoint_F_max": 2.884205037990545e-25,
+          "freq_Hz": 16.414868532593403,
+          "mid_F_max": 2.463262859039102e-25,
+          "root_defect_modal_max": 5.2881329380881095e-25,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 5.597755446110643e-26,
+            "peak_Hz": 3.979274611398964,
+            "share_above_hz8": 0.9256042524590505
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 5.478176824954282e-26,
+            "peak_Hz": 154.0,
+            "share_above_hz8": 0.9735991895369643
+          }
+        },
+        "32": {
+          "alias_distance_Hz": 86.69690013487786,
+          "axial": true,
+          "endpoint_F_max": 1.0086387416659155e-12,
+          "freq_Hz": 86.69690013487786,
+          "mid_F_max": 9.97580165763294e-13,
+          "root_defect_modal_max": 1.0488785281159763e-12,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 9.710445269287916e-14,
+            "peak_Hz": 175.08808290155443,
+            "share_above_hz8": 0.9524683315048281
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 9.897450134794536e-14,
+            "peak_Hz": 34.0,
+            "share_above_hz8": 0.9694815075924367
+          }
+        },
+        "33": {
+          "alias_distance_Hz": 123.909297039286,
+          "axial": true,
+          "endpoint_F_max": 4.406132884432106e-12,
+          "freq_Hz": 260.090702960714,
+          "mid_F_max": 4.465855320204032e-12,
+          "root_defect_modal_max": 5.140575092715125e-12,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 6.479697020827886e-13,
+            "peak_Hz": 87.54404145077721,
+            "share_above_hz8": 0.9744584754338124
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 5.685807934150345e-13,
+            "peak_Hz": 150.0,
+            "share_above_hz8": 0.9851131293529184
+          }
+        },
+        "34": {
+          "alias_distance_Hz": 49.48458776057731,
+          "axial": true,
+          "endpoint_F_max": 9.949067602077517e-12,
+          "freq_Hz": 433.4845877605773,
+          "mid_F_max": 8.905494220476793e-12,
+          "root_defect_modal_max": 1.2656920719617885e-11,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 1.3668759979258283e-12,
+            "peak_Hz": 159.17098445595857,
+            "share_above_hz8": 0.9588968206302977
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 1.4203171025333694e-12,
+            "peak_Hz": 150.0,
+            "share_above_hz8": 0.9757495861858984
+          }
+        },
+        "36": {
+          "alias_distance_Hz": 12.276666548117532,
+          "axial": true,
+          "endpoint_F_max": 1.6887707785772323e-11,
+          "freq_Hz": 780.2766665481175,
+          "mid_F_max": 1.7912937618036052e-11,
+          "root_defect_modal_max": 2.8916261917077763e-11,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.766259647414125e-12,
+            "peak_Hz": 165.139896373057,
+            "share_above_hz8": 0.9196309596273358
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.5299471825194324e-12,
+            "peak_Hz": 108.0,
+            "share_above_hz8": 0.9195042008951277
+          }
+        },
+        "47": {
+          "alias_distance_Hz": 7.553904623182007,
+          "axial": true,
+          "endpoint_F_max": 1.7987138100722127e-10,
+          "freq_Hz": 2695.553904623182,
+          "mid_F_max": 1.862430713798216e-10,
+          "root_defect_modal_max": 2.6302529728016467e-10,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.573776474764688e-11,
+            "peak_Hz": 165.139896373057,
+            "share_above_hz8": 0.9454523921975944
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.840738866757061e-11,
+            "peak_Hz": 6.0,
+            "share_above_hz8": 0.8831682344710298
+          }
+        },
+        "64": {
+          "alias_distance_Hz": 15.95897007525491,
+          "axial": true,
+          "endpoint_F_max": 8.254129128298634e-11,
+          "freq_Hz": 8432.041029924745,
+          "mid_F_max": 8.675420309026512e-11,
+          "root_defect_modal_max": 1.6918243423201168e-10,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 1.4399430722425906e-11,
+            "peak_Hz": 181.05699481865287,
+            "share_above_hz8": 0.9494978035326758
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 1.6085397318965815e-11,
+            "peak_Hz": 40.0,
+            "share_above_hz8": 0.9361654896920142
+          }
+        }
+      },
+      "independent_midpoint_gradient_max_delta_N": 1.1673578770299287e-12,
+      "raw_endpoint_force_readback_sha": "9aeeaa2809b0eb7751dcbf9d4e5174e084784897d7c65f985e7b54c2fb81d620",
+      "raw_sha": "55540a844d47d76661653fc07fcfde144f8f0aa667b8cc5bde1d822f0c554ce7",
+      "root_defect_probe_component_max": [
+        3.9598442173888083e-26,
+        1.1893002810429455e-15,
+        1.821532787673209e-24,
+        1.13008223544596e-11
+      ],
+      "root_residual_free_physical_max_N": 5.5433447609596015e-12
+    },
+    "hz384_A60um": {
+      "critical_modes": {
+        "12": {
+          "alias_distance_Hz": 16.414868532593403,
+          "axial": false,
+          "endpoint_F_max": 1.6568426075366606e-08,
+          "freq_Hz": 16.414868532593403,
+          "mid_F_max": 2.269984282049536e-08,
+          "root_defect_modal_max": 6.68798626318327e-11,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 2.33598798608351e-09,
+            "peak_Hz": 17.90673575129534,
+            "share_above_hz8": 0.984022916462034
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 2.3285419006834825e-09,
+            "peak_Hz": 18.0,
+            "share_above_hz8": 0.9771146812585294
+          }
+        },
+        "32": {
+          "alias_distance_Hz": 86.69690013487786,
+          "axial": true,
+          "endpoint_F_max": 2.9307616175868805e-05,
+          "freq_Hz": 86.69690013487786,
+          "mid_F_max": 2.9306431594180442e-05,
+          "root_defect_modal_max": 3.3875366552856442e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 1.374141970281792e-06,
+            "peak_Hz": 1.989637305699482,
+            "share_above_hz8": 0.0001384070183722909
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 1.3556467410715671e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00013821284792928315
+          }
+        },
+        "33": {
+          "alias_distance_Hz": 123.909297039286,
+          "axial": true,
+          "endpoint_F_max": 7.597739669538186e-05,
+          "freq_Hz": 260.090702960714,
+          "mid_F_max": 7.597432808031955e-05,
+          "root_defect_modal_max": 8.780950341044236e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.562330626576662e-06,
+            "peak_Hz": 1.989637305699482,
+            "share_above_hz8": 0.0001383892535789464
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.514383298416601e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00013819417218072021
+          }
+        },
+        "34": {
+          "alias_distance_Hz": 49.48458776057731,
+          "axial": true,
+          "endpoint_F_max": 6.891158348423256e-05,
+          "freq_Hz": 433.4845877605773,
+          "mid_F_max": 6.89088071386136e-05,
+          "root_defect_modal_max": 7.963112934397744e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.231052374111532e-06,
+            "peak_Hz": 1.989637305699482,
+            "share_above_hz8": 0.0001384202511937522
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.1875648453397195e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00013822541240421122
+          }
+        },
+        "36": {
+          "alias_distance_Hz": 12.276666548117532,
+          "axial": true,
+          "endpoint_F_max": 7.070990990289964e-05,
+          "freq_Hz": 780.2766665481175,
+          "mid_F_max": 7.070703835567275e-05,
+          "root_defect_modal_max": 8.160232386598691e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.3153434544225815e-06,
+            "peak_Hz": 1.989637305699482,
+            "share_above_hz8": 0.00013713642303668974
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.2707184704217184e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.0001368862297819703
+          }
+        },
+        "47": {
+          "alias_distance_Hz": 7.553904623182007,
+          "axial": true,
+          "endpoint_F_max": 8.485048201902649e-05,
+          "freq_Hz": 2695.553904623182,
+          "mid_F_max": 8.484720329796052e-05,
+          "root_defect_modal_max": 9.608214467519883e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.980517685305983e-06,
+            "peak_Hz": 1.989637305699482,
+            "share_above_hz8": 0.00017397600994268847
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.9269570879596076e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00017543018024880635
+          }
+        },
+        "64": {
+          "alias_distance_Hz": 15.95897007525491,
+          "axial": true,
+          "endpoint_F_max": 0.0006435052894607516,
+          "freq_Hz": 8432.041029924745,
+          "mid_F_max": 0.0006434492589138778,
+          "root_defect_modal_max": 7.466034664047071e-08,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.0189526013160867e-05,
+            "peak_Hz": 1.989637305699482,
+            "share_above_hz8": 0.00014712507514899367
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 2.9783890547846965e-05,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.0001473703720998677
+          }
+        }
+      },
+      "independent_midpoint_gradient_max_delta_N": 1.17858739261123e-12,
+      "raw_endpoint_force_readback_sha": "53c0e0eb70a8f7efa9ab4fabcef351f32941f5bb3a875d82356f5b5a10210a5c",
+      "raw_sha": "fdc61f05eccc2f75d7f9c29c0b5f7922cbe36f217dfc7b128349dd1d8863a173",
+      "root_defect_probe_component_max": [
+        2.9372439962198403e-12,
+        4.822544679336957e-13,
+        2.0710139947196297e-10,
+        4.5587669979159046e-10
+      ],
+      "root_residual_free_physical_max_N": 4.1204766202030945e-10
+    },
+    "hz768_A60um": {
+      "critical_modes": {
+        "12": {
+          "alias_distance_Hz": 16.414868532593403,
+          "axial": false,
+          "endpoint_F_max": 2.2700951292051273e-08,
+          "freq_Hz": 16.414868532593403,
+          "mid_F_max": 1.8039908866642824e-08,
+          "root_defect_modal_max": 7.325606539982004e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 2.3477419203221404e-09,
+            "peak_Hz": 17.953246753246756,
+            "share_above_hz8": 0.9894461847389903
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 2.210392018675137e-09,
+            "peak_Hz": 14.0,
+            "share_above_hz8": 0.9888903392256373
+          }
+        },
+        "32": {
+          "alias_distance_Hz": 86.69690013487786,
+          "axial": true,
+          "endpoint_F_max": 2.9307616175868805e-05,
+          "freq_Hz": 86.69690013487786,
+          "mid_F_max": 2.930731995095435e-05,
+          "root_defect_modal_max": 3.766083476096281e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 1.3674816656376336e-06,
+            "peak_Hz": 1.994805194805195,
+            "share_above_hz8": 0.00013364859669332026
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 1.3582406322214188e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.0001335204720112046
+          }
+        },
+        "33": {
+          "alias_distance_Hz": 260.090702960714,
+          "axial": true,
+          "endpoint_F_max": 7.597739669538186e-05,
+          "freq_Hz": 260.090702960714,
+          "mid_F_max": 7.5976630346636e-05,
+          "root_defect_modal_max": 9.766487332404759e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.5450680197561657e-06,
+            "peak_Hz": 1.994805194805195,
+            "share_above_hz8": 0.0001336628407772766
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.5211114533620003e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00013353493879835225
+          }
+        },
+        "34": {
+          "alias_distance_Hz": 334.5154122394227,
+          "axial": true,
+          "endpoint_F_max": 6.891158348423256e-05,
+          "freq_Hz": 433.4845877605773,
+          "mid_F_max": 6.891089199246396e-05,
+          "root_defect_modal_max": 8.860577251307902e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.215303988139421e-06,
+            "peak_Hz": 1.994805194805195,
+            "share_above_hz8": 0.00013368642162922377
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.19357401889943e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00013355849622880307
+          }
+        },
+        "36": {
+          "alias_distance_Hz": 12.276666548117532,
+          "axial": true,
+          "endpoint_F_max": 7.070990990289964e-05,
+          "freq_Hz": 780.2766665481175,
+          "mid_F_max": 7.070921070997364e-05,
+          "root_defect_modal_max": 9.099277130039674e-09,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.2988751641543294e-06,
+            "peak_Hz": 1.994805194805195,
+            "share_above_hz8": 0.00013434511055479092
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.276581451734834e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00013424863439679858
+          }
+        },
+        "47": {
+          "alias_distance_Hz": 376.446095376818,
+          "axial": true,
+          "endpoint_F_max": 8.485048201902649e-05,
+          "freq_Hz": 2695.553904623182,
+          "mid_F_max": 8.484948776647295e-05,
+          "root_defect_modal_max": 1.0776918551136848e-08,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.959371808877102e-06,
+            "peak_Hz": 1.994805194805195,
+            "share_above_hz8": 0.0001725162546316579
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 3.932647236694218e-06,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00017270120793423928
+          }
+        },
+        "64": {
+          "alias_distance_Hz": 15.95897007525491,
+          "axial": true,
+          "endpoint_F_max": 0.0006435095078841689,
+          "freq_Hz": 8432.041029924745,
+          "mid_F_max": 0.0006435063859617831,
+          "root_defect_modal_max": 8.287098247203824e-08,
+          "spectrum_endpoint": {
+            "detrended_windowed_rms": 3.002984756854939e-05,
+            "peak_Hz": 1.994805194805195,
+            "share_above_hz8": 0.00014229212037659037
+          },
+          "spectrum_mid": {
+            "detrended_windowed_rms": 2.982690602725169e-05,
+            "peak_Hz": 2.0,
+            "share_above_hz8": 0.00014220851683689837
+          }
+        }
+      },
+      "independent_midpoint_gradient_max_delta_N": 1.2615316777320196e-12,
+      "raw_endpoint_force_readback_sha": "76f3326cea6c9d4afacfccf7e09f36adcbc40338da35bc3a91fab0355b7b4699",
+      "raw_sha": "236a8da65b7c739f9ae062d8da3a45632518dc209d848cf87dffffe269e8d6aa",
+      "root_defect_probe_component_max": [
+        1.629973533188056e-10,
+        5.266160867904504e-13,
+        4.16241285783876e-08,
+        5.429825778466535e-10
+      ],
+      "root_residual_free_physical_max_N": 4.700542725471835e-10
+    }
+  },
+  "scope": "independent endpoint 32-Gauss raw first-force evaluation, no original solver replay or altered results; convolution of root residual only diagnoses an approximate linear error component, not corrected solution. DFT of saved samples windowed/detrended, cannot prove absence of aliased bands above Nyquist."
+}
