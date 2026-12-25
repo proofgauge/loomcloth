@@ -1,0 +1,127 @@
+{
+  "status": "PASS represented chord conditional nonadjacent/adjacent thin only",
+  "synthetic": [
+    {
+      "name": "strict_parallel_clear",
+      "status": "CLEAR",
+      "witness": null
+    },
+    {
+      "name": "equality_retained",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "2209/250000",
+        "distance_m": 0.094,
+        "feature": "VF"
+      }
+    },
+    {
+      "name": "midpoint_cross_endpoints_clear",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "0",
+        "distance_m": 0.0,
+        "feature": "VF"
+      }
+    },
+    {
+      "name": "coplanar_overlap",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "0",
+        "distance_m": 0.0,
+        "feature": "VF"
+      }
+    },
+    {
+      "name": "coplanar_touch",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "0",
+        "distance_m": 0.0,
+        "feature": "VF"
+      }
+    },
+    {
+      "name": "interior_edge_face",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "0",
+        "distance_m": 0.0,
+        "feature": "finite_edge_face"
+      }
+    },
+    {
+      "name": "edge_edge_near",
+      "status": "CONTACT_or_DEFICIT",
+      "witness": {
+        "distance2_m": "1/400",
+        "distance_m": 0.05,
+        "feature": "VF"
+      }
+    },
+    {
+      "name": "collapse_midchord",
+      "status": "HOLD_degenerate",
+      "witness": null
+    },
+    {
+      "name": "shared_edge_planar_opposite",
+      "status": "CLEAR"
+    },
+    {
+      "name": "shared_edge_same_side_overlap",
+      "status": "EXTRA_SHARED_EDGE_OVERLAP"
+    },
+    {
+      "name": "shared_vertex_opposite_cones",
+      "status": "CLEAR"
+    },
+    {
+      "name": "shared_vertex_extra_overlap",
+      "status": "HOLD_vertex_adjacency"
+    },
+    {
+      "name": "small exhaustive swept box equivalence",
+      "status": "PASS",
+      "pairs": 10
+    },
+    {
+      "name": "NaN input rejected",
+      "status": "PASS"
+    }
+  ],
+  "actual": {
+    "source_sha256": "908a5a51db3aae463686eba8bda6d921e7ba7e11ae7215fa507e7f281677d204",
+    "ticks": [
+      10,
+      11
+    ],
+    "scale_int": 147573952589676412928,
+    "total_pairs": 6478200,
+    "checked_candidates": 29528,
+    "nonadjacent": 5136,
+    "shared_edge": 5310,
+    "shared_vertex": 19082,
+    "tri_area_certified": 3600,
+    "culled_pairs": 6448672
+  },
+  "limits": {
+    "gap_m": "47/500",
+    "wall_s": 25.0,
+    "max_depth": 6,
+    "max_calls": 40000
+  },
+  "interpretation": "nonadjacent conditional R47mm clearance and thin adjacency for actual linear chord only; no full thickness/local shell or native internal trajectory",
+  "budget": {
+    "calls": 29546,
+    "axes": 65215,
+    "exact": 6,
+    "deep": 6,
+    "clear_axis": 5137,
+    "split": 0
+  },
+  "wall_s": 4.027849081001477,
+  "cpu_s": 4.0272556459999995,
+  "peak_rss_KiB": 29736
+}
