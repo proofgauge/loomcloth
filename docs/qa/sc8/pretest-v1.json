@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "base_cpu_s": 5.002177696,
+  "cache_cpu_s": 5.479667633,
+  "ratio": 0.9128615147888843,
+  "distinct_endpoints": 5,
+  "pair_stats_distinct": {
+    "hit": 288,
+    "miss": 892,
+    "eviction": 0,
+    "live": 892,
+    "maxsize": 4096
+  },
+  "stats": {
+    "pair": {
+      "hit": 753,
+      "miss": 899,
+      "eviction": 0,
+      "live": 899,
+      "maxsize": 4096
+    },
+    "endpoint": {
+      "hit": 1,
+      "miss": 2,
+      "eviction": 0,
+      "live": 2,
+      "maxsize": 32
+    },
+    "endpoint_reuse": [
+      {
+        "source_broadphase_s": 0.0013809540032525547,
+        "source_narrowphase_s": 0.04734900100447703,
+        "lookup_s": 1.3409997336566448e-05
+      }
+    ]
+  }
+}

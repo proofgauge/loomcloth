@@ -1,0 +1,76 @@
+{
+  "source_sha256": "0a326fa81e28fd60af9703c40dc673e028f5d7519cb6fe121d7281e10582607d",
+  "original_SC7_numeric_pass": false,
+  "original_SC7_comparison_pass": false,
+  "identical_recorded_prefix_and_traces": true,
+  "prior_trace_bytes_equal": {
+    "tick-14-event-00-dykstra.jsonl": true,
+    "tick-13-event-00-dykstra.jsonl": true,
+    "tick-13-event-02-dykstra.jsonl": true
+  },
+  "cache": {
+    "pair": {
+      "hit": 1816,
+      "miss": 4084,
+      "eviction": 0,
+      "live": 4084,
+      "maxsize": 4096
+    },
+    "endpoint": {
+      "hit": 8,
+      "miss": 25,
+      "eviction": 0,
+      "live": 25,
+      "maxsize": 32
+    },
+    "endpoint_reuse": [
+      {
+        "source_broadphase_s": 0.0010978810023516417,
+        "source_narrowphase_s": 1.0210416329937289,
+        "lookup_s": 0.00021832600032212213
+      },
+      {
+        "source_broadphase_s": 0.002779367998300586,
+        "source_narrowphase_s": 0.8444857970025623,
+        "lookup_s": 0.0019355480035301298
+      },
+      {
+        "source_broadphase_s": 0.004535362000751775,
+        "source_narrowphase_s": 0.8252277799983858,
+        "lookup_s": 3.684499824885279e-05
+      },
+      {
+        "source_broadphase_s": 0.004535362000751775,
+        "source_narrowphase_s": 0.8252277799983858,
+        "lookup_s": 3.628499689511955e-05
+      },
+      {
+        "source_broadphase_s": 0.002895081001042854,
+        "source_narrowphase_s": 0.9924458129971754,
+        "lookup_s": 3.543300408637151e-05
+      },
+      {
+        "source_broadphase_s": 0.002895081001042854,
+        "source_narrowphase_s": 0.9924458129971754,
+        "lookup_s": 3.9147998904809356e-05
+      },
+      {
+        "source_broadphase_s": 0.00407228999392828,
+        "source_narrowphase_s": 0.8418995390020427,
+        "lookup_s": 0.00020554599905153736
+      },
+      {
+        "source_broadphase_s": 0.00407228999392828,
+        "source_narrowphase_s": 0.8418995390020427,
+        "lookup_s": 3.857699630316347e-05
+      }
+    ]
+  },
+  "comparison_pass": false,
+  "actual_outer_count": 5,
+  "actual_source_elapsed_s": 56.0462844079957,
+  "wrapper_wall_s": 57.136833900003694,
+  "wrapper_cpu_s": 55.528627755,
+  "stop_reason": "tick 17: internal wall cap; reserve evidence time",
+  "no_production_adoption": true
+}
