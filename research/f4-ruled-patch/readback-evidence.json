@@ -1,0 +1,212 @@
+{
+  "original_passed": false,
+  "original_stop_reason": "bad operand type for abs(): 'list'",
+  "comparison_scope": "stored data only; no re-evaluation of geometry, material force, physics or quadrature",
+  "fixture_count": 48,
+  "resolution_comparison": {
+    "warp": [
+      {
+        "name": "flat",
+        "membrane_J": 0.0,
+        "bend_J": 0.0,
+        "area_m2": 1.0842021724855044e-19,
+        "parameter_gradient_abs_diff": 0.0,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "rigid_flat",
+        "membrane_J": 3.4211388289180104e-48,
+        "bend_J": 0.0,
+        "area_m2": 0.0,
+        "parameter_gradient_abs_diff": 0.0,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "long_source_stretch",
+        "membrane_J": 2.710505431213761e-20,
+        "bend_J": 0.0,
+        "area_m2": 2.168404344971009e-19,
+        "parameter_gradient_abs_diff": 8.777700788442644e-16,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "cross_source_stretch",
+        "membrane_J": 4.336808689942018e-19,
+        "bend_J": 0.0,
+        "area_m2": 2.168404344971009e-19,
+        "parameter_gradient_abs_diff": 9.020562075079397e-16,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "both_source_stretch",
+        "membrane_J": 1.0842021724855044e-18,
+        "bend_J": 0.0,
+        "area_m2": 2.168404344971009e-19,
+        "parameter_gradient_abs_diff": 9.020562075079397e-16,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "flat_shear_plus",
+        "membrane_J": 6.776263578034403e-21,
+        "bend_J": 0.0,
+        "area_m2": 1.6263032587282567e-19,
+        "parameter_gradient_abs_diff": 3.0357660829594124e-18,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "flat_shear_minus",
+        "membrane_J": 6.776263578034403e-21,
+        "bend_J": 0.0,
+        "area_m2": 1.6263032587282567e-19,
+        "parameter_gradient_abs_diff": 3.0357660829594124e-18,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "pure_cylinder_plus",
+        "membrane_J": 1.9071225798567734e-34,
+        "bend_J": 1.0587911840678754e-21,
+        "area_m2": 1.0842021724855044e-19,
+        "parameter_gradient_abs_diff": 9.719703069743096e-20,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "pure_cylinder_minus",
+        "membrane_J": 1.9071225798567734e-34,
+        "bend_J": 1.0587911840678754e-21,
+        "area_m2": 1.0842021724855044e-19,
+        "parameter_gradient_abs_diff": 9.719703069743096e-20,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "stretched_cylinder",
+        "membrane_J": 8.673617379884035e-19,
+        "bend_J": 5.293955920339377e-23,
+        "area_m2": 2.168404344971009e-19,
+        "parameter_gradient_abs_diff": 9.020562075079397e-16,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "rigid_cylinder",
+        "membrane_J": 1.6018425556727786e-33,
+        "bend_J": 1.1117307432712692e-21,
+        "area_m2": 1.6263032587282567e-19,
+        "parameter_gradient_abs_diff": 9.719703069743096e-20,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "curved_shear_fixture_only",
+        "membrane_J": 2.710505431213761e-20,
+        "bend_J": 1.0587911840678754e-22,
+        "area_m2": 2.168404344971009e-19,
+        "parameter_gradient_abs_diff": 1.3010426069826053e-18,
+        "common_saved_node_abs_diff_m": 0.0
+      }
+    ],
+    "weft": [
+      {
+        "name": "flat",
+        "membrane_J": 0.0,
+        "bend_J": 0.0,
+        "area_m2": 1.0842021724855044e-19,
+        "parameter_gradient_abs_diff": 0.0,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "rigid_flat",
+        "membrane_J": 3.28429327576129e-47,
+        "bend_J": 0.0,
+        "area_m2": 0.0,
+        "parameter_gradient_abs_diff": 0.0,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "long_source_stretch",
+        "membrane_J": 4.336808689942018e-19,
+        "bend_J": 0.0,
+        "area_m2": 2.168404344971009e-19,
+        "parameter_gradient_abs_diff": 9.020562075079397e-16,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "cross_source_stretch",
+        "membrane_J": 2.710505431213761e-20,
+        "bend_J": 0.0,
+        "area_m2": 2.168404344971009e-19,
+        "parameter_gradient_abs_diff": 8.777700788442644e-16,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "both_source_stretch",
+        "membrane_J": 1.0842021724855044e-18,
+        "bend_J": 0.0,
+        "area_m2": 2.168404344971009e-19,
+        "parameter_gradient_abs_diff": 9.020562075079397e-16,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "flat_shear_plus",
+        "membrane_J": 6.776263578034403e-21,
+        "bend_J": 0.0,
+        "area_m2": 1.6263032587282567e-19,
+        "parameter_gradient_abs_diff": 3.0357660829594124e-18,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "flat_shear_minus",
+        "membrane_J": 6.776263578034403e-21,
+        "bend_J": 0.0,
+        "area_m2": 1.6263032587282567e-19,
+        "parameter_gradient_abs_diff": 3.0357660829594124e-18,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "pure_cylinder_plus",
+        "membrane_J": 5.448921656733593e-35,
+        "bend_J": 6.088049308390284e-22,
+        "area_m2": 1.0842021724855044e-19,
+        "parameter_gradient_abs_diff": 2.0805246766933752e-20,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "pure_cylinder_minus",
+        "membrane_J": 5.448921656733593e-35,
+        "bend_J": 6.088049308390284e-22,
+        "area_m2": 1.0842021724855044e-19,
+        "parameter_gradient_abs_diff": 2.0805246766933752e-20,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "stretched_cylinder",
+        "membrane_J": 1.0842021724855044e-18,
+        "bend_J": 0.0,
+        "area_m2": 2.168404344971009e-19,
+        "parameter_gradient_abs_diff": 1.2247147740396258e-15,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "rigid_cylinder",
+        "membrane_J": 4.561986543251819e-34,
+        "bend_J": 6.352747104407253e-22,
+        "area_m2": 1.6263032587282567e-19,
+        "parameter_gradient_abs_diff": 2.0805246766933752e-20,
+        "common_saved_node_abs_diff_m": 0.0
+      },
+      {
+        "name": "curved_shear_fixture_only",
+        "membrane_J": 1.3552527156068805e-20,
+        "bend_J": 0.0,
+        "area_m2": 2.168404344971009e-19,
+        "parameter_gradient_abs_diff": 2.2768245622195593e-18,
+        "common_saved_node_abs_diff_m": 0.0
+      }
+    ]
+  },
+  "retained_old_failures": {
+    "old_edge_failure": 0,
+    "old_face_failure": 0,
+    "old_area_failure": 12,
+    "old_aspect_failure": 24,
+    "actual_curved_area_failure": 12
+  },
+  "stored_resolution_gate_passed": true
+}
