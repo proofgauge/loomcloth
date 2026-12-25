@@ -1,0 +1,69 @@
+{
+  "input": "loomcloth-heavy-tear-visual-20261225/actual-v4-settle-excerpt/preview-poses.npz",
+  "input_sha": "dcadce440e2e0885cc91a70e20c6cfe64cff5df61689b0058231e77d88cdcc71",
+  "source_sha": "dd7a1aebbf572cf475d2329f633bc8cb4d9226047e1a209db6c899691f5f0910",
+  "frames": [
+    {
+      "index": 96,
+      "source_pose": "9fe7c4b430e2fcc1f1225f8e4b4bffe81f48f96eadaa0d3be25dca6154e17801",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24480,
+      "file": "frame_096.png",
+      "sha256": "423ff79843bc8cb7ebc81acd464203a1598059b908fa688c7721371ef73beac0",
+      "seconds": 1.8847686910012271
+    },
+    {
+      "index": 108,
+      "source_pose": "652ff75c5d8e32859d76f3040308797e30900700050af536ea2326261d604768",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_108.png",
+      "sha256": "d76041f5869b7f53f9f72cd828523250edc69e81f13e135198cf146288bb5ffa",
+      "seconds": 1.3335900779929943
+    },
+    {
+      "index": 112,
+      "source_pose": "fbbeee31b7380091c69d0e74b65886df2639d3869885e42fe3d4b6096efc7ddb",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_112.png",
+      "sha256": "e8017fea1c044c47d6184b088f49f21567d5c472206d84b07bcc2a003381ca84",
+      "seconds": 1.6092587590101175
+    },
+    {
+      "index": 124,
+      "source_pose": "4cf9a5ef2ffe10aa3b85c19fffc2e4e3a7c18083ca44e28b6762740ebed29a73",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_124.png",
+      "sha256": "ba474cf49821109e577fbeba1861ac32a8ce209c3f60f23c83201cbc671acb19",
+      "seconds": 1.1899394590000156
+    },
+    {
+      "index": 143,
+      "source_pose": "b55f651743195931b5b33741ea826d7f30da9631aa9e72b94c70916a84257b8f",
+      "cloth_vertices": 12404,
+      "cloth_faces": 24800,
+      "exposed_fibre_faces": 24840,
+      "file": "frame_143.png",
+      "sha256": "4a7fbea7749390bb9f0017ae488fff386fd8c966a57aa3b0a99e25d857046e46",
+      "seconds": 1.4544800849980675
+    }
+  ],
+  "resolution": [
+    320,
+    360
+  ],
+  "samples": 6,
+  "cpu_threads": 4,
+  "denoise": false,
+  "wall_seconds": 7.879371039001853,
+  "material": "authored matte wool visual analog; uncalibrated appearance; actual 0.09m world-Z shell + fray",
+  "preview_support": true,
+  "camera": "42deg vertical FOV fixed view full; neutral background compositor and actual shadow-catcher floor, no historic architecture",
+  "scope": "actual provided positions only; no physics claim, no new geometry motion"
+}
