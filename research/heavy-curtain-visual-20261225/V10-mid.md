@@ -1,0 +1,5 @@
+# V10 actual selected asymmetric local tip — REJECT new-rest tear family
+
+![Actual V10 one midpoint](render-visual/actual-v10-asym-tip-stage-v3/frame_072.png)
+
+Replace only the old local V3 depth field on V9 midpoint with a broader rounded left pull crest and shorter weaker right crease. Exact same XY, outer/cut edges, static new-rest shape, UV, release time, stable fibres, stage and camera. Actual pose .095s; new tip peak .300m, peak delta from V9 .227m, local edge ratio .824–1.932, p95 absolute ratio change .0432%; authored no material or physical claim. Actual selected one 320px CPU render1.971s. Lead, renderer and independent QA found only a very subtle shadow change; V4 diagonal tip much clearer; no meaningful visual gain. Stop this entire V9/V10 sparse integration family, do not make 144 or a closeup to salvage it. V4 best integrated video preserved/HOLD. New separate native preformed rest ordinary gravity sample V11 source and actual state receipt captured; distinct method, no tear or final claim.
