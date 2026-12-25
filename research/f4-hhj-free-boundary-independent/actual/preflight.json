@@ -1,0 +1,118 @@
+{
+  "F": 68,
+  "I": 352,
+  "dummy": {
+    "full_shape_dummy": true,
+    "negative_cases": [
+      "bad_shape",
+      "nan",
+      "inf",
+      "bad_list",
+      "scalar_vector",
+      "bad_extra",
+      "bad_missing",
+      "bool_scalar",
+      "bad_basis"
+    ],
+    "new_full": {
+      "inf_N": 1.0,
+      "inf_W": 1.0,
+      "l2_N": 1.118033988749895,
+      "l2_W": 1.118033988749895
+    },
+    "old_full": {
+      "inf_N": 2.0,
+      "inf_W": 2.0,
+      "l2_N": 2.23606797749979,
+      "l2_W": 2.23606797749979
+    },
+    "width_even": {
+      "inf_N": 0.30000000000000004,
+      "inf_W": 0.30000000000000004,
+      "l2_N": 0.5477225575051662,
+      "l2_W": 0.5477225575051662
+    },
+    "width_odd": {
+      "inf_N": 1.5,
+      "inf_W": 1.5,
+      "l2_N": 2.1213203435596424,
+      "l2_W": 2.1213203435596424
+    }
+  },
+  "free_edges": 34,
+  "manufactured": {
+    "admissible": {
+      "decrease_J": 0.0,
+      "distance_J": 2.2221539995794592e-39,
+      "excluded_residual_norm": 2.942183513837273e-20,
+      "identity_error_J": 2.2221539995794592e-39,
+      "new_J": 1.520000000000006e-09,
+      "new_residual": 1.8452424100601746e-15,
+      "old_J": 1.520000000000006e-09,
+      "old_residual": 1.8283243861988525e-15,
+      "parts_v_j_cross_J": {
+        "new": [
+          1.520000000000006e-09,
+          0.0,
+          0.0
+        ],
+        "old": [
+          1.520000000000006e-09,
+          0.0,
+          0.0
+        ]
+      },
+      "tolerance_J": 3.040000000000012e-17
+    },
+    "admissible_error": 4.0657581468206416e-20,
+    "excluded": {
+      "decrease_J": 3.6710196420203326e-10,
+      "distance_J": 3.6710196420203326e-10,
+      "excluded_residual_norm": 8.209524242363047e-05,
+      "identity_error_J": 0.0,
+      "new_J": 1.9661614831422447e-10,
+      "new_residual": 3.7059405207685997e-16,
+      "old_J": 5.637181125162577e-10,
+      "old_residual": 2.0875985154425739e-16,
+      "parts_v_j_cross_J": {
+        "new": [
+          1.9661614831422447e-10,
+          0.0,
+          0.0
+        ],
+        "old": [
+          5.637181125162577e-10,
+          0.0,
+          0.0
+        ]
+      },
+      "tolerance_J": 1.1274362250325155e-17
+    }
+  },
+  "mask_negative": [
+    "short",
+    "clamp_replace",
+    "interior_replace"
+  ],
+  "mass_negative": [
+    "negative_diag",
+    "rank_deficient",
+    "nonfinite"
+  ],
+  "mass_relative_error": 4.3647559299186356e-15,
+  "old_mass": {
+    "scaled_max": 3.3512935731199933,
+    "scaled_min": 0.037435460960482544,
+    "symmetry": 2.2204460492503126e-16
+  },
+  "passed": true,
+  "plan_sha256": "6e3a0e85928fe7d49a14820466fcac1aa71277ff4c6a1496b3e80ffecb06024e",
+  "principal_mass": {
+    "scaled_max": 3.179662314133399,
+    "scaled_min": 0.04284630438040905,
+    "symmetry": 2.2204460492503126e-16
+  },
+  "source_sha256": "e507d905022c098c2a0822a129fd0b5f84e909eef103645d4801b00921226982",
+  "stored_synthetic_nonzero_edge_work": 0.00026711844698158754,
+  "stored_synthetic_reference": 0.0002671184469815958
+}
