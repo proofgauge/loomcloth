@@ -1,0 +1,71 @@
+{
+  "scope": "Actual readback from fresh public clone of delivery branch, no new shape/texture or simulation",
+  "verified_base_commit": "c07ce01f796b447af16c5abb6d6ca5e84ef160d2",
+  "original_main_ref": "0e5e02cac3a74d7b98b14cede33902e79ee8fc90",
+  "geometry": {
+    "frames": 144,
+    "fps": 24,
+    "duration_s": 6,
+    "ordered_all": true,
+    "all_mesh_hashes": true,
+    "all_indices_UV_finite": true,
+    "front_back_edge_face_totals": [
+      1728000,
+      1728000,
+      102676
+    ],
+    "fray_faces_total": 2185960,
+    "max_fray_faces": 24840,
+    "source_pose_archive_sha256": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32",
+    "npz_bytes": 105996094,
+    "chunks": 12,
+    "restored_exact_original_npz_sha256": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32"
+  },
+  "joined_npz": {
+    "bytes": 104923781,
+    "sha256": "397d91e6dcad93c04d3c67c5e09f2b6ed5cb362d69dbf32187cc60ad0b92a54d",
+    "frames": 144,
+    "positions_shape": [
+      144,
+      6202,
+      3
+    ],
+    "body_positions_shape": [
+      144,
+      12404,
+      3
+    ],
+    "fray_faces": 2185960
+  },
+  "video_sha256": "f459d9b80fd3e879fa69266f6345e1f68ebf95850edb4d0bea491a5cf98f8740",
+  "actual_open_render": {
+    "frame": 72,
+    "source_pose_sha256": "b52f803972b638de72c3327a5992df83e8e4c83e5ca5c0fa1a933161190d08d2",
+    "actual_mesh_arrays_exact": true,
+    "body_vertices": 12404,
+    "front_faces": 12000,
+    "back_faces": 12000,
+    "edge_faces": 740,
+    "fray_vertices": 9790,
+    "fray_faces": 17800,
+    "UV_exact": true,
+    "renderer_sha256": "d78cd35fa4b34963e2d979205ef170bbcc072d023ebe8fcdc1d33a95fede7dee",
+    "render_sha256": "01970cf9938818014ba6e808f54708217c853b2c6d5b917cc77a3254317ef2be",
+    "resolution": [
+      320,
+      360
+    ],
+    "samples": 6
+  },
+  "prior_V16_frame_072_sha256": "d16662d421a71aa689fe407d7fa2e8fa312e91c5104138e398110b5fb427a85c",
+  "decoded_RGB_equal_to_original": true,
+  "RGB_MAE": 0,
+  "RGB_max_error": 0,
+  "opened_blend_saved_bytes": 4398052,
+  "verified_entrypoints": [
+    "python delivery.py verify",
+    "python delivery.py join whole.npz",
+    "blender -b --offline-mode --python render_delivery.py -- --frame 72 --out frame072.png --blend frame072.blend"
+  ],
+  "limitations": "Original authored raw generation source and original S5D/S5C input archives included; full raw-from-input chain was not rerun in fresh clone, but exact shipped original raw archive was reconstructed byte-for-byte, and actual explicit source geometry was matched to old GLB and per-frame generated body/fray before delivery."
+}
