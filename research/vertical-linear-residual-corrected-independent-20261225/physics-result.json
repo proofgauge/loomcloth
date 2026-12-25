@@ -1,0 +1,189 @@
+{
+  "arms": {
+    "hz1536_A60um": {
+      "LD16_projected_residual_physical_N": 0.0,
+      "LD16_split_endpoint_force_max_N": 0.0,
+      "Q32_endpoint_force_max_N": 2.4342536328342216e-12,
+      "Q32_material_deltaU_max_error_J": 1.8702279000011194e-22,
+      "actual_midpoint_residual_interpolation_RMS_physical_N": 2.4973337849574376e-10,
+      "actual_midpoint_residual_interpolation_max_physical_N": 5.812475624426077e-10,
+      "analytic_angular_balance_max_Nm": 1.7902273943407888e-16,
+      "analytic_free_force_max_N": 2.285189461411626e-15,
+      "analytic_support_resultant_max_N": 2.2876763876890343e-15,
+      "endpoint_step_m": 1.9073093760925494e-07,
+      "frame_chord_move_m": 1.2173496871021986e-05,
+      "geometry_enclosure_margin": [
+        9.305781891221561e-23,
+        8.673617379884035e-18
+      ],
+      "geometry_independent_max": [
+        0.000278104095485468,
+        0.006264023495672102,
+        0.0008358423280049084,
+        3.855781574231033e-07,
+        0.009367163978174954
+      ],
+      "independent_GL24_Q32_checkpoint_max_N_Nm_N": [
+        2.287561899274812e-15,
+        2.9893791717228932e-12,
+        3.0921349127311135e-10
+      ],
+      "independent_checkpoint_count": 9,
+      "independent_endpoint_chord_delta_bound": 0.00017357748051882957,
+      "independent_endpoint_chord_jac_bound": 0.0005221174117068315,
+      "internal_torque_max_Nm": 1.6366160511336453e-11,
+      "kinetic_phys_modal_max_diff_J": 1.1632227364026952e-25,
+      "ledger_closure_max_J": 3.025694172464485e-26,
+      "ledger_defect_max_diff_J": 1.026004511133301e-28,
+      "ledger_internal_torque_difference_Nm": 1.2705494208814505e-21,
+      "ledger_torque_difference_Nm": 1.6273455063000735e-19,
+      "meanY_reconstruct": 0.0,
+      "root_relative": 1.6277882715095933e-15,
+      "root_work_ledger_diff_J": 2.8698592549372254e-42,
+      "steps": 768,
+      "support_reconstruct_max_N": 2.541098841762901e-21,
+      "tauY_reconstruct": 0.0
+    },
+    "hz384_A0um": {
+      "LD16_projected_residual_physical_N": 0.0,
+      "LD16_split_endpoint_force_max_N": 0.0,
+      "Q32_endpoint_force_max_N": 2.1654444228534213e-12,
+      "Q32_material_deltaU_max_error_J": 6.629513091767519e-29,
+      "actual_midpoint_residual_interpolation_RMS_physical_N": 2.8736325049910837e-17,
+      "actual_midpoint_residual_interpolation_max_physical_N": 5.14571350812775e-17,
+      "analytic_angular_balance_max_Nm": 4.596136126347993e-28,
+      "analytic_free_force_max_N": 2.7065433245033693e-17,
+      "analytic_support_resultant_max_N": 1.7870789560886975e-17,
+      "endpoint_step_m": 2.220446049250313e-16,
+      "frame_chord_move_m": 2.220446049250313e-16,
+      "geometry_enclosure_margin": [
+        1.0452406994178406e-29,
+        8.673617379884035e-18
+      ],
+      "geometry_independent_max": [
+        0.00013595357603970546,
+        0.00022658929516724215,
+        0.0004079474430082808,
+        3.4145764175946246e-16,
+        0.009371175492721796
+      ],
+      "independent_GL24_Q32_checkpoint_max_N_Nm_N": [
+        3.4766957985982224e-17,
+        2.7207977853873635e-28,
+        9.046150359859298e-13
+      ],
+      "independent_checkpoint_count": 3,
+      "independent_endpoint_chord_delta_bound": 0.0001359535760203645,
+      "independent_endpoint_chord_jac_bound": 0.0004079474429499744,
+      "internal_torque_max_Nm": 1.8011057317782593e-39,
+      "kinetic_phys_modal_max_diff_J": 1.4573504028978098e-43,
+      "ledger_closure_max_J": 1.8115297871544974e-43,
+      "ledger_defect_max_diff_J": 5.605193857299268e-44,
+      "ledger_internal_torque_difference_Nm": 5.156778348715327e-43,
+      "ledger_torque_difference_Nm": 6.457183323608757e-42,
+      "meanY_reconstruct": 0.0,
+      "root_relative": 1.1367794122094791e-15,
+      "root_work_ledger_diff_J": 1.7105694144590052e-49,
+      "steps": 192,
+      "support_reconstruct_max_N": 1.2555634240350361e-42,
+      "tauY_reconstruct": 0.0
+    },
+    "hz384_A60um": {
+      "LD16_projected_residual_physical_N": 0.0,
+      "LD16_split_endpoint_force_max_N": 0.0,
+      "Q32_endpoint_force_max_N": 2.2874360126823258e-12,
+      "Q32_material_deltaU_max_error_J": 1.9848457292151322e-22,
+      "actual_midpoint_residual_interpolation_RMS_physical_N": 2.697117158226513e-10,
+      "actual_midpoint_residual_interpolation_max_physical_N": 5.583735953170554e-10,
+      "analytic_angular_balance_max_Nm": 1.7902183946157242e-16,
+      "analytic_free_force_max_N": 2.284386927048643e-15,
+      "analytic_support_resultant_max_N": 2.2876277130730693e-15,
+      "endpoint_step_m": 7.628691047160503e-07,
+      "frame_chord_move_m": 1.2173301559720217e-05,
+      "geometry_enclosure_margin": [
+        5.128519797828772e-22,
+        8.673617379884035e-18
+      ],
+      "geometry_independent_max": [
+        0.00027832092982403215,
+        0.006281403988964559,
+        0.000836496891147687,
+        1.5339784823414167e-06,
+        0.00936715784164549
+      ],
+      "independent_GL24_Q32_checkpoint_max_N_Nm_N": [
+        2.2876298471990497e-15,
+        2.5256696239464216e-11,
+        3.0338567355005893e-10
+      ],
+      "independent_checkpoint_count": 3,
+      "independent_endpoint_chord_delta_bound": 0.00017357752155229596,
+      "independent_endpoint_chord_jac_bound": 0.0005221175348357825,
+      "internal_torque_max_Nm": 4.075873173804099e-11,
+      "kinetic_phys_modal_max_diff_J": 1.0985992510469899e-25,
+      "ledger_closure_max_J": 3.343659412996626e-26,
+      "ledger_defect_max_diff_J": 3.8418758679427683e-28,
+      "ledger_internal_torque_difference_Nm": 8.470329472543003e-22,
+      "ledger_torque_difference_Nm": 2.049009095355105e-20,
+      "meanY_reconstruct": 0.0,
+      "root_relative": 1.6830058729982604e-15,
+      "root_work_ledger_diff_J": 6.887662211849341e-41,
+      "steps": 192,
+      "support_reconstruct_max_N": 2.541098841762901e-21,
+      "tauY_reconstruct": 0.0
+    },
+    "hz768_A60um": {
+      "LD16_projected_residual_physical_N": 0.0,
+      "LD16_split_endpoint_force_max_N": 0.0,
+      "Q32_endpoint_force_max_N": 2.590806128110012e-12,
+      "Q32_material_deltaU_max_error_J": 2.0080294045864915e-22,
+      "actual_midpoint_residual_interpolation_RMS_physical_N": 2.5602894093112235e-10,
+      "actual_midpoint_residual_interpolation_max_physical_N": 5.680890979675112e-10,
+      "analytic_angular_balance_max_Nm": 1.7901947041629807e-16,
+      "analytic_free_force_max_N": 2.2846040476120618e-15,
+      "analytic_support_resultant_max_N": 2.287666653427586e-15,
+      "endpoint_step_m": 3.814524145560891e-07,
+      "frame_chord_move_m": 1.2173430379946703e-05,
+      "geometry_enclosure_margin": [
+        1.8776999904953728e-22,
+        8.673617379884035e-18
+      ],
+      "geometry_independent_max": [
+        0.0002782943846886399,
+        0.006279239510287094,
+        0.0008364167694640798,
+        7.690446644733791e-07,
+        0.009367158592786274
+      ],
+      "independent_GL24_Q32_checkpoint_max_N_Nm_N": [
+        2.2875827971658076e-15,
+        8.15348722712045e-12,
+        2.9719845210209454e-10
+      ],
+      "independent_checkpoint_count": 5,
+      "independent_endpoint_chord_delta_bound": 0.00017357748911054984,
+      "independent_endpoint_chord_jac_bound": 0.0005221174374879705,
+      "internal_torque_max_Nm": 2.9696763472448844e-11,
+      "kinetic_phys_modal_max_diff_J": 1.1632227364026952e-25,
+      "ledger_closure_max_J": 3.047370235608157e-26,
+      "ledger_defect_max_diff_J": 1.8389125776399318e-28,
+      "ledger_internal_torque_difference_Nm": 8.470329472543003e-22,
+      "ledger_torque_difference_Nm": 6.13073182799802e-20,
+      "meanY_reconstruct": 0.0,
+      "root_relative": 1.650397992122797e-15,
+      "root_work_ledger_diff_J": 2.8698592549372254e-42,
+      "steps": 384,
+      "support_reconstruct_max_N": 2.541098841762901e-21,
+      "tauY_reconstruct": 0.0
+    }
+  },
+  "original_HOLD": true,
+  "scope": "Saved only continuous analytical path, independent force/moment and numerical enclosure arithmetic; original HOLD",
+  "sha256": {
+    "hz1536_A60um": "8649719af2eeb52d2af18f3e0b22cab8c66295e63b534b9421bfd5f73f317967",
+    "hz384_A0um": "918d5548765010df4958d18cc5e29bcb5767708b324d4d62f5b55f93e46ffe55",
+    "hz384_A60um": "5262527c39ddf4d6bcf1a0ac26b52c8d525da09ed01e9e392c7198999f17e3ac",
+    "hz768_A60um": "1fb108b6e1991554406fadf92b4368d98a93b7bd0c17685621711603a96de2d6"
+  },
+  "wall_s": 5.320347130007576
+}
