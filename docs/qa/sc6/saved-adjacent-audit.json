@@ -1,0 +1,357 @@
+{
+  "source_c80_sha256": "6dbe7cfddeeaef75c61fed0b226019381193b44cdcb9f55ffdbdce91bba692f4",
+  "input_npz_sha256": "d6c04bdb23e3caede940d01edd8672cb5b2d67a05c389a9fd918538b8da0696a",
+  "input_evidence_sha256": "7956ffd3413a4d99b86a0a0377ca7a7dcc08a8a5118fa0afaea8a4240a67cef6",
+  "old_SC5C_numeric_pass": false,
+  "controls": [
+    {
+      "name": "shared_edge_planar_opposite",
+      "classification": "CLEAR",
+      "expected_clear": true,
+      "witness": null,
+      "budget": {
+        "calls": 1,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      }
+    },
+    {
+      "name": "shared_edge_midchord_overlap",
+      "classification": "EXTRA_SHARED_EDGE_OVERLAP",
+      "expected_clear": false,
+      "witness": null,
+      "budget": {
+        "calls": 1,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      }
+    },
+    {
+      "name": "shared_vertex_opposite_cones",
+      "classification": "CLEAR",
+      "expected_clear": true,
+      "witness": null,
+      "budget": {
+        "calls": 1,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      }
+    },
+    {
+      "name": "shared_vertex_midchord_overlap",
+      "classification": "HOLD_vertex_adjacency",
+      "expected_clear": false,
+      "witness": {
+        "subinterval": 0,
+        "child": {
+          "subinterval": 1,
+          "child": {
+            "subinterval": 1,
+            "child": {
+              "subinterval": 1,
+              "child": {
+                "subinterval": 1,
+                "child": {
+                  "subinterval": 1,
+                  "child": null
+                }
+              }
+            }
+          }
+        }
+      },
+      "budget": {
+        "calls": 12,
+        "axes": 0,
+        "exact": 0,
+        "deep": 6,
+        "clear_axis": 0,
+        "split": 0
+      }
+    },
+    {
+      "name": "wrong_winding",
+      "classification": "REJECT",
+      "reason": "inconsistent shared-edge winding",
+      "expected_clear": false
+    },
+    {
+      "name": "duplicate_unoriented",
+      "classification": "REJECT",
+      "reason": "duplicate unoriented triangle",
+      "expected_clear": false
+    },
+    {
+      "name": "bowtie_vertex_fan",
+      "classification": "REJECT",
+      "reason": "not a single edge-connected sheet",
+      "expected_clear": false
+    },
+    {
+      "name": "negative_ID",
+      "classification": "REJECT",
+      "reason": "valid distinct triangle vertex IDs",
+      "expected_clear": false
+    },
+    {
+      "name": "float32_input",
+      "classification": "REJECT",
+      "reason": "finite float64 representation only",
+      "expected_clear": false
+    },
+    {
+      "name": "nan_input",
+      "classification": "REJECT",
+      "reason": "bounded finite coordinates",
+      "expected_clear": false
+    }
+  ],
+  "results": [
+    {
+      "name": "accepted_subchord_0_t12_[0.0, 0.8935546875]",
+      "passed": true,
+      "topology": {
+        "vertices": 39,
+        "faces": 48,
+        "edges": 86,
+        "boundary_edges": 28,
+        "euler": 1,
+        "nonincident": 916,
+        "shared_vertex": 154,
+        "shared_edge": 58,
+        "duplicate": 0
+      },
+      "checked": 212,
+      "status_counts": {
+        "CLEAR": 212
+      },
+      "failures": [],
+      "budget": {
+        "calls": 212,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      },
+      "wall_s": 0.015933221999148373
+    },
+    {
+      "name": "accepted_subchord_1_t12_[0.8935546875, 0.897270917892456]",
+      "passed": true,
+      "topology": {
+        "vertices": 39,
+        "faces": 48,
+        "edges": 86,
+        "boundary_edges": 28,
+        "euler": 1,
+        "nonincident": 916,
+        "shared_vertex": 154,
+        "shared_edge": 58,
+        "duplicate": 0
+      },
+      "checked": 212,
+      "status_counts": {
+        "CLEAR": 212
+      },
+      "failures": [],
+      "budget": {
+        "calls": 212,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      },
+      "wall_s": 0.0180201390030561
+    },
+    {
+      "name": "accepted_subchord_2_t12_[0.897270917892456, 1.0]",
+      "passed": true,
+      "topology": {
+        "vertices": 39,
+        "faces": 48,
+        "edges": 86,
+        "boundary_edges": 28,
+        "euler": 1,
+        "nonincident": 916,
+        "shared_vertex": 154,
+        "shared_edge": 58,
+        "duplicate": 0
+      },
+      "checked": 212,
+      "status_counts": {
+        "CLEAR": 212
+      },
+      "failures": [],
+      "budget": {
+        "calls": 212,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      },
+      "wall_s": 0.030584906999138184
+    },
+    {
+      "name": "accepted_subchord_3_t13_[0.0, 0.000244140625]",
+      "passed": true,
+      "topology": {
+        "vertices": 39,
+        "faces": 48,
+        "edges": 86,
+        "boundary_edges": 28,
+        "euler": 1,
+        "nonincident": 916,
+        "shared_vertex": 154,
+        "shared_edge": 58,
+        "duplicate": 0
+      },
+      "checked": 212,
+      "status_counts": {
+        "CLEAR": 212
+      },
+      "failures": [],
+      "budget": {
+        "calls": 212,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      },
+      "wall_s": 0.021542268004850484
+    },
+    {
+      "name": "accepted_subchord_4_t13_[0.000244140625, 0.0627288818359375]",
+      "passed": true,
+      "topology": {
+        "vertices": 39,
+        "faces": 48,
+        "edges": 86,
+        "boundary_edges": 28,
+        "euler": 1,
+        "nonincident": 916,
+        "shared_vertex": 154,
+        "shared_edge": 58,
+        "duplicate": 0
+      },
+      "checked": 212,
+      "status_counts": {
+        "CLEAR": 212
+      },
+      "failures": [],
+      "budget": {
+        "calls": 212,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      },
+      "wall_s": 0.015416728994750883
+    },
+    {
+      "name": "accepted_outer_t12",
+      "passed": true,
+      "topology": {
+        "vertices": 39,
+        "faces": 48,
+        "edges": 86,
+        "boundary_edges": 28,
+        "euler": 1,
+        "nonincident": 916,
+        "shared_vertex": 154,
+        "shared_edge": 58,
+        "duplicate": 0
+      },
+      "checked": 212,
+      "status_counts": {
+        "CLEAR": 212
+      },
+      "failures": [],
+      "budget": {
+        "calls": 212,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      },
+      "wall_s": 0.024628776001918595
+    },
+    {
+      "name": "rejected_final_remainder",
+      "passed": true,
+      "topology": {
+        "vertices": 39,
+        "faces": 48,
+        "edges": 86,
+        "boundary_edges": 28,
+        "euler": 1,
+        "nonincident": 916,
+        "shared_vertex": 154,
+        "shared_edge": 58,
+        "duplicate": 0
+      },
+      "checked": 212,
+      "status_counts": {
+        "CLEAR": 212
+      },
+      "failures": [],
+      "budget": {
+        "calls": 212,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      },
+      "wall_s": 0.0202089939994039
+    },
+    {
+      "name": "rejected_outer_t13",
+      "passed": true,
+      "topology": {
+        "vertices": 39,
+        "faces": 48,
+        "edges": 86,
+        "boundary_edges": 28,
+        "euler": 1,
+        "nonincident": 916,
+        "shared_vertex": 154,
+        "shared_edge": 58,
+        "duplicate": 0
+      },
+      "checked": 212,
+      "status_counts": {
+        "CLEAR": 212
+      },
+      "failures": [],
+      "budget": {
+        "calls": 212,
+        "axes": 0,
+        "exact": 0,
+        "deep": 0,
+        "clear_axis": 0,
+        "split": 0
+      },
+      "wall_s": 0.021264196999254636
+    }
+  ],
+  "scope": "Thin shared-simplex incidence only on saved represented linear chords. No C80 clearance, no physical thick local shell, no solver or dynamic acceptance.",
+  "passed": true,
+  "wall_s": 0.37122354099847144,
+  "cpu_s": 0.370817387,
+  "peak_rss_kib": 36984
+}
