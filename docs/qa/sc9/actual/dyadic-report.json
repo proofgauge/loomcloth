@@ -1,0 +1,17 @@
+{
+  "source_sha256": "91dd20e154939b987d4336642b2e98a68f7283085772f76433ef24b03481bd3c",
+  "dyadic_source_sha256": "60f8a0fcb82a8c93018dccce348304d6ab22b416cb9f2682b254c9513c73bc80",
+  "sc8_known_prefix_exact": true,
+  "trace_bytes": {
+    "tick-14-event-00-dykstra.jsonl": true,
+    "tick-13-event-00-dykstra.jsonl": true,
+    "tick-13-event-02-dykstra.jsonl": true
+  },
+  "original_SC8_HOLD": true,
+  "whole_comparison_pass": true,
+  "physical_completed_outer": 6,
+  "stop_reason": null,
+  "wall_s": 37.65847580200352,
+  "cpu_s": 36.686965416999996,
+  "no_production_adoption": true
+}

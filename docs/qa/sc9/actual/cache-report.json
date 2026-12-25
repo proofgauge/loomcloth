@@ -1,0 +1,81 @@
+{
+  "source_sha256": "0a326fa81e28fd60af9703c40dc673e028f5d7519cb6fe121d7281e10582607d",
+  "original_SC7_numeric_pass": false,
+  "original_SC7_comparison_pass": false,
+  "identical_recorded_prefix_and_traces": true,
+  "prior_trace_bytes_equal": {
+    "tick-14-event-00-dykstra.jsonl": true,
+    "tick-13-event-00-dykstra.jsonl": true,
+    "tick-13-event-02-dykstra.jsonl": true
+  },
+  "cache": {
+    "pair": {
+      "hit": 1888,
+      "miss": 4248,
+      "eviction": 152,
+      "live": 4096,
+      "maxsize": 4096
+    },
+    "endpoint": {
+      "hit": 9,
+      "miss": 26,
+      "eviction": 0,
+      "live": 26,
+      "maxsize": 32
+    },
+    "endpoint_reuse": [
+      {
+        "source_broadphase_s": 0.012555519999295939,
+        "source_narrowphase_s": 0.7668055620015366,
+        "lookup_s": 4.3286003347020596e-05
+      },
+      {
+        "source_broadphase_s": 0.003147705996525474,
+        "source_narrowphase_s": 0.3051634080038639,
+        "lookup_s": 3.927900252165273e-05
+      },
+      {
+        "source_broadphase_s": 0.0029655219987034798,
+        "source_narrowphase_s": 0.8102067700019688,
+        "lookup_s": 0.0001421429988113232
+      },
+      {
+        "source_broadphase_s": 0.0029655219987034798,
+        "source_narrowphase_s": 0.8102067700019688,
+        "lookup_s": 3.66950043826364e-05
+      },
+      {
+        "source_broadphase_s": 0.0038467039994429797,
+        "source_narrowphase_s": 0.6264848989958409,
+        "lookup_s": 3.720699896803126e-05
+      },
+      {
+        "source_broadphase_s": 0.0038467039994429797,
+        "source_narrowphase_s": 0.6264848989958409,
+        "lookup_s": 6.786299491068348e-05
+      },
+      {
+        "source_broadphase_s": 0.0009956870053429157,
+        "source_narrowphase_s": 0.558337621994724,
+        "lookup_s": 3.7095996958669275e-05
+      },
+      {
+        "source_broadphase_s": 0.0009956870053429157,
+        "source_narrowphase_s": 0.558337621994724,
+        "lookup_s": 3.958000161219388e-05
+      },
+      {
+        "source_broadphase_s": 0.0009791420015972108,
+        "source_narrowphase_s": 0.5245181979989866,
+        "lookup_s": 3.8128004234749824e-05
+      }
+    ]
+  },
+  "comparison_pass": true,
+  "actual_outer_count": 6,
+  "actual_source_elapsed_s": 37.65847580200352,
+  "wrapper_wall_s": 38.50445656100055,
+  "wrapper_cpu_s": 37.507313083,
+  "stop_reason": null,
+  "no_production_adoption": true
+}

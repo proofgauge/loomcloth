@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "snapshots": 29,
+  "edge_count": 2494,
+  "old_exact_cpu_s": 0.28838553099999986,
+  "new_exact_cpu_s": 0.07365230800000022,
+  "ratio": 3.915498900591126
+}
