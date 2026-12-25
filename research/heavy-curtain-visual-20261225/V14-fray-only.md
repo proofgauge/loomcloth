@@ -1,0 +1,7 @@
+# V14 actual irregular bundle edge, fray-only high comparison — HOLD
+
+![Actual V14 same V4 f72 with irregular tufts](render-visual/actual-v14-fray-bundles-f72-high/frame_072.png)
+
+Exact V4 high frame72 body, lighting, camera, material and actual closed cloth pose/vertex/face hashes unchanged. Only fray generator import replaced: 213 irregular tufts, 1079 strands, 29,133 vertices /53,950 triangles, cores up to15.62cm and6mm radius with3–5 companions, variable droop1–7.16cm, not evenly spaced needles. Authored yarn scale, not measured wool or historical fracture. Mesh check .985s: each side confined to reserved opening corridor; f32 max gap fraction.26746, own min clearance−0.196µm at root numerical rounding, not strict broad collision proof. Comparison reference: [Liu et al. 2022, Fig.5](https://suo.seas.harvard.edu/sites/g/files/omnuum4271/files/suo/files/461.pdf#page=6) observed irregular pulled-out yarn bundles adjacent to short/unexposed ends in woven E-glass, dimensions/material/force not transferred; visual observation only, no copied imagery.
+
+Actual offline Blender CPU4 640×72032spp same high stage19.28s. Small edge-local fuzzy silhouette gain, no giant spikes; however individual hanging bundles still barely readable at wide curtain shot and smooth leatherlike panels remain. Lead/Reference hold visual gain at full-frame criterion and do not claim art improvement. Preserve actual comparison, no repeated tuning/full motion unless root independently chooses. V4 best previous full movie6.5/10 and 144 GLB comparison ZIP retained. No main change.

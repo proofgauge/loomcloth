@@ -1,0 +1,36 @@
+{
+  "status": "visual authored V14 one pose geometry readback only, no physical fracture claim",
+  "source_sha": "6408d6f1dc22db642c425505f02ad793651aa01bf5a25b80183c4a9e49b126d8",
+  "dependency_sha": "a6185d20de03eaf7e0dba4288b0b2ec13a6d31f27c20fdb42a9dfd783f907274",
+  "pose_file_sha": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32",
+  "frame": 72,
+  "tufts": 213,
+  "strands": 1079,
+  "vertices": 29133,
+  "triangles": 53950,
+  "cores_len_range_m": [
+    0.012571435225335957,
+    0.15620449774231215
+  ],
+  "cores_droop_range_m": [
+    0.0099280369339656,
+    0.07160963783230245
+  ],
+  "core_radius_range_m": [
+    0.0013838876753066386,
+    0.005995642058338205
+  ],
+  "companions_per_tuft_range": [
+    3,
+    5
+  ],
+  "most_fibre_count": {
+    "4": 65,
+    "5": 69,
+    "6": 79
+  },
+  "float32_min_own_clearance_m": -1.9553310534603519e-07,
+  "float32_max_gap_fraction": 0.2674563432215158,
+  "float32_max_cap_relative_depth_m": 0.029204229463241915,
+  "elapsed_s": 0.985253234000993
+}
