@@ -1,0 +1,168 @@
+{
+  "status": "STATIC VISUAL COMPARISON ONLY; DYNAMICS HOLD",
+  "groups": [
+    {
+      "material_arc_m": 0.8100000000000005,
+      "projected_width_m": 0.7230801155435742,
+      "depth_range_m": 0.14828815066401765,
+      "group_intervals": 3
+    },
+    {
+      "material_arc_m": 1.3499999999999996,
+      "projected_width_m": 1.003920714325056,
+      "depth_range_m": 0.4091467908571292,
+      "group_intervals": 5
+    },
+    {
+      "material_arc_m": 0.81,
+      "projected_width_m": 0.7020299684158555,
+      "depth_range_m": 0.16333900443035146,
+      "group_intervals": 3
+    },
+    {
+      "material_arc_m": 1.0800000000000005,
+      "projected_width_m": 0.8398811817977103,
+      "depth_range_m": 0.3406577534926356,
+      "group_intervals": 4
+    },
+    {
+      "material_arc_m": 1.8899999999999997,
+      "projected_width_m": 1.7326504782802452,
+      "depth_range_m": 0.35701743970270516,
+      "group_intervals": 6
+    },
+    {
+      "material_arc_m": 0.8099999999999996,
+      "projected_width_m": 0.5890902816766506,
+      "depth_range_m": 0.2190211000217394,
+      "group_intervals": 3
+    },
+    {
+      "material_arc_m": 1.3500000000000014,
+      "projected_width_m": 1.1504249125377202,
+      "depth_range_m": 0.3238015935536612,
+      "group_intervals": 5
+    },
+    {
+      "material_arc_m": 0.8099999999999987,
+      "projected_width_m": 0.6511392286056319,
+      "depth_range_m": 0.192555564918147,
+      "group_intervals": 3
+    },
+    {
+      "material_arc_m": 1.08,
+      "projected_width_m": 0.980492599782659,
+      "depth_range_m": 0.22777180417453421,
+      "group_intervals": 4
+    },
+    {
+      "material_arc_m": 0.8100000000000005,
+      "projected_width_m": 0.627290519034899,
+      "depth_range_m": 0.20370457044750584,
+      "group_intervals": 3
+    }
+  ],
+  "baseline_same_material_groups": [
+    {
+      "projected_width_m": 0.6679375638899847,
+      "depth_range_m": 0.23632398919551484
+    },
+    {
+      "projected_width_m": 1.1070300870146927,
+      "depth_range_m": 0.334790628610229
+    },
+    {
+      "projected_width_m": 0.7388610707094623,
+      "depth_range_m": 0.24341136282727927
+    },
+    {
+      "projected_width_m": 0.7872769542149047,
+      "depth_range_m": 0.2893236139507737
+    },
+    {
+      "projected_width_m": 1.7037138508508671,
+      "depth_range_m": 0.28055938333816166
+    },
+    {
+      "projected_width_m": 0.7137529402877023,
+      "depth_range_m": 0.22744448746841037
+    },
+    {
+      "projected_width_m": 1.0861439848974488,
+      "depth_range_m": 0.27153647604538095
+    },
+    {
+      "projected_width_m": 0.6313708510131679,
+      "depth_range_m": 0.2941624337298968
+    },
+    {
+      "projected_width_m": 0.9615181609078389,
+      "depth_range_m": 0.28062074855587854
+    },
+    {
+      "projected_width_m": 0.6023945362139305,
+      "depth_range_m": 0.29345871788956246
+    }
+  ],
+  "actual_width_m": 9.000000000000002,
+  "material_width_m": 10.8,
+  "material_area_m2": 194.40000000000003,
+  "actual_area_ratio": 0.9999999999999997,
+  "initial_edge_ratio_min": 0.9999999999999986,
+  "initial_edge_ratio_max": 1.0000000000000024,
+  "initial_face_ratio_min": 0.9999999999999987,
+  "initial_face_ratio_max": 1.0000000000000022,
+  "row_min_dx_m": 0.1539854671098589,
+  "normal_component_thickness_min_m": 0.05176745008571554,
+  "normal_component_thickness_max_m": 0.08999964688207766,
+  "topology": {
+    "components": 1,
+    "euler": 2,
+    "used_vertices": 4018,
+    "triangles": 8032,
+    "closed_oriented_edges": true,
+    "volume_m3": 14.579999999999975
+  },
+  "actual_depth_range_m": 0.4133230154246459,
+  "baseline_depth_range_m": 0.3886701932841904,
+  "peak_turn_angle_rad": 0.9579551743040093,
+  "changed_precrease_target_count": 1862,
+  "max_precrease_target_change_m": 0.18462332018138133,
+  "rest_mass_unchanged": true,
+  "welded_boundary_exact": true,
+  "photo_observations_not_measured_fold_parameters": true,
+  "images": [
+    {
+      "name": "base.png",
+      "sha256": "7e271d2abf2525f6d67ac9011a749a384fb79d8322549d05c5960d4e9cc0cfdb",
+      "elapsed_s": 3.7771480360024725
+    },
+    {
+      "name": "base_oblique.png",
+      "sha256": "2348fb03bacd7c0e4f8be4e99c8d0dd629ebbc2df8495fb3f78533e156e73e31",
+      "elapsed_s": 2.441485470997577
+    },
+    {
+      "name": "varied.png",
+      "sha256": "bc1f5a453f3b155273309c986ee84e576c4196e7864f1dc1f659a6ec2f18a944",
+      "elapsed_s": 1.6681836729985662
+    },
+    {
+      "name": "varied_oblique.png",
+      "sha256": "c6ed535b1df11d4093b6fe1ed92d72010e245b02ea69c3f7772975bd68a7e1e7",
+      "elapsed_s": 6.256087187000958
+    }
+  ],
+  "elapsed_s": 14.429520382000192,
+  "scope": "One fixed arrangement. No animation, new source coefficients or accepted natural drape.",
+  "source_sha256": "d6f268ee67b81086261cfc589706e1a3cf33a3b84197ba36730b33b90783c27f",
+  "base_tear_sha256": "d3668848de5ab4dca773a6ec57398ac62b45ad8e2f8e8730ebae08c0bab4bf3a",
+  "art_independent": {
+    "baseline_10": 4,
+    "varied_10": 4,
+    "relative_gain": "small, clearly varying principal fold width and depth especially oblique",
+    "remaining": "same vertical waveboard, central broad flat area, no fibre, weight change or subordinate branching",
+    "full_motion_not_run": true
+  },
+  "acceptance": "HOLD"
+}
