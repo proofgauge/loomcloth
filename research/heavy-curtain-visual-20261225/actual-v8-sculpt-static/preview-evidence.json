@@ -1,0 +1,18 @@
+{
+  "scope": "one new hand-sculpted ordinary static curtain, no tear/motion/physics or old shape reuse; original authored cross-sections inspired by modern reference observations",
+  "preview_sha256": "854e5d415e6af14acf8613d7cbe12d4eabad4929f4b6708b2b3274be67ec836d",
+  "projected_width_m": 9.0,
+  "nominal_height_m": 18.0,
+  "horizontal_arclength_min_m": 11.210633175471722,
+  "horizontal_arclength_max_m": 12.799184783386554,
+  "horizontal_arclength_top_mid_bottom_m": [
+    12.799184783386554,
+    11.798273892804579,
+    11.268640119429797
+  ],
+  "depth_range_m": 1.109421357750369,
+  "vertices": 7442,
+  "triangles": 14400,
+  "frame_count": 1,
+  "elapsed_s": 0.12230626499513164
+}

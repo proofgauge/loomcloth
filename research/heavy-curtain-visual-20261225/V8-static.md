@@ -1,0 +1,5 @@
+# V8 ordinary static new cross-section — relative improvement, HOLD
+
+![Actual V8 ordinary curtain t0](render-visual/actual-v8-sculpt-static-stage-v3/frame_000.png)
+
+New broad four-main-fold unequal hand-sculpted cross-section, short upper secondary peaks fade into monotonic rounded shoulders, curved mild hem. Same 18×9m projected dimensions, authored depth range1.109m (V7 .957m), horizontal arc11.21–12.80m (25–42% gather, not measured cloth). 7442 midsurface vertices/14400 triangles, actual static generation .122s, offline Blender CPU4 actual 320 image1.818s. No V4 old geometry, tear or motion use. Static independent comparison 6.3/10: meaningful removal of V7 straight accordion repetitive grooves; four broad rounded unequal folds and irregular hem more clothlike, yet long brown vertical panels remain. V4 remains relative best integrated six-second movie6.5/10. V8 selected static candidate only, art HOLD, no full integration. Next shape judgment on unchanged oblique view and a bounded genuine axis/branch variation, not more equal small folds.
