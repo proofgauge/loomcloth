@@ -1,0 +1,2123 @@
+{
+  "144": {
+    "status": "small numerical reference only; material fidelity HOLD",
+    "preflight": {
+      "free_DOF": 54,
+      "active_hard_constraints": 30,
+      "pinned_only_constraints": 2,
+      "initial_hard_g_max_m2": 8.326672684688674e-17,
+      "rank": {
+        "rank": 30,
+        "sigma_min": 0.14211895539021277,
+        "sigma_max": 1.04593345214823,
+        "gram_condition": 132.23351012496948
+      },
+      "hard_jacobian_FD_max_error_m": 8.044409582907974e-11,
+      "force_FD_max_error_N": 7.993605777301127e-8,
+      "initial_energy_J": {
+        "K": 0,
+        "U_shear": 0,
+        "U_bend": 9.255502249137823,
+        "E": 9.255502249137823
+      }
+    },
+    "summary": {
+      "hz": 144,
+      "requested_steps": 12,
+      "actual_steps": 3,
+      "actual_duration_s": 0.020833333333333332,
+      "completed": false,
+      "stop_reason": "root/tangency diagnostic",
+      "energy_within_broad_gate": true,
+      "reference_energy_goal_pm1pct_pass": false,
+      "initial_energy_J": 9.255502249137823,
+      "final_energy_ratio": 1.0208815073228312,
+      "min_energy_ratio": 1,
+      "max_energy_ratio": 1.0208815073228312,
+      "max_hard_g_m2": 1.5265566588595902e-15,
+      "max_tangent_m2_s": 6.34561847512316e-15,
+      "max_position_equation_residual_m": 9.098373096594337e-13,
+      "max_force_equation_residual_N": 3.0279628404628057e-9,
+      "max_gram_condition": 151.42117612903834,
+      "root_nfev_total": 848,
+      "root_nfev_max": 380,
+      "max_edge_bound": 1.0001547556058927,
+      "min_edge_bound": 0.9997341520628107,
+      "max_face_bound": 1,
+      "min_face_bound": 0.9988869314069554,
+      "max_total_area": 0.9999999999999999,
+      "min_total_area": 0.9999999849012168,
+      "graph_hold_ticks": [],
+      "material_hold_ticks": [],
+      "max_pin_error_m": 0,
+      "max_speed_m_s": 2.220868657078572,
+      "max_step_m": 0.015065345229832345,
+      "common_XPBD_duration_s": 0.020833333333333332,
+      "same_time_XPBD_energy_ratio": 0.7402087436128435,
+      "same_time_midpoint_energy_ratio": 1.0208815073228312,
+      "common_XPBD_shape_max_diff_m": 0.008889910594896085,
+      "motion_actual": {
+        "samples": 4,
+        "step_m": {
+          "max": 0.015065345229832345,
+          "p95": 0.010218352913994174
+        },
+        "speed_m_s": {
+          "max": 2.169409713095858,
+          "p95": 1.4714428196151612
+        },
+        "accel_m_s2": {
+          "max": 146.45352327409603,
+          "p95": 143.524767508531
+        },
+        "jerk_m_s3": {
+          "max": 15832.81721751394,
+          "p95": 15697.238912439836
+        }
+      },
+      "motion_common144": {
+        "samples": 4,
+        "step_m": {
+          "max": 0.015065345229832345,
+          "p95": 0.010218352913994174
+        },
+        "speed_m_s": {
+          "max": 2.169409713095858,
+          "p95": 1.4714428196151612
+        },
+        "accel_m_s2": {
+          "max": 146.45352327409603,
+          "p95": 143.524767508531
+        },
+        "jerk_m_s3": {
+          "max": 15832.81721751394,
+          "p95": 15697.238912439836
+        }
+      },
+      "integration_audit_wall_s": 0.6753620440067607,
+      "cpu_s": 0.666847264,
+      "maxrss_KiB": 65660
+    },
+    "records": [
+      {
+        "tick": 0,
+        "time_s": 0,
+        "energy_J": {
+          "K": 0,
+          "U_shear": 0,
+          "U_bend": 9.255502249137823,
+          "E": 9.255502249137823
+        },
+        "energy_ratio": 1,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999999999999998,
+          "material_chord_edge_max_bound": 1,
+          "material_chord_face_min_bound": 0.9999999999999997,
+          "material_chord_face_max_bound": 1,
+          "total_area_ratio": 0.9999999999999999,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 8.326672684688674e-17,
+        "tangent_max_m2_s": 0,
+        "crease_angles_deg": [
+          -15.000000000000002,
+          -15.000000000000002
+        ],
+        "crease_max_abs_deg": 15.000000000000002,
+        "max_speed_m_s": 0,
+        "max_step_m": 0,
+        "previous_solve": null
+      },
+      {
+        "tick": 1,
+        "time_s": 0.006944444444444444,
+        "energy_J": {
+          "K": 1.4058843997731847,
+          "U_shear": 0.02924704805168102,
+          "U_bend": 7.8383801264499855,
+          "E": 9.27351157427485
+        },
+        "energy_ratio": 1.0019457966355856,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999850811666599,
+          "material_chord_edge_max_bound": 1.0000253420954675,
+          "material_chord_face_min_bound": 0.9999402501083523,
+          "material_chord_face_max_bound": 1,
+          "total_area_ratio": 0.9999999996236456,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.6653345369377348e-16,
+        "tangent_max_m2_s": 9.939965517347105e-16,
+        "crease_angles_deg": [
+          -13.759138567740557,
+          -13.759138567740555
+        ],
+        "crease_max_abs_deg": 13.759138567740557,
+        "max_speed_m_s": 1.0044043745811342,
+        "max_step_m": 0.0032894836260672013,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 380,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 2.752104100167685e-13,
+          "full_hard_g_max_m2": 1.6653345369377348e-16,
+          "force_residual_N": 1.8891114872410244e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.14211895539021277,
+            "sigma_max": 1.04593345214823,
+            "gram_condition": 132.23351012496948
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.1404274360682477,
+            "sigma_max": 1.0463393041308464,
+            "gram_condition": 136.0618270497734
+          },
+          "midpoint_force_max_N": 228.3569350020613,
+          "midpoint_hard_g_max_m2": 0.000004350299351113529,
+          "tangent_residual_m2_s": 9.939965517347105e-16,
+          "endpoint_momentum_residual_kg_m_s": 5.551115123125783e-17,
+          "first_impulse_max_kg_m_s": 0.7133932332250181,
+          "final_impulse_max_kg_m_s": 0.709404731692533,
+          "velocity_discrete_difference_max_m_s": 0.5307728141155368
+        }
+      },
+      {
+        "tick": 2,
+        "time_s": 0.013888888888888888,
+        "energy_J": {
+          "K": 3.1931838596117252,
+          "U_shear": 1.1875640898356385,
+          "U_bend": 4.972328360012115,
+          "E": 9.353076309459478
+        },
+        "energy_ratio": 1.0105422761180511,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9998920328013917,
+          "material_chord_edge_max_bound": 1.0001547556058927,
+          "material_chord_face_min_bound": 0.9995648340584509,
+          "material_chord_face_max_bound": 0.9999999999999968,
+          "total_area_ratio": 0.9999999849012168,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.942890293094024e-16,
+        "tangent_max_m2_s": 6.34561847512316e-15,
+        "crease_angles_deg": [
+          -10.395674156660263,
+          -10.395674156660265
+        ],
+        "crease_max_abs_deg": 10.395674156660265,
+        "max_speed_m_s": 1.6607347326702078,
+        "max_step_m": 0.010231149055890246,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 276,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 2.679953969245835e-13,
+          "full_hard_g_max_m2": 1.942890293094024e-16,
+          "force_residual_N": 3.0008623773392087e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.1404274360682477,
+            "sigma_max": 1.0463393041308464,
+            "gram_condition": 136.0618270497734
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.1371517327261531,
+            "sigma_max": 1.0471434976010203,
+            "gram_condition": 145.03217218971375
+          },
+          "midpoint_force_max_N": 1877.1420701150985,
+          "midpoint_hard_g_max_m2": 0.00003148153553581001,
+          "tangent_residual_m2_s": 6.34561847512316e-15,
+          "endpoint_momentum_residual_kg_m_s": 5.551115123125783e-17,
+          "first_impulse_max_kg_m_s": 5.498786935369159,
+          "final_impulse_max_kg_m_s": 5.497507580438181,
+          "velocity_discrete_difference_max_m_s": 0.6240042976135287
+        }
+      },
+      {
+        "tick": 3,
+        "time_s": 0.020833333333333332,
+        "energy_J": {
+          "K": 4.4829702225796195,
+          "U_shear": 0.32763991304806006,
+          "U_bend": 4.6381609515019955,
+          "E": 9.448771087129675
+        },
+        "energy_ratio": 1.0208815073228312,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9997341520628107,
+          "material_chord_edge_max_bound": 1.0001547556058927,
+          "material_chord_face_min_bound": 0.9988869314069554,
+          "material_chord_face_max_bound": 0.999999999994508,
+          "total_area_ratio": 0.9999999946848405,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.5265566588595902e-15,
+        "tangent_max_m2_s": 4.222642201179294e-15,
+        "crease_angles_deg": [
+          -7.03437513845828,
+          -7.034375138458284
+        ],
+        "crease_max_abs_deg": 7.034375138458284,
+        "max_speed_m_s": 2.220868657078572,
+        "max_step_m": 0.015065345229832345,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 192,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 9.098373096594337e-13,
+          "full_hard_g_max_m2": 1.5265566588595902e-15,
+          "force_residual_N": 3.0279628404628057e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.1371517327261531,
+            "sigma_max": 1.0471434976010203,
+            "gram_condition": 145.03217218971375
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13555023845929737,
+            "sigma_max": 1.0475779108841377,
+            "gram_condition": 151.42117612903834
+          },
+          "midpoint_force_max_N": 2055.8625996006494,
+          "midpoint_hard_g_max_m2": 0.00007751095405097996,
+          "tangent_residual_m2_s": 4.222642201179294e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.6653345369377348e-16,
+          "first_impulse_max_kg_m_s": 6.387580761463176,
+          "final_impulse_max_kg_m_s": 6.38901442444576,
+          "velocity_discrete_difference_max_m_s": 0.3742996736100734
+        }
+      }
+    ],
+    "failed_attempt": {
+      "root_success": false,
+      "root_status": 2,
+      "root_nfev": 618,
+      "root_message": "The number of calls to function has reached maxfev = 600.",
+      "position_equation_residual_m": 0.0062135621214139194,
+      "full_hard_g_max_m2": 0.00023817530769712492,
+      "force_residual_N": 42.12311961368955,
+      "rank0": {
+        "rank": 30,
+        "sigma_min": 0.13555023845929737,
+        "sigma_max": 1.0475779108841377,
+        "gram_condition": 151.42117612903834
+      },
+      "rank1": {
+        "rank": 30,
+        "sigma_min": 0.1498478273131917,
+        "sigma_max": 1.0456328317541506,
+        "gram_condition": 133.45387275720887
+      },
+      "midpoint_force_max_N": 9706.559657893022,
+      "midpoint_hard_g_max_m2": 0.0005101493081892394
+    },
+    "baseline_material_sha256": "7aac3365a8c378f4e6cfe689b407835518aaeb701dd25f3d99850d8f3aeea33b",
+    "baseline_states_sha256": "18a0925f70a14cdd40707881171015116f68d907ebc9d9e6b9617b728efb0265",
+    "calibration": {
+      "anchor_angle_deg": 30,
+      "old_moment_N_m": 141.41365763985016,
+      "old_numeric_moment_N_m": 141.41365769155811,
+      "reference_crease_hinges": [
+        5,
+        19
+      ],
+      "old_alpha_m_N": 0.00010911111111111111,
+      "unweighted_k_N_m_rad": 135.04009580452274,
+      "metric_scalar_k_N_m_rad": 40.51202874135683,
+      "weights": [
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        6.033333333333332,
+        2.7,
+        3.3333333333333326,
+        2.7,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        2.7,
+        3.3333333333333326,
+        2.7,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        2.7,
+        3.3333333333333326,
+        2.7,
+        6.033333333333332
+      ],
+      "old_bend_pairs": 22
+    },
+    "rest_sha256": "35c9789294b085cce6a77b3a9224b85e3be385a368bd2ed7a7ddbc59ed50426c",
+    "mass_sha256": "6cd465107dadc5b4dd08264d7f1104af671c978b3e76c25f35d25ecc5494ac32",
+    "params": {
+      "gravity": 0,
+      "damping": 0,
+      "wind": [
+        0,
+        0,
+        0
+      ],
+      "wind_speed": 1,
+      "turbulence": 0,
+      "structural": 1,
+      "shear": 0.97,
+      "bending": 0.018,
+      "drag": 0,
+      "tangent_drag": 0,
+      "substeps": 1,
+      "iterations": 8,
+      "seed": 3,
+      "mass": 2.5
+    },
+    "tolerances": {
+      "position_eq_m": 1e-10,
+      "hard_g_m2": 1e-10,
+      "tangent_m2_s": 1e-9,
+      "broad_energy": [
+        0.8,
+        1.05
+      ],
+      "reference_energy_pm": 0.01,
+      "common_pos_m": 0.002,
+      "common_crease_deg": 0.5
+    },
+    "actual_npz_sha256": "e80f2f7a30575e125ffab975ef83af0ddd2cc05575918a5c8590d387c7d6b31e",
+    "raw_evidence_sha256": "0c8f91c02e6d18a8f83714f22b73491d4bc08445469b9869499ef9afb744ebda"
+  },
+  "288": {
+    "status": "small numerical reference only; material fidelity HOLD",
+    "preflight": {
+      "free_DOF": 54,
+      "active_hard_constraints": 30,
+      "pinned_only_constraints": 2,
+      "initial_hard_g_max_m2": 8.326672684688674e-17,
+      "rank": {
+        "rank": 30,
+        "sigma_min": 0.14211895539021277,
+        "sigma_max": 1.04593345214823,
+        "gram_condition": 132.23351012496948
+      },
+      "hard_jacobian_FD_max_error_m": 8.044409582907974e-11,
+      "force_FD_max_error_N": 7.993605777301127e-8,
+      "initial_energy_J": {
+        "K": 0,
+        "U_shear": 0,
+        "U_bend": 9.255502249137823,
+        "E": 9.255502249137823
+      }
+    },
+    "summary": {
+      "hz": 288,
+      "requested_steps": 24,
+      "actual_steps": 24,
+      "actual_duration_s": 0.08333333333333333,
+      "completed": true,
+      "stop_reason": null,
+      "energy_within_broad_gate": true,
+      "reference_energy_goal_pm1pct_pass": false,
+      "initial_energy_J": 9.255502249137823,
+      "final_energy_ratio": 1.0288230933075062,
+      "min_energy_ratio": 1,
+      "max_energy_ratio": 1.0390380112770865,
+      "max_hard_g_m2": 4.163336342344337e-16,
+      "max_tangent_m2_s": 5.731526364627371e-15,
+      "max_position_equation_residual_m": 4.857768053461167e-13,
+      "max_force_equation_residual_N": 4.351565305003857e-8,
+      "max_gram_condition": 153.756525979329,
+      "root_nfev_total": 5240,
+      "root_nfev_max": 454,
+      "max_edge_bound": 1.0001871461061151,
+      "min_edge_bound": 0.9998793178263408,
+      "max_face_bound": 1.0000000000000002,
+      "min_face_bound": 0.9996115266393818,
+      "max_total_area": 0.9999999999999999,
+      "min_total_area": 0.9999999837624809,
+      "graph_hold_ticks": [],
+      "material_hold_ticks": [],
+      "max_pin_error_m": 0,
+      "max_speed_m_s": 3.5683443409183306,
+      "max_step_m": 0.012393109769914146,
+      "common_XPBD_duration_s": 0.08333333333333333,
+      "same_time_XPBD_energy_ratio": 0.41927539545067544,
+      "same_time_midpoint_energy_ratio": 1.0288230933075062,
+      "common_XPBD_shape_max_diff_m": 0.01673383137862828,
+      "motion_actual": {
+        "samples": 25,
+        "step_m": {
+          "max": 0.012393109769914146,
+          "p95": 0.006052498741205813
+        },
+        "speed_m_s": {
+          "max": 3.569215613735274,
+          "p95": 1.7431196374672744
+        },
+        "accel_m_s2": {
+          "max": 456.2436920664239,
+          "p95": 216.77289043132714
+        },
+        "jerk_m_s3": {
+          "max": 204155.04350017197,
+          "p95": 79547.4097876706
+        }
+      },
+      "motion_common144": {
+        "samples": 13,
+        "step_m": {
+          "max": 0.024434159668412715,
+          "p95": 0.011903575337113895
+        },
+        "speed_m_s": {
+          "max": 3.518518992251431,
+          "p95": 1.7141148485444009
+        },
+        "accel_m_s2": {
+          "max": 273.10858951708235,
+          "p95": 152.78266306861917
+        },
+        "jerk_m_s3": {
+          "max": 47938.68479882312,
+          "p95": 32228.01558513901
+        }
+      },
+      "integration_audit_wall_s": 2.4561030459954054,
+      "cpu_s": 2.3431275150000004,
+      "maxrss_KiB": 65668
+    },
+    "records": [
+      {
+        "tick": 0,
+        "time_s": 0,
+        "energy_J": {
+          "K": 0,
+          "U_shear": 0,
+          "U_bend": 9.255502249137823,
+          "E": 9.255502249137823
+        },
+        "energy_ratio": 1,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999999999999998,
+          "material_chord_edge_max_bound": 1,
+          "material_chord_face_min_bound": 0.9999999999999997,
+          "material_chord_face_max_bound": 1,
+          "total_area_ratio": 0.9999999999999999,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 8.326672684688674e-17,
+        "tangent_max_m2_s": 0,
+        "crease_angles_deg": [
+          -15.000000000000002,
+          -15.000000000000002
+        ],
+        "crease_max_abs_deg": 15.000000000000002,
+        "max_speed_m_s": 0,
+        "max_step_m": 0,
+        "previous_solve": null
+      },
+      {
+        "tick": 1,
+        "time_s": 0.003472222222222222,
+        "energy_J": {
+          "K": 0.3910253073803639,
+          "U_shear": 0.008564159740733136,
+          "U_bend": 8.858634817281724,
+          "E": 9.25822428440282
+        },
+        "energy_ratio": 1.0002940991414324,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999889919608886,
+          "material_chord_edge_max_bound": 1.0000125847341437,
+          "material_chord_face_min_bound": 0.9999958068420809,
+          "material_chord_face_max_bound": 1.0000000000000002,
+          "total_area_ratio": 0.9999999998639262,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.1102230246251565e-16,
+        "tangent_max_m2_s": 4.2246191760781857e-16,
+        "crease_angles_deg": [
+          -14.671448372881263,
+          -14.671448372881263
+        ],
+        "crease_max_abs_deg": 14.671448372881263,
+        "max_speed_m_s": 0.5030320636483856,
+        "max_step_m": 0.0008536893052654118,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 454,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.2590449516292068e-13,
+          "full_hard_g_max_m2": 1.1102230246251565e-16,
+          "force_residual_N": 3.50344727432685e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.14211895539021277,
+            "sigma_max": 1.04593345214823,
+            "gram_condition": 132.23351012496948
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.14164399308542225,
+            "sigma_max": 1.0460470639293764,
+            "gram_condition": 133.27065597082373
+          },
+          "midpoint_force_max_N": 255.15160537043508,
+          "midpoint_hard_g_max_m2": 3.0522277219557914e-7,
+          "tangent_residual_m2_s": 4.2246191760781857e-16,
+          "endpoint_momentum_residual_kg_m_s": 5.551115123125783e-17,
+          "first_impulse_max_kg_m_s": 0.40138309320889104,
+          "final_impulse_max_kg_m_s": 0.40235025046690825,
+          "velocity_discrete_difference_max_m_s": 0.2571719038570555
+        }
+      },
+      {
+        "tick": 2,
+        "time_s": 0.006944444444444444,
+        "energy_J": {
+          "K": 1.4399195438094046,
+          "U_shear": 0.027412351198418117,
+          "U_bend": 7.794429050785549,
+          "E": 9.261760945793371
+        },
+        "energy_ratio": 1.0006762136172709,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999889919608886,
+          "material_chord_edge_max_bound": 1.000023995079235,
+          "material_chord_face_min_bound": 0.999964311977921,
+          "material_chord_face_max_bound": 1.0000000000000002,
+          "total_area_ratio": 0.9999999996790147,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 2.220446049250313e-16,
+        "tangent_max_m2_s": 3.4905888943170815e-16,
+        "crease_angles_deg": [
+          -13.712336813383942,
+          -13.712336813383942
+        ],
+        "crease_max_abs_deg": 13.712336813383942,
+        "max_speed_m_s": 0.9595091500371201,
+        "max_step_m": 0.002502921198330231,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 179,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 9.955404556283298e-14,
+          "full_hard_g_max_m2": 2.220446049250313e-16,
+          "force_residual_N": 3.2063131349835977e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.14164399308542225,
+            "sigma_max": 1.0460470639293764,
+            "gram_condition": 133.27065597082373
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.1403736127176536,
+            "sigma_max": 1.0463527377572495,
+            "gram_condition": 136.1941263638486
+          },
+          "midpoint_force_max_N": 253.84932454193637,
+          "midpoint_hard_g_max_m2": 0.0000025997794847187894,
+          "tangent_residual_m2_s": 3.4905888943170815e-16,
+          "endpoint_momentum_residual_kg_m_s": 5.551115123125783e-17,
+          "first_impulse_max_kg_m_s": 0.4271051224293052,
+          "final_impulse_max_kg_m_s": 0.4255153112428665,
+          "velocity_discrete_difference_max_m_s": 0.2387811489548513
+        }
+      },
+      {
+        "tick": 3,
+        "time_s": 0.010416666666666666,
+        "energy_J": {
+          "K": 2.4692439708582365,
+          "U_shear": 0.45262903017924483,
+          "U_bend": 6.340021845277518,
+          "E": 9.261894846315
+        },
+        "energy_ratio": 1.000690680743746,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999747333633665,
+          "material_chord_edge_max_bound": 1.0000953441148273,
+          "material_chord_face_min_bound": 0.9999075688697988,
+          "material_chord_face_max_bound": 0.9999999999999997,
+          "total_area_ratio": 0.999999994744709,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 3.0531133177191805e-16,
+        "tangent_max_m2_s": 1.2624450096421214e-15,
+        "crease_angles_deg": [
+          -12.167854618269168,
+          -12.167854618269164
+        ],
+        "crease_max_abs_deg": 12.167854618269168,
+        "max_speed_m_s": 1.5132647409931819,
+        "max_step_m": 0.004380058670395119,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 181,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.5382660423224337e-13,
+          "full_hard_g_max_m2": 3.0531133177191805e-16,
+          "force_residual_N": 3.4449283425885824e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.1403736127176536,
+            "sigma_max": 1.0463527377572495,
+            "gram_condition": 136.1941263638486
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13866725672204316,
+            "sigma_max": 1.0467686046339124,
+            "gram_condition": 140.55809288735202
+          },
+          "midpoint_force_max_N": 1083.6224852409098,
+          "midpoint_hard_g_max_m2": 0.0000066819212606594736,
+          "tangent_residual_m2_s": 1.2624450096421214e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.3877787807814457e-16,
+          "first_impulse_max_kg_m_s": 1.5685134690691862,
+          "final_impulse_max_kg_m_s": 1.568327972569309,
+          "velocity_discrete_difference_max_m_s": 0.2521066101580758
+        }
+      },
+      {
+        "tick": 4,
+        "time_s": 0.013888888888888888,
+        "energy_J": {
+          "K": 3.195841215512318,
+          "U_shear": 1.1080385143505527,
+          "U_bend": 5.027656329406681,
+          "E": 9.331536059269553
+        },
+        "energy_ratio": 1.008214984782572,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999466449951581,
+          "material_chord_edge_max_bound": 1.0001445789287824,
+          "material_chord_face_min_bound": 0.999888837785188,
+          "material_chord_face_max_bound": 0.9999999999998055,
+          "total_area_ratio": 0.9999999859477521,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 3.3306690738754696e-16,
+        "tangent_max_m2_s": 4.055349805964781e-15,
+        "crease_angles_deg": [
+          -10.483291913584026,
+          -10.48329191358403
+        ],
+        "crease_max_abs_deg": 10.48329191358403,
+        "max_speed_m_s": 1.5705360969783497,
+        "max_step_m": 0.0054995273973917685,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 178,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.3662682096793333e-13,
+          "full_hard_g_max_m2": 3.3306690738754696e-16,
+          "force_residual_N": 6.119482520716702e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13866725672204316,
+            "sigma_max": 1.0467686046339124,
+            "gram_condition": 140.55809288735202
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13717804260832164,
+            "sigma_max": 1.047131615636303,
+            "gram_condition": 144.8898341283493
+          },
+          "midpoint_force_max_N": 2153.569556147078,
+          "midpoint_hard_g_max_m2": 0.000008041652043655478,
+          "tangent_residual_m2_s": 4.055349805964781e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.3877787807814457e-16,
+          "first_impulse_max_kg_m_s": 3.330738449219595,
+          "final_impulse_max_kg_m_s": 3.3303596753448925,
+          "velocity_discrete_difference_max_m_s": 0.5073581083919801
+        }
+      },
+      {
+        "tick": 5,
+        "time_s": 0.017361111111111112,
+        "energy_J": {
+          "K": 4.664495253851538,
+          "U_shear": 0.10403439663041635,
+          "U_bend": 4.633526315079827,
+          "E": 9.40205596556178
+        },
+        "energy_ratio": 1.0158342262233915,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999440129876388,
+          "material_chord_edge_max_bound": 1.0001445789287824,
+          "material_chord_face_min_bound": 0.9997533081039264,
+          "material_chord_face_max_bound": 0.9999999999866429,
+          "total_area_ratio": 0.9999999984539363,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.6653345369377348e-16,
+        "tangent_max_m2_s": 1.304512053934559e-15,
+        "crease_angles_deg": [
+          -9.172128808769743,
+          -9.172128808769743
+        ],
+        "crease_max_abs_deg": 9.172128808769743,
+        "max_speed_m_s": 2.0535374462680855,
+        "max_step_m": 0.006239431671260896,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 180,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.1055392712400192e-13,
+          "full_hard_g_max_m2": 1.6653345369377348e-16,
+          "force_residual_N": 2.617912446822857e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13717804260832164,
+            "sigma_max": 1.047131615636303,
+            "gram_condition": 144.8898341283493
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.1362017370599693,
+            "sigma_max": 1.0473673453488355,
+            "gram_condition": 147.9836283138967
+          },
+          "midpoint_force_max_N": 1853.6595590702107,
+          "midpoint_hard_g_max_m2": 0.00001632535578766081,
+          "tangent_residual_m2_s": 1.304512053934559e-15,
+          "endpoint_momentum_residual_kg_m_s": 3.122502256758253e-16,
+          "first_impulse_max_kg_m_s": 3.007023116797346,
+          "final_impulse_max_kg_m_s": 3.0079254967092064,
+          "velocity_discrete_difference_max_m_s": 0.3590059742449404
+        }
+      },
+      {
+        "tick": 6,
+        "time_s": 0.020833333333333332,
+        "energy_J": {
+          "K": 4.2987712221075265,
+          "U_shear": 0.40643844311904137,
+          "U_bend": 4.815792437735331,
+          "E": 9.521002102961898
+        },
+        "energy_ratio": 1.0286856236082496,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999101233771873,
+          "material_chord_edge_max_bound": 1.0000595110959112,
+          "material_chord_face_min_bound": 0.9997441399558074,
+          "material_chord_face_max_bound": 0.9999999999866429,
+          "total_area_ratio": 0.9999999932359288,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.3877787807814457e-16,
+        "tangent_max_m2_s": 1.8153881176097286e-15,
+        "crease_angles_deg": [
+          -7.697819550597208,
+          -7.697819550597204
+        ],
+        "crease_max_abs_deg": 7.697819550597208,
+        "max_speed_m_s": 2.028224583951166,
+        "max_step_m": 0.007266324944546743,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 270,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 7.438992997987892e-14,
+          "full_hard_g_max_m2": 1.3877787807814457e-16,
+          "force_residual_N": 4.272391000981202e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.1362017370599693,
+            "sigma_max": 1.0473673453488355,
+            "gram_condition": 147.9836283138967
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13554415752169874,
+            "sigma_max": 1.047553156688705,
+            "gram_condition": 150.69941164287
+          },
+          "midpoint_force_max_N": 1424.3832805918348,
+          "midpoint_hard_g_max_m2": 0.00001763405878860147,
+          "tangent_residual_m2_s": 1.8153881176097286e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.1102230246251565e-16,
+          "first_impulse_max_kg_m_s": 2.455771873109806,
+          "final_impulse_max_kg_m_s": 2.4551623559274103,
+          "velocity_discrete_difference_max_m_s": 0.8672483649469734
+        }
+      },
+      {
+        "tick": 7,
+        "time_s": 0.024305555555555556,
+        "energy_J": {
+          "K": 5.19712247224718,
+          "U_shear": 0.3230854583464173,
+          "U_bend": 3.9203874892319277,
+          "E": 9.440595419825526
+        },
+        "energy_ratio": 1.0199981768363726,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999101233771873,
+          "material_chord_edge_max_bound": 1.0001124105784456,
+          "material_chord_face_min_bound": 0.9997413022543417,
+          "material_chord_face_max_bound": 0.9999999999696971,
+          "total_area_ratio": 0.999999995180176,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 3.0531133177191805e-16,
+        "tangent_max_m2_s": 9.992007221626409e-16,
+        "crease_angles_deg": [
+          -5.171223160688456,
+          -5.171223160688455
+        ],
+        "crease_max_abs_deg": 5.171223160688456,
+        "max_speed_m_s": 3.1990471276572987,
+        "max_step_m": 0.00892179255712637,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 268,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.1057127435876168e-13,
+          "full_hard_g_max_m2": 3.0531133177191805e-16,
+          "force_residual_N": 4.86346855944203e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13554415752169874,
+            "sigma_max": 1.047553156688705,
+            "gram_condition": 150.69941164287
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.1354461443528648,
+            "sigma_max": 1.0476611521019803,
+            "gram_condition": 153.36239959538725
+          },
+          "midpoint_force_max_N": 995.7718161090713,
+          "midpoint_hard_g_max_m2": 0.000017920036823909635,
+          "tangent_residual_m2_s": 9.992007221626409e-16,
+          "endpoint_momentum_residual_kg_m_s": 2.220446049250313e-16,
+          "first_impulse_max_kg_m_s": 1.726544107090098,
+          "final_impulse_max_kg_m_s": 1.723275740827101,
+          "velocity_discrete_difference_max_m_s": 0.6296597981946318
+        }
+      },
+      {
+        "tick": 8,
+        "time_s": 0.027777777777777776,
+        "energy_J": {
+          "K": 4.461218299161996,
+          "U_shear": 1.0598524776381224,
+          "U_bend": 3.869247250743009,
+          "E": 9.390318027543127
+        },
+        "energy_ratio": 1.0145660143314064,
+        "metric": {
+          "material_chord_edge_min_bound": 0.999932137578285,
+          "material_chord_edge_max_bound": 1.0001776360961308,
+          "material_chord_face_min_bound": 0.9996983189683489,
+          "material_chord_face_max_bound": 0.9999999999993205,
+          "total_area_ratio": 0.9999999879274776,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.942890293094024e-16,
+        "tangent_max_m2_s": 4.078009631369728e-15,
+        "crease_angles_deg": [
+          -2.607995220978224,
+          -2.607995220978237
+        ],
+        "crease_max_abs_deg": 2.607995220978237,
+        "max_speed_m_s": 2.5872155214156405,
+        "max_step_m": 0.01005547344775185,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 179,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 3.167821907568147e-13,
+          "full_hard_g_max_m2": 1.942890293094024e-16,
+          "force_residual_N": 3.891636005679336e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.1354461443528648,
+            "sigma_max": 1.0476611521019803,
+            "gram_condition": 153.36239959538725
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13573579962651247,
+            "sigma_max": 1.0476419219551425,
+            "gram_condition": 153.756525979329
+          },
+          "midpoint_force_max_N": 1895.5014534781446,
+          "midpoint_hard_g_max_m2": 0.000019788010718058135,
+          "tangent_residual_m2_s": 4.078009631369728e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.3183898417423734e-16,
+          "first_impulse_max_kg_m_s": 2.8880894851571446,
+          "final_impulse_max_kg_m_s": 2.887448145756971,
+          "velocity_discrete_difference_max_m_s": 0.35468143154303106
+        }
+      },
+      {
+        "tick": 9,
+        "time_s": 0.03125,
+        "energy_J": {
+          "K": 4.66815936501276,
+          "U_shear": 0.19656667621514798,
+          "U_bend": 4.525689296564116,
+          "E": 9.390415337792025
+        },
+        "energy_ratio": 1.014576528104325,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999631876657162,
+          "material_chord_edge_max_bound": 1.0001776360961308,
+          "material_chord_face_min_bound": 0.9998478049420607,
+          "material_chord_face_max_bound": 0.9999999999993205,
+          "total_area_ratio": 0.9999999986973318,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.6653345369377348e-16,
+        "tangent_max_m2_s": 1.5254724566871047e-15,
+        "crease_angles_deg": [
+          -0.8567450478217918,
+          -0.8567450478217797
+        ],
+        "crease_max_abs_deg": 0.8567450478217918,
+        "max_speed_m_s": 2.0746063908485723,
+        "max_step_m": 0.007334544869645545,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 271,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 6.883729697371166e-14,
+          "full_hard_g_max_m2": 1.6653345369377348e-16,
+          "force_residual_N": 2.58407260589344e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13573579962651247,
+            "sigma_max": 1.0476419219551425,
+            "gram_condition": 153.756525979329
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.1361044349979023,
+            "sigma_max": 1.0475860138778728,
+            "gram_condition": 152.5680686409047
+          },
+          "midpoint_force_max_N": 2273.6397786684533,
+          "midpoint_hard_g_max_m2": 0.00001073427909656366,
+          "tangent_residual_m2_s": 1.5254724566871047e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.8041124150158794e-16,
+          "first_impulse_max_kg_m_s": 3.184826365240257,
+          "final_impulse_max_kg_m_s": 3.1852930888172035,
+          "velocity_discrete_difference_max_m_s": 0.6821454446998161
+        }
+      },
+      {
+        "tick": 10,
+        "time_s": 0.034722222222222224,
+        "energy_J": {
+          "K": 4.10164295631532,
+          "U_shear": 0.14255885657054773,
+          "U_bend": 5.169277415560253,
+          "E": 9.413479228446121
+        },
+        "energy_ratio": 1.0170684394056535,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999343023273246,
+          "material_chord_edge_max_bound": 1.0000540845323453,
+          "material_chord_face_min_bound": 0.9998872112710403,
+          "material_chord_face_max_bound": 0.999999999997513,
+          "total_area_ratio": 0.9999999980872432,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.6653345369377348e-16,
+        "tangent_max_m2_s": 1.5701415861935075e-15,
+        "crease_angles_deg": [
+          0.4080439137094706,
+          0.4080439137094577
+        ],
+        "crease_max_abs_deg": 0.4080439137094706,
+        "max_speed_m_s": 1.8626340500090908,
+        "max_step_m": 0.006857002022348958,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 271,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 9.310607840262719e-14,
+          "full_hard_g_max_m2": 1.6653345369377348e-16,
+          "force_residual_N": 2.1071044008919013e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.1361044349979023,
+            "sigma_max": 1.0475860138778728,
+            "gram_condition": 152.5680686409047
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.1366747239769726,
+            "sigma_max": 1.0474935163666106,
+            "gram_condition": 151.33635023647028
+          },
+          "midpoint_force_max_N": 1163.457028142674,
+          "midpoint_hard_g_max_m2": 0.000008125791262608706,
+          "tangent_residual_m2_s": 1.5701415861935075e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.249000902703301e-16,
+          "first_impulse_max_kg_m_s": 1.9463692346663641,
+          "final_impulse_max_kg_m_s": 1.9391481182073884,
+          "velocity_discrete_difference_max_m_s": 0.5355334865159075
+        }
+      },
+      {
+        "tick": 11,
+        "time_s": 0.03819444444444445,
+        "energy_J": {
+          "K": 3.492651850556817,
+          "U_shear": 0.5261213605977719,
+          "U_bend": 5.404661071756684,
+          "E": 9.423434282911273
+        },
+        "energy_ratio": 1.0181440217130404,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9998845296585456,
+          "material_chord_edge_max_bound": 1.000061858367214,
+          "material_chord_face_min_bound": 0.9999364906357605,
+          "material_chord_face_max_bound": 0.9999999999978784,
+          "total_area_ratio": 0.9999999925472711,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 2.220446049250313e-16,
+        "tangent_max_m2_s": 9.718720511524281e-16,
+        "crease_angles_deg": [
+          1.221374812652302,
+          1.221374812652307
+        ],
+        "crease_max_abs_deg": 1.221374812652307,
+        "max_speed_m_s": 1.584670456739327,
+        "max_step_m": 0.005998760770676796,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 185,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 4.392666785868471e-14,
+          "full_hard_g_max_m2": 2.220446049250313e-16,
+          "force_residual_N": 1.4570580342265772e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.1366747239769726,
+            "sigma_max": 1.0474935163666106,
+            "gram_condition": 151.33635023647028
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13711337882549696,
+            "sigma_max": 1.0474623168524309,
+            "gram_condition": 150.85215162906232
+          },
+          "midpoint_force_max_N": 1305.3294816079788,
+          "midpoint_hard_g_max_m2": 0.000004566338376421619,
+          "tangent_residual_m2_s": 9.718720511524281e-16,
+          "endpoint_momentum_residual_kg_m_s": 1.5265566588595902e-16,
+          "first_impulse_max_kg_m_s": 2.258001746430926,
+          "final_impulse_max_kg_m_s": 2.257228933884867,
+          "velocity_discrete_difference_max_m_s": 0.5767223723205647
+        }
+      },
+      {
+        "tick": 12,
+        "time_s": 0.041666666666666664,
+        "energy_J": {
+          "K": 3.3746162436606886,
+          "U_shear": 0.8267088880408755,
+          "U_bend": 5.255469040410544,
+          "E": 9.456794172112108
+        },
+        "energy_ratio": 1.0217483522294035,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9998845296585456,
+          "material_chord_edge_max_bound": 1.0001294759923833,
+          "material_chord_face_min_bound": 0.9999378327567592,
+          "material_chord_face_max_bound": 0.9999999999978784,
+          "total_area_ratio": 0.9999999898459841,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 2.498001805406602e-16,
+        "tangent_max_m2_s": 1.7763568394002505e-15,
+        "crease_angles_deg": [
+          1.4969390684390826,
+          1.4969390684390822
+        ],
+        "crease_max_abs_deg": 1.4969390684390826,
+        "max_speed_m_s": 1.3122211000272817,
+        "max_step_m": 0.005001638416745244,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 180,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.3866815681828903e-13,
+          "full_hard_g_max_m2": 2.498001805406602e-16,
+          "force_residual_N": 6.21091346353353e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13711337882549696,
+            "sigma_max": 1.0474623168524309,
+            "gram_condition": 150.85215162906232
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13713661990884649,
+            "sigma_max": 1.0474835093197423,
+            "gram_condition": 151.056566830948
+          },
+          "midpoint_force_max_N": 2430.8898696530964,
+          "midpoint_hard_g_max_m2": 0.0000041560688170128035,
+          "tangent_residual_m2_s": 1.7763568394002505e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.1796119636642288e-16,
+          "first_impulse_max_kg_m_s": 4.216243807486426,
+          "final_impulse_max_kg_m_s": 4.214013659813746,
+          "velocity_discrete_difference_max_m_s": 0.35973509143153665
+        }
+      },
+      {
+        "tick": 13,
+        "time_s": 0.04513888888888889,
+        "energy_J": {
+          "K": 3.794121378268032,
+          "U_shear": 0.6274340933436882,
+          "U_bend": 5.0897685373131365,
+          "E": 9.511324008924856
+        },
+        "energy_ratio": 1.0276399651689203,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999353889085961,
+          "material_chord_edge_max_bound": 1.0001312300377767,
+          "material_chord_face_min_bound": 0.9998820974246967,
+          "material_chord_face_max_bound": 0.9999999999747532,
+          "total_area_ratio": 0.9999999904951968,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 2.498001805406602e-16,
+        "tangent_max_m2_s": 2.801253153050798e-15,
+        "crease_angles_deg": [
+          1.2552630134822733,
+          1.2552630134822709
+        ],
+        "crease_max_abs_deg": 1.2552630134822733,
+        "max_speed_m_s": 1.9841821088937062,
+        "max_step_m": 0.005457582966063586,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 183,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.38819511441568e-13,
+          "full_hard_g_max_m2": 2.498001805406602e-16,
+          "force_residual_N": 3.8247998212365125e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13713661990884649,
+            "sigma_max": 1.0474835093197423,
+            "gram_condition": 151.056566830948
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.1371879981820876,
+            "sigma_max": 1.047533211009878,
+            "gram_condition": 151.6932134144668
+          },
+          "midpoint_force_max_N": 2567.132294417869,
+          "midpoint_hard_g_max_m2": 0.0000072839884564801505,
+          "tangent_residual_m2_s": 2.801253153050798e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.231653667943533e-16,
+          "first_impulse_max_kg_m_s": 4.448844403272366,
+          "final_impulse_max_kg_m_s": 4.4445480402808055,
+          "velocity_discrete_difference_max_m_s": 0.6368018345600704
+        }
+      },
+      {
+        "tick": 14,
+        "time_s": 0.04861111111111111,
+        "energy_J": {
+          "K": 3.469364391463463,
+          "U_shear": 0.6725577848482135,
+          "U_bend": 5.3871869842826525,
+          "E": 9.529109160594329
+        },
+        "energy_ratio": 1.0295615412423451,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9998864057922877,
+          "material_chord_edge_max_bound": 1.0001312300377767,
+          "material_chord_face_min_bound": 0.9998127035311088,
+          "material_chord_face_max_bound": 0.999999999983693,
+          "total_area_ratio": 0.9999999888158221,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 2.498001805406602e-16,
+        "tangent_max_m2_s": 1.1735527134760452e-15,
+        "crease_angles_deg": [
+          0.7307426371290552,
+          0.7307426371290625
+        ],
+        "crease_max_abs_deg": 0.7307426371290625,
+        "max_speed_m_s": 1.688969363810171,
+        "max_step_m": 0.006061981912475642,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 184,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 9.391099009548043e-14,
+          "full_hard_g_max_m2": 2.498001805406602e-16,
+          "force_residual_N": 3.3915887698299234e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.1371879981820876,
+            "sigma_max": 1.047533211009878,
+            "gram_condition": 151.6932134144668
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13654018024182082,
+            "sigma_max": 1.0477139041979167,
+            "gram_condition": 151.02142026695736
+          },
+          "midpoint_force_max_N": 1401.1429454839777,
+          "midpoint_hard_g_max_m2": 0.000011636589050900703,
+          "tangent_residual_m2_s": 1.1735527134760452e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.3877787807814457e-16,
+          "first_impulse_max_kg_m_s": 2.232387690463559,
+          "final_impulse_max_kg_m_s": 2.2320820574618163,
+          "velocity_discrete_difference_max_m_s": 0.3066659445067774
+        }
+      },
+      {
+        "tick": 15,
+        "time_s": 0.052083333333333336,
+        "energy_J": {
+          "K": 4.22421001449539,
+          "U_shear": 0.11321473222613523,
+          "U_bend": 5.243566343164346,
+          "E": 9.58099108988587
+        },
+        "energy_ratio": 1.0351670640864863,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9998864057922877,
+          "material_chord_edge_max_bound": 1.0001154678877058,
+          "material_chord_face_min_bound": 0.9998674636387546,
+          "material_chord_face_max_bound": 0.9999999999998963,
+          "total_area_ratio": 0.9999999984539959,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 2.7755575615628914e-16,
+        "tangent_max_m2_s": 1.3105835861004778e-15,
+        "crease_angles_deg": [
+          0.08519806715750682,
+          0.08519806715749728
+        ],
+        "crease_max_abs_deg": 0.08519806715750682,
+        "max_speed_m_s": 1.645231186258517,
+        "max_step_m": 0.004474811555690207,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 180,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.2044011621359374e-13,
+          "full_hard_g_max_m2": 2.7755575615628914e-16,
+          "force_residual_N": 3.3417067513141776e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13654018024182082,
+            "sigma_max": 1.0477139041979167,
+            "gram_condition": 151.02142026695736
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13609385494086307,
+            "sigma_max": 1.0478850248653364,
+            "gram_condition": 150.4443642946941
+          },
+          "midpoint_force_max_N": 1162.6308666134128,
+          "midpoint_hard_g_max_m2": 0.000009434847957123793,
+          "tangent_residual_m2_s": 1.3105835861004778e-15,
+          "endpoint_momentum_residual_kg_m_s": 3.3306690738754696e-16,
+          "first_impulse_max_kg_m_s": 1.9858715046624273,
+          "final_impulse_max_kg_m_s": 1.983071370719702,
+          "velocity_discrete_difference_max_m_s": 0.8891341739547366
+        }
+      },
+      {
+        "tick": 16,
+        "time_s": 0.05555555555555555,
+        "energy_J": {
+          "K": 4.108986020099048,
+          "U_shear": 1.0353423568636049,
+          "U_bend": 4.3843640533248545,
+          "E": 9.528692430287506
+        },
+        "energy_ratio": 1.0295165160999373,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999388000623082,
+          "material_chord_edge_max_bound": 1.0001871461061151,
+          "material_chord_face_min_bound": 0.9997878962917283,
+          "material_chord_face_max_bound": 0.9999999999998963,
+          "total_area_ratio": 0.999999985411973,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 2.7755575615628914e-16,
+        "tangent_max_m2_s": 3.7921055184853e-15,
+        "crease_angles_deg": [
+          -0.359357757412425,
+          -0.3593577574124219
+        ],
+        "crease_max_abs_deg": 0.359357757412425,
+        "max_speed_m_s": 2.076410710667113,
+        "max_step_m": 0.006742676069850879,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 269,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.5814259624047367e-13,
+          "full_hard_g_max_m2": 2.7755575615628914e-16,
+          "force_residual_N": 3.5415844656938594e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13609385494086307,
+            "sigma_max": 1.0478850248653364,
+            "gram_condition": 150.4443642946941
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.1359211274579493,
+            "sigma_max": 1.048021591387049,
+            "gram_condition": 149.90298629054254
+          },
+          "midpoint_force_max_N": 1734.7406919884174,
+          "midpoint_hard_g_max_m2": 0.000013579789092416084,
+          "tangent_residual_m2_s": 3.7921055184853e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.5265566588595902e-16,
+          "first_impulse_max_kg_m_s": 2.997206355727699,
+          "final_impulse_max_kg_m_s": 2.9964118521913417,
+          "velocity_discrete_difference_max_m_s": 0.5620831911804682
+        }
+      },
+      {
+        "tick": 17,
+        "time_s": 0.059027777777777776,
+        "energy_J": {
+          "K": 4.560029505168664,
+          "U_shear": 0.5624981115681136,
+          "U_bend": 4.285781738219679,
+          "E": 9.408309354956458
+        },
+        "energy_ratio": 1.0165098664238204,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999388000623082,
+          "material_chord_edge_max_bound": 1.0001871461061151,
+          "material_chord_face_min_bound": 0.9998796355321377,
+          "material_chord_face_max_bound": 0.9999999999984431,
+          "total_area_ratio": 0.9999999918989011,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 2.220446049250313e-16,
+        "tangent_max_m2_s": 1.474514954580286e-15,
+        "crease_angles_deg": [
+          -0.8734178867832754,
+          -0.8734178867832719
+        ],
+        "crease_max_abs_deg": 0.8734178867832754,
+        "max_speed_m_s": 1.7854024299250661,
+        "max_step_m": 0.0054251076600975645,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 182,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 7.321920847402907e-14,
+          "full_hard_g_max_m2": 2.220446049250313e-16,
+          "force_residual_N": 2.29804983042925e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.1359211274579493,
+            "sigma_max": 1.048021591387049,
+            "gram_condition": 149.90298629054254
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13629440050622785,
+            "sigma_max": 1.048088699229894,
+            "gram_condition": 147.30123219397908
+          },
+          "midpoint_force_max_N": 3001.7145320097784,
+          "midpoint_hard_g_max_m2": 0.000008416689866508342,
+          "tangent_residual_m2_s": 1.474514954580286e-15,
+          "endpoint_momentum_residual_kg_m_s": 2.220446049250313e-16,
+          "first_impulse_max_kg_m_s": 5.204608010730071,
+          "final_impulse_max_kg_m_s": 5.206453054447155,
+          "velocity_discrete_difference_max_m_s": 0.8071899478065637
+        }
+      },
+      {
+        "tick": 18,
+        "time_s": 0.0625,
+        "energy_J": {
+          "K": 3.970007954349755,
+          "U_shear": 0.4655706203660598,
+          "U_bend": 4.978654088421522,
+          "E": 9.414232663137337
+        },
+        "energy_ratio": 1.0171498433825459,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9999265698823188,
+          "material_chord_edge_max_bound": 1.0001013728491068,
+          "material_chord_face_min_bound": 0.9998706642090791,
+          "material_chord_face_max_bound": 0.9999999999997694,
+          "total_area_ratio": 0.999999994718848,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.6653345369377348e-16,
+        "tangent_max_m2_s": 1.4203048459560108e-15,
+        "crease_angles_deg": [
+          -1.5283147987203147,
+          -1.528314798720325
+        ],
+        "crease_max_abs_deg": 1.528314798720325,
+        "max_speed_m_s": 1.7953395189735373,
+        "max_step_m": 0.005848716481857285,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 183,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 8.861661404679921e-14,
+          "full_hard_g_max_m2": 1.6653345369377348e-16,
+          "force_residual_N": 2.067990357088999e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13629440050622785,
+            "sigma_max": 1.048088699229894,
+            "gram_condition": 147.30123219397908
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13700860412060742,
+            "sigma_max": 1.0481154715597758,
+            "gram_condition": 143.57101738861599
+          },
+          "midpoint_force_max_N": 1091.3402739647534,
+          "midpoint_hard_g_max_m2": 0.000009128274927466817,
+          "tangent_residual_m2_s": 1.4203048459560108e-15,
+          "endpoint_momentum_residual_kg_m_s": 2.7755575615628914e-16,
+          "first_impulse_max_kg_m_s": 1.8927725747606545,
+          "final_impulse_max_kg_m_s": 1.8926580577046512,
+          "velocity_discrete_difference_max_m_s": 0.2531966084088076
+        }
+      },
+      {
+        "tick": 19,
+        "time_s": 0.06597222222222222,
+        "energy_J": {
+          "K": 3.049921733783624,
+          "U_shear": 0.8892448437334466,
+          "U_bend": 5.493875035539603,
+          "E": 9.433041613056673
+        },
+        "energy_ratio": 1.0191820345498148,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9998793178263408,
+          "material_chord_edge_max_bound": 1.0000922151904816,
+          "material_chord_face_min_bound": 0.9999489916378245,
+          "material_chord_face_max_bound": 0.9999999999997694,
+          "total_area_ratio": 0.9999999872951169,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.6653345369377348e-16,
+        "tangent_max_m2_s": 2.3347209582302852e-15,
+        "crease_angles_deg": [
+          -2.4182430865166635,
+          -2.418243086516656
+        ],
+        "crease_max_abs_deg": 2.4182430865166635,
+        "max_speed_m_s": 2.0063957361241784,
+        "max_step_m": 0.006646479741344901,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 271,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.2483070133129104e-13,
+          "full_hard_g_max_m2": 1.6653345369377348e-16,
+          "force_residual_N": 4.40406942914251e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13700860412060742,
+            "sigma_max": 1.0481154715597758,
+            "gram_condition": 143.57101738861599
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13787168473642433,
+            "sigma_max": 1.0481240318906317,
+            "gram_condition": 140.96065817853696
+          },
+          "midpoint_force_max_N": 2423.3869180735287,
+          "midpoint_hard_g_max_m2": 0.0000037240874801169888,
+          "tangent_residual_m2_s": 2.3347209582302852e-15,
+          "endpoint_momentum_residual_kg_m_s": 5.551115123125783e-17,
+          "first_impulse_max_kg_m_s": 4.124876536872408,
+          "final_impulse_max_kg_m_s": 4.132007438973312,
+          "velocity_discrete_difference_max_m_s": 0.6960647737703289
+        }
+      },
+      {
+        "tick": 20,
+        "time_s": 0.06944444444444445,
+        "energy_J": {
+          "K": 3.624264045492001,
+          "U_shear": 0.38655051964433274,
+          "U_bend": 5.492585768809412,
+          "E": 9.503400333945745
+        },
+        "energy_ratio": 1.026783860900797,
+        "metric": {
+          "material_chord_edge_min_bound": 0.9998793178263408,
+          "material_chord_edge_max_bound": 1.000089636451793,
+          "material_chord_face_min_bound": 0.999882367906461,
+          "material_chord_face_max_bound": 0.9999999999998858,
+          "total_area_ratio": 0.999999995863835,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 2.498001805406602e-16,
+        "tangent_max_m2_s": 2.097334892564584e-15,
+        "crease_angles_deg": [
+          -3.753519855529118,
+          -3.753519855529115
+        ],
+        "crease_max_abs_deg": 3.753519855529118,
+        "max_speed_m_s": 2.010222603429595,
+        "max_step_m": 0.00712050244648929,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 271,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 9.836922942874082e-14,
+          "full_hard_g_max_m2": 2.498001805406602e-16,
+          "force_residual_N": 2.835272177037496e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13787168473642433,
+            "sigma_max": 1.0481240318906317,
+            "gram_condition": 140.96065817853696
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13806178416777193,
+            "sigma_max": 1.048099926168866,
+            "gram_condition": 140.11542364434996
+          },
+          "midpoint_force_max_N": 1372.6245435328,
+          "midpoint_hard_g_max_m2": 0.00000751230500686817,
+          "tangent_residual_m2_s": 2.097334892564584e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.3877787807814457e-16,
+          "first_impulse_max_kg_m_s": 2.2728628996812215,
+          "final_impulse_max_kg_m_s": 2.2950830653806897,
+          "velocity_discrete_difference_max_m_s": 0.3765550523736533
+        }
+      },
+      {
+        "tick": 21,
+        "time_s": 0.07291666666666667,
+        "energy_J": {
+          "K": 3.124839512059316,
+          "U_shear": 1.1168499816339499,
+          "U_bend": 5.3556196611335425,
+          "E": 9.597309154826808
+        },
+        "energy_ratio": 1.036930130476801,
+        "metric": {
+          "material_chord_edge_min_bound": 0.999890135963214,
+          "material_chord_edge_max_bound": 1.0001013207931633,
+          "material_chord_face_min_bound": 0.9999060883498108,
+          "material_chord_face_max_bound": 0.9999999999998858,
+          "total_area_ratio": 0.9999999837624809,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.1102230246251565e-16,
+        "tangent_max_m2_s": 1.5785983631388945e-15,
+        "crease_angles_deg": [
+          -4.308260543091652,
+          -4.30826054309166
+        ],
+        "crease_max_abs_deg": 4.30826054309166,
+        "max_speed_m_s": 2.5143641776545755,
+        "max_step_m": 0.006854097758320538,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 182,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 9.049011540085417e-14,
+          "full_hard_g_max_m2": 1.1102230246251565e-16,
+          "force_residual_N": 2.5212599137310662e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13806178416777193,
+            "sigma_max": 1.048099926168866,
+            "gram_condition": 140.11542364434996
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13801714477430088,
+            "sigma_max": 1.0480942824593062,
+            "gram_condition": 140.1311156728698
+          },
+          "midpoint_force_max_N": 2740.388624740316,
+          "midpoint_hard_g_max_m2": 0.000006831043750682442,
+          "tangent_residual_m2_s": 1.5785983631388945e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.1102230246251565e-16,
+          "first_impulse_max_kg_m_s": 4.690854941363856,
+          "final_impulse_max_kg_m_s": 4.692480612064045,
+          "velocity_discrete_difference_max_m_s": 1.3105843820465963
+        }
+      },
+      {
+        "tick": 22,
+        "time_s": 0.0763888888888889,
+        "energy_J": {
+          "K": 3.9713706661309707,
+          "U_shear": 0.6785164924501743,
+          "U_bend": 4.946002152640534,
+          "E": 9.59588931122168
+        },
+        "energy_ratio": 1.0367767251221363,
+        "metric": {
+          "material_chord_edge_min_bound": 0.999890135963214,
+          "material_chord_edge_max_bound": 1.0001013207931633,
+          "material_chord_face_min_bound": 0.9997055945874092,
+          "material_chord_face_max_bound": 0.9999999999997663,
+          "total_area_ratio": 0.9999999924263395,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 4.163336342344337e-16,
+        "tangent_max_m2_s": 2.2967738821932926e-15,
+        "crease_angles_deg": [
+          -3.5674673536465837,
+          -3.5674673536465886
+        ],
+        "crease_max_abs_deg": 3.5674673536465886,
+        "max_speed_m_s": 3.317521346499786,
+        "max_step_m": 0.010577784412622136,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 180,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 1.7037760091653809e-13,
+          "full_hard_g_max_m2": 4.163336342344337e-16,
+          "force_residual_N": 3.41748518385785e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13801714477430088,
+            "sigma_max": 1.0480942824593062,
+            "gram_condition": 140.1311156728698
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13749139674407815,
+            "sigma_max": 1.0481865686654455,
+            "gram_condition": 141.5182401730075
+          },
+          "midpoint_force_max_N": 1240.7264750027196,
+          "midpoint_hard_g_max_m2": 0.000019157390293012,
+          "tangent_residual_m2_s": 2.2967738821932926e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.1102230246251565e-16,
+          "first_impulse_max_kg_m_s": 2.0739665263241616,
+          "final_impulse_max_kg_m_s": 2.0798120734779455,
+          "velocity_discrete_difference_max_m_s": 0.27308068115381723
+        }
+      },
+      {
+        "tick": 23,
+        "time_s": 0.0798611111111111,
+        "energy_J": {
+          "K": 4.877472511147173,
+          "U_shear": 0.6382944444787444,
+          "U_bend": 4.10105169468885,
+          "E": 9.616818650314766
+        },
+        "energy_ratio": 1.0390380112770865,
+        "metric": {
+          "material_chord_edge_min_bound": 0.999907714874721,
+          "material_chord_edge_max_bound": 1.0000683280055596,
+          "material_chord_face_min_bound": 0.9996115266393818,
+          "material_chord_face_max_bound": 0.999999999999957,
+          "total_area_ratio": 0.9999999948999011,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 1.942890293094024e-16,
+        "tangent_max_m2_s": 2.767968146355493e-15,
+        "crease_angles_deg": [
+          -3.3961319243705663,
+          -3.3961319243705623
+        ],
+        "crease_max_abs_deg": 3.3961319243705663,
+        "max_speed_m_s": 3.5532627242954997,
+        "max_step_m": 0.012042279523329388,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 180,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 9.352935093076553e-14,
+          "full_hard_g_max_m2": 1.942890293094024e-16,
+          "force_residual_N": 4.344863668848121e-9,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13749139674407815,
+            "sigma_max": 1.0481865686654455,
+            "gram_condition": 141.5182401730075
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13654169761993573,
+            "sigma_max": 1.0482528441535555,
+            "gram_condition": 144.15049274723557
+          },
+          "midpoint_force_max_N": 2375.000721515823,
+          "midpoint_hard_g_max_m2": 0.000024590582558770002,
+          "tangent_residual_m2_s": 2.767968146355493e-15,
+          "endpoint_momentum_residual_kg_m_s": 1.6653345369377348e-16,
+          "first_impulse_max_kg_m_s": 4.052717940782454,
+          "final_impulse_max_kg_m_s": 4.053233200585952,
+          "velocity_discrete_difference_max_m_s": 1.0666248948081203
+        }
+      },
+      {
+        "tick": 24,
+        "time_s": 0.08333333333333333,
+        "energy_J": {
+          "K": 5.507924465131462,
+          "U_shear": 1.109427087026945,
+          "U_bend": 2.90492290191415,
+          "E": 9.522274454072557
+        },
+        "energy_ratio": 1.0288230933075062,
+        "metric": {
+          "material_chord_edge_min_bound": 0.999918342302518,
+          "material_chord_edge_max_bound": 1.000143940715511,
+          "material_chord_face_min_bound": 0.9996272890177953,
+          "material_chord_face_max_bound": 0.999999999999957,
+          "total_area_ratio": 0.9999999869055285,
+          "material_gate": true
+        },
+        "graph": {
+          "certified": true,
+          "reason": null
+        },
+        "pin_error_m": 0,
+        "hard_g_max_m2": 3.885780586188048e-16,
+        "tangent_max_m2_s": 5.731526364627371e-15,
+        "crease_angles_deg": [
+          -3.7706349407853152,
+          -3.770634940785314
+        ],
+        "crease_max_abs_deg": 3.7706349407853152,
+        "max_speed_m_s": 3.5683443409183306,
+        "max_step_m": 0.012393109769914146,
+        "previous_solve": {
+          "root_success": true,
+          "root_status": 1,
+          "root_nfev": 179,
+          "root_message": "The solution converged.",
+          "position_equation_residual_m": 4.857768053461167e-13,
+          "full_hard_g_max_m2": 3.885780586188048e-16,
+          "force_residual_N": 4.351565305003857e-8,
+          "rank0": {
+            "rank": 30,
+            "sigma_min": 0.13654169761993573,
+            "sigma_max": 1.0482528441535555,
+            "gram_condition": 144.15049274723557
+          },
+          "rank1": {
+            "rank": 30,
+            "sigma_min": 0.13538457447678487,
+            "sigma_max": 1.0482954063373584,
+            "gram_condition": 147.44715360096734
+          },
+          "midpoint_force_max_N": 2238.8694593823216,
+          "midpoint_hard_g_max_m2": 0.000023810412394464908,
+          "tangent_residual_m2_s": 5.731526364627371e-15,
+          "endpoint_momentum_residual_kg_m_s": 6.591949208711867e-17,
+          "first_impulse_max_kg_m_s": 3.880839156238433,
+          "final_impulse_max_kg_m_s": 3.8792004003627323,
+          "velocity_discrete_difference_max_m_s": 0.4166828658029355
+        }
+      }
+    ],
+    "failed_attempt": null,
+    "baseline_material_sha256": "7aac3365a8c378f4e6cfe689b407835518aaeb701dd25f3d99850d8f3aeea33b",
+    "baseline_states_sha256": "18a0925f70a14cdd40707881171015116f68d907ebc9d9e6b9617b728efb0265",
+    "calibration": {
+      "anchor_angle_deg": 30,
+      "old_moment_N_m": 141.41365763985016,
+      "old_numeric_moment_N_m": 141.41365769155811,
+      "reference_crease_hinges": [
+        5,
+        19
+      ],
+      "old_alpha_m_N": 0.00010911111111111111,
+      "unweighted_k_N_m_rad": 135.04009580452274,
+      "metric_scalar_k_N_m_rad": 40.51202874135683,
+      "weights": [
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        6.033333333333332,
+        2.7,
+        3.3333333333333326,
+        2.7,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        2.7,
+        3.3333333333333326,
+        2.7,
+        6.033333333333332,
+        3.3333333333333326,
+        6.033333333333332,
+        2.7,
+        3.3333333333333326,
+        2.7,
+        6.033333333333332
+      ],
+      "old_bend_pairs": 22
+    },
+    "rest_sha256": "35c9789294b085cce6a77b3a9224b85e3be385a368bd2ed7a7ddbc59ed50426c",
+    "mass_sha256": "6cd465107dadc5b4dd08264d7f1104af671c978b3e76c25f35d25ecc5494ac32",
+    "params": {
+      "gravity": 0,
+      "damping": 0,
+      "wind": [
+        0,
+        0,
+        0
+      ],
+      "wind_speed": 1,
+      "turbulence": 0,
+      "structural": 1,
+      "shear": 0.97,
+      "bending": 0.018,
+      "drag": 0,
+      "tangent_drag": 0,
+      "substeps": 1,
+      "iterations": 8,
+      "seed": 3,
+      "mass": 2.5
+    },
+    "tolerances": {
+      "position_eq_m": 1e-10,
+      "hard_g_m2": 1e-10,
+      "tangent_m2_s": 1e-9,
+      "broad_energy": [
+        0.8,
+        1.05
+      ],
+      "reference_energy_pm": 0.01,
+      "common_pos_m": 0.002,
+      "common_crease_deg": 0.5
+    },
+    "actual_npz_sha256": "08e24a292984a1e8c5710d519cd8850ee56285a15197203b7fbfce28677bf3cc",
+    "raw_evidence_sha256": "7f1734b3e6c11659768a263f48717631b424afffc2ea6a23bde00ebc054297a2"
+  },
+  "common": {
+    "sample_count": 4,
+    "last_time_s": 0.020833333333333332,
+    "position_max_m": 0.0019778140346278367,
+    "position_rms_m": 0.0004707885898727319,
+    "velocity_max_m_s": 0.9109901714957231,
+    "signed_crease_angle_max_deg": 0.6634444121389276,
+    "full_horizon_comparison": false,
+    "phase_hold": true,
+    "velocity_vs_secant_max_m_s": {
+      "144": 0.6240042976135287,
+      "288": 1.3105843820465963
+    }
+  },
+  "source_sha256": "a3d5e896606981433a9e26c3ff3f30500a9c738a12525cfee7574033236db9f7",
+  "status": "HOLD: h144 root failed, h288 completed with broad energy but ±1% reference goal failed and common crease phase exceeded declared tolerance. No h4 or curtain."
+}
