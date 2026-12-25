@@ -1,0 +1,1308 @@
+{
+  "frames": 144,
+  "fps": 24,
+  "duration_s": 6.0,
+  "closed_shell_weld_states": 61,
+  "all_zero_projected_penetration": true,
+  "scope": "finite world-Z extruded graph shell; material-row stable authored torn yarns",
+  "files": [
+    {
+      "frame": 0,
+      "time_s": 0.0,
+      "sha256": "79c3b068175133ef6c5103359ae661bf7dc4d6dd94816ca30016a04df6a286c0",
+      "bytes": 692956,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 1,
+      "time_s": 0.041666666666666664,
+      "sha256": "4a9cccb4739b391b44edafee2cc1ac6b6b2778e3c9730fa85c6ecdf5f89816a2",
+      "bytes": 692972,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 2,
+      "time_s": 0.08333333333333333,
+      "sha256": "5e4bcdb3c2761af23c0539cc35345cd916a97a6344e82e8fb178a455a83d3e88",
+      "bytes": 692972,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 3,
+      "time_s": 0.125,
+      "sha256": "a8ee72861219b7a99f506eacb176c0dd54eeca1ce9297908a8ec99b4253c06f6",
+      "bytes": 692956,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 4,
+      "time_s": 0.16666666666666666,
+      "sha256": "3979f7a8397fba2a84eed75e26525128cc83eb942aed6cbd9e94eedecf081d04",
+      "bytes": 692972,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 5,
+      "time_s": 0.20833333333333334,
+      "sha256": "3e51bba23a997660d189f3a96208526003d380ca15a906de962262c9a9db078a",
+      "bytes": 692972,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 6,
+      "time_s": 0.25,
+      "sha256": "1a4ef9bfb79c883efa65fe194c570fe89413d100569a0223242c26be4dd8f9bb",
+      "bytes": 692956,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 7,
+      "time_s": 0.2916666666666667,
+      "sha256": "107c7e0c0f90b285070cd7d4905ce7228082670124a8e1aa33dc3d281861f484",
+      "bytes": 692972,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 8,
+      "time_s": 0.3333333333333333,
+      "sha256": "664907b5ad95f346d875502cd7b30588f216e7658622130227740a2a57b1e9bf",
+      "bytes": 692972,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 9,
+      "time_s": 0.375,
+      "sha256": "07ed2593d52f19742c97625c837ff021c58f1fb6746a6145de2d8b78f284cc9f",
+      "bytes": 692956,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 10,
+      "time_s": 0.4166666666666667,
+      "sha256": "0fd142cc23149511332960d3e75f1304878dd4fbaf7965de5a1123fd9d88fbc4",
+      "bytes": 692972,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 11,
+      "time_s": 0.4583333333333333,
+      "sha256": "6ad806161c5da1514f089b55881b06978cd7c2ae8f9d779f8e16eb9e37d1d575",
+      "bytes": 692972,
+      "shell_faces": 24560,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 12,
+      "time_s": 0.5,
+      "sha256": "48e9697f2e8076a83f43a1083dce9e0d77eae7274f39f570c30c1cd33f88ea25",
+      "bytes": 693004,
+      "shell_faces": 24564,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 13,
+      "time_s": 0.5416666666666666,
+      "sha256": "7abfcefa81d062b6bf0bc155809c91d8316a1658c365358707fa593f4ce93f6c",
+      "bytes": 693068,
+      "shell_faces": 24568,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 14,
+      "time_s": 0.5833333333333334,
+      "sha256": "74851adf56cc8eeec7c8f9b17687a2d237a5597d5672b90b5ebe6abf1d72645a",
+      "bytes": 693068,
+      "shell_faces": 24568,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 15,
+      "time_s": 0.625,
+      "sha256": "8e9a23c87a108b63364af05dd285b2b8546a7049f2b78683222120d83766c5ad",
+      "bytes": 693100,
+      "shell_faces": 24572,
+      "fray_faces": 0,
+      "threads": 0
+    },
+    {
+      "frame": 16,
+      "time_s": 0.6666666666666666,
+      "sha256": "94fa9a0c8b686ddce355fe5ac840310368a758cafb8221a23f9bdffe4c2b053e",
+      "bytes": 708252,
+      "shell_faces": 24576,
+      "fray_faces": 480,
+      "threads": 12
+    },
+    {
+      "frame": 17,
+      "time_s": 0.7083333333333334,
+      "sha256": "8e4ea20f938da1518221e13f8c26176e3ed5c150f5d563e7764198bc86bb3a90",
+      "bytes": 708304,
+      "shell_faces": 24580,
+      "fray_faces": 480,
+      "threads": 12
+    },
+    {
+      "frame": 18,
+      "time_s": 0.75,
+      "sha256": "8c6fe996b9b908ae1fab400cfd733ea7e3fcd9bd647d48bbbaf93c5a6c6a3e6a",
+      "bytes": 721312,
+      "shell_faces": 24580,
+      "fray_faces": 920,
+      "threads": 23
+    },
+    {
+      "frame": 19,
+      "time_s": 0.7916666666666666,
+      "sha256": "a4c1a3f6a5cfd06fda8298ca7b500e0df9766781993e816d40a513826674d262",
+      "bytes": 729660,
+      "shell_faces": 24584,
+      "fray_faces": 1200,
+      "threads": 30
+    },
+    {
+      "frame": 20,
+      "time_s": 0.8333333333333334,
+      "sha256": "2b3074265a1c725f9edea7440e4db32cec95646ee0eac386e1e7e35a00696a74",
+      "bytes": 746288,
+      "shell_faces": 24588,
+      "fray_faces": 1760,
+      "threads": 44
+    },
+    {
+      "frame": 21,
+      "time_s": 0.875,
+      "sha256": "89a3e4a3ebefbebbfeb9081aee10957c4611c29b785671c939a367e452791114",
+      "bytes": 746272,
+      "shell_faces": 24588,
+      "fray_faces": 1760,
+      "threads": 44
+    },
+    {
+      "frame": 22,
+      "time_s": 0.9166666666666666,
+      "sha256": "4fe38bbfe65916fbb59c748302341c9b0f0048cafee5683dbb6d602bc6c98bb4",
+      "bytes": 760544,
+      "shell_faces": 24592,
+      "fray_faces": 2240,
+      "threads": 56
+    },
+    {
+      "frame": 23,
+      "time_s": 0.9583333333333334,
+      "sha256": "1c34cc6b54227c12329af9b29e64750a47c7332be39b189efee77cfc08f35bd7",
+      "bytes": 777168,
+      "shell_faces": 24596,
+      "fray_faces": 2800,
+      "threads": 70
+    },
+    {
+      "frame": 24,
+      "time_s": 1.0,
+      "sha256": "8972f8ae28a7139ba0a7e30dd9ee729e36015a1e33a7d5b3c60dba80943aca1f",
+      "bytes": 784308,
+      "shell_faces": 24600,
+      "fray_faces": 3040,
+      "threads": 76
+    },
+    {
+      "frame": 25,
+      "time_s": 1.0416666666666667,
+      "sha256": "d680a4b1c808909f491ed60e79b0e65fd49e9fc73c3d35e78d04d53694fd47cc",
+      "bytes": 785508,
+      "shell_faces": 24600,
+      "fray_faces": 3080,
+      "threads": 77
+    },
+    {
+      "frame": 26,
+      "time_s": 1.0833333333333333,
+      "sha256": "58b186ae9a743ea08970a29a3419ff1e156669c7d6f9be7fce6aea201b308516",
+      "bytes": 795024,
+      "shell_faces": 24604,
+      "fray_faces": 3400,
+      "threads": 85
+    },
+    {
+      "frame": 27,
+      "time_s": 1.125,
+      "sha256": "eb228a29c1d26f32e6dec8f45b5d640b8598130943fcfaf230e5c234a20e7ffa",
+      "bytes": 811636,
+      "shell_faces": 24608,
+      "fray_faces": 3960,
+      "threads": 99
+    },
+    {
+      "frame": 28,
+      "time_s": 1.1666666666666667,
+      "sha256": "3d0a7ba336595d4d2befee3d14424b758e1384bbb1f90e839db28c6ef9b85ee5",
+      "bytes": 812880,
+      "shell_faces": 24612,
+      "fray_faces": 4000,
+      "threads": 100
+    },
+    {
+      "frame": 29,
+      "time_s": 1.2083333333333333,
+      "sha256": "cc45f9d1fa66d5803eb6c2ec7ee00397a7c06efd292b9de4b6cd590bd0b14472",
+      "bytes": 819984,
+      "shell_faces": 24612,
+      "fray_faces": 4240,
+      "threads": 106
+    },
+    {
+      "frame": 30,
+      "time_s": 1.25,
+      "sha256": "7f07f7f0ed42272b87431412a1f7f74efc5bad380abc608ce8083cacaa8aeb37",
+      "bytes": 834224,
+      "shell_faces": 24616,
+      "fray_faces": 4720,
+      "threads": 118
+    },
+    {
+      "frame": 31,
+      "time_s": 1.2916666666666667,
+      "sha256": "35e03c67c769c2d574ea4793a2383e76aae289b9a9871dd2de037b4c1c517b0a",
+      "bytes": 850864,
+      "shell_faces": 24620,
+      "fray_faces": 5280,
+      "threads": 132
+    },
+    {
+      "frame": 32,
+      "time_s": 1.3333333333333333,
+      "sha256": "9fcb452336daf6296f20f4b6e44209c4a701384e5f1c17e8d99ecd972bbbad80",
+      "bytes": 850912,
+      "shell_faces": 24624,
+      "fray_faces": 5280,
+      "threads": 132
+    },
+    {
+      "frame": 33,
+      "time_s": 1.375,
+      "sha256": "693e1d1d7e7e5a7f9fd6a4fb34f808d6b1dfc5ad0cae736d1915648cbf42c048",
+      "bytes": 861556,
+      "shell_faces": 24624,
+      "fray_faces": 5640,
+      "threads": 141
+    },
+    {
+      "frame": 34,
+      "time_s": 1.4166666666666667,
+      "sha256": "8613e4813aafec5aa3fe3b4df4c2722f69a0cab84e66ce669fa92e6312b3d499",
+      "bytes": 872268,
+      "shell_faces": 24628,
+      "fray_faces": 6000,
+      "threads": 150
+    },
+    {
+      "frame": 35,
+      "time_s": 1.4583333333333333,
+      "sha256": "364519f80eaa865a05e15cb329e7ea0ead7021abb511721da0a2ea2c5b72e09f",
+      "bytes": 882968,
+      "shell_faces": 24632,
+      "fray_faces": 6360,
+      "threads": 159
+    },
+    {
+      "frame": 36,
+      "time_s": 1.5,
+      "sha256": "799741e3e2aea98de3f1954a447278b939051a44212ecde61402db7f49d7851c",
+      "bytes": 882956,
+      "shell_faces": 24632,
+      "fray_faces": 6360,
+      "threads": 159
+    },
+    {
+      "frame": 37,
+      "time_s": 1.5416666666666667,
+      "sha256": "2ac637c12cc728ad5ca4d3da8f392c11ea07fe754746be837b52a3abcdbb385f",
+      "bytes": 891308,
+      "shell_faces": 24636,
+      "fray_faces": 6640,
+      "threads": 166
+    },
+    {
+      "frame": 38,
+      "time_s": 1.5833333333333333,
+      "sha256": "36af606f05be876412f5a7fc6ee55f85a70e0ddc45574f005e4b988787f7d046",
+      "bytes": 898464,
+      "shell_faces": 24640,
+      "fray_faces": 6880,
+      "threads": 172
+    },
+    {
+      "frame": 39,
+      "time_s": 1.625,
+      "sha256": "e1213fc6eb2c78df243e6d47fd8be324809a9f2a0e431a81a81aa329faecb643",
+      "bytes": 912704,
+      "shell_faces": 24644,
+      "fray_faces": 7360,
+      "threads": 184
+    },
+    {
+      "frame": 40,
+      "time_s": 1.6666666666666667,
+      "sha256": "d403b369314bb1a67d3efb44b6bc12dbc7a7960831bb653a7a9f68928bef0671",
+      "bytes": 912716,
+      "shell_faces": 24644,
+      "fray_faces": 7360,
+      "threads": 184
+    },
+    {
+      "frame": 41,
+      "time_s": 1.7083333333333333,
+      "sha256": "3f9fb25838eb115a338f86acd6bf8bb6008cdbcbd618f1963f70e9b690e9af37",
+      "bytes": 929340,
+      "shell_faces": 24648,
+      "fray_faces": 7920,
+      "threads": 198
+    },
+    {
+      "frame": 42,
+      "time_s": 1.75,
+      "sha256": "7496221b1aea83dcf1e6a5b7606f63a6b5e5e2a2930bfbf45e34fa28ae339bd5",
+      "bytes": 940028,
+      "shell_faces": 24652,
+      "fray_faces": 8280,
+      "threads": 207
+    },
+    {
+      "frame": 43,
+      "time_s": 1.7916666666666667,
+      "sha256": "3459c7c65777a9cb9897776181eda700b4c51925662ae36e3f4d489331693e0e",
+      "bytes": 951936,
+      "shell_faces": 24656,
+      "fray_faces": 8680,
+      "threads": 217
+    },
+    {
+      "frame": 44,
+      "time_s": 1.8333333333333333,
+      "sha256": "edf327bdc12fd2832d1131acc53940c932c6a9c76fc5feed732b27ccf9d2a6d3",
+      "bytes": 955488,
+      "shell_faces": 24656,
+      "fray_faces": 8800,
+      "threads": 220
+    },
+    {
+      "frame": 45,
+      "time_s": 1.875,
+      "sha256": "b03af60681222827aaa31d017e1a571e2b1be50d110ed562170d46ccee3161d0",
+      "bytes": 966176,
+      "shell_faces": 24660,
+      "fray_faces": 9160,
+      "threads": 229
+    },
+    {
+      "frame": 46,
+      "time_s": 1.9166666666666667,
+      "sha256": "4f1b8e666c057375037952691ce5360768fed8011e3251a2bad38a46dcd3e839",
+      "bytes": 978080,
+      "shell_faces": 24664,
+      "fray_faces": 9560,
+      "threads": 239
+    },
+    {
+      "frame": 47,
+      "time_s": 1.9583333333333333,
+      "sha256": "c72f8b0fd80170656f7680b50ad9ba695a82b20af5c1a10230613b1a6db1f4d3",
+      "bytes": 978124,
+      "shell_faces": 24668,
+      "fray_faces": 9560,
+      "threads": 239
+    },
+    {
+      "frame": 48,
+      "time_s": 2.0,
+      "sha256": "89a132bb7de99a1f647ae9ae9f89030d276afeb26dd69a1377ba5842b13d65c4",
+      "bytes": 991136,
+      "shell_faces": 24668,
+      "fray_faces": 10000,
+      "threads": 250
+    },
+    {
+      "frame": 49,
+      "time_s": 2.0416666666666665,
+      "sha256": "24915f982112dbfcee1f0bd2af9b5b4e7c5b830f16b9991d10641ce318c82405",
+      "bytes": 1004220,
+      "shell_faces": 24672,
+      "fray_faces": 10440,
+      "threads": 261
+    },
+    {
+      "frame": 50,
+      "time_s": 2.0833333333333335,
+      "sha256": "6263bf2ef230275a2a0fc30e34b7fe57dd83393fa87c53bde2f46033dbfe3b89",
+      "bytes": 1012560,
+      "shell_faces": 24676,
+      "fray_faces": 10720,
+      "threads": 268
+    },
+    {
+      "frame": 51,
+      "time_s": 2.125,
+      "sha256": "18166680fe2befd0fd5c947d2bbaa2af495c54d6ea37c1bc3e17d67342ee8d02",
+      "bytes": 1012596,
+      "shell_faces": 24680,
+      "fray_faces": 10720,
+      "threads": 268
+    },
+    {
+      "frame": 52,
+      "time_s": 2.1666666666666665,
+      "sha256": "5ea613434cbd3db083cac21b84a3cc739df72666bbe9b42d4133a94287439845",
+      "bytes": 1027996,
+      "shell_faces": 24680,
+      "fray_faces": 11240,
+      "threads": 281
+    },
+    {
+      "frame": 53,
+      "time_s": 2.2083333333333335,
+      "sha256": "0582edf1e91101448cc088e32888b0a7d1b3566f2caeaafaeaa9ca6edcc54927",
+      "bytes": 1037520,
+      "shell_faces": 24684,
+      "fray_faces": 11560,
+      "threads": 289
+    },
+    {
+      "frame": 54,
+      "time_s": 2.25,
+      "sha256": "4a8be5a6d670f0990198d7cd0479ec86c589f399ec7422d0e11085732f019248",
+      "bytes": 1049396,
+      "shell_faces": 24688,
+      "fray_faces": 11960,
+      "threads": 299
+    },
+    {
+      "frame": 55,
+      "time_s": 2.2916666666666665,
+      "sha256": "40d3cc1637a699852f9485d29208bfe9521693467a6060e0e8c1861292e74de7",
+      "bytes": 1049408,
+      "shell_faces": 24688,
+      "fray_faces": 11960,
+      "threads": 299
+    },
+    {
+      "frame": 56,
+      "time_s": 2.3333333333333335,
+      "sha256": "ed252e88955d4b7792958a8b9e7581199788f59a7763238d263c01a330a9fbe7",
+      "bytes": 1064848,
+      "shell_faces": 24692,
+      "fray_faces": 12480,
+      "threads": 312
+    },
+    {
+      "frame": 57,
+      "time_s": 2.375,
+      "sha256": "d94f5ca0cdcfeb3b2f23b69fd828a469bd9fb0fa0107fa889494a8eb567cf2a1",
+      "bytes": 1077908,
+      "shell_faces": 24696,
+      "fray_faces": 12920,
+      "threads": 323
+    },
+    {
+      "frame": 58,
+      "time_s": 2.4166666666666665,
+      "sha256": "320d45aeb18ce2beda1f0f166d17dfde4e67e7ac980dba342bccfd6146f18e08",
+      "bytes": 1088624,
+      "shell_faces": 24700,
+      "fray_faces": 13280,
+      "threads": 332
+    },
+    {
+      "frame": 59,
+      "time_s": 2.4583333333333335,
+      "sha256": "a4e4060769f6aa52b7185904a66f7272dd53bb7a3feb6e693969a905d39d11ab",
+      "bytes": 1089808,
+      "shell_faces": 24700,
+      "fray_faces": 13320,
+      "threads": 333
+    },
+    {
+      "frame": 60,
+      "time_s": 2.5,
+      "sha256": "1f2de2d4de540e656724562a2030bfcbe9f0da9cf567747ed480fbe3191c3c03",
+      "bytes": 1100492,
+      "shell_faces": 24704,
+      "fray_faces": 13680,
+      "threads": 342
+    },
+    {
+      "frame": 61,
+      "time_s": 2.5416666666666665,
+      "sha256": "be14c3c352c1a25729ca1f2bc737a111fe026276fafd9eaa121d0e6720fd513b",
+      "bytes": 1110032,
+      "shell_faces": 24708,
+      "fray_faces": 14000,
+      "threads": 350
+    },
+    {
+      "frame": 62,
+      "time_s": 2.5833333333333335,
+      "sha256": "3ddb6800ad5873ca70a3770bac831b36ab394be92e31473316020c5f7c3180ee",
+      "bytes": 1116000,
+      "shell_faces": 24712,
+      "fray_faces": 14200,
+      "threads": 355
+    },
+    {
+      "frame": 63,
+      "time_s": 2.625,
+      "sha256": "61c4a1f2366cdc403ae32242a91b0ac196c9e53067d61c503d231ee920dabf3b",
+      "bytes": 1121904,
+      "shell_faces": 24712,
+      "fray_faces": 14400,
+      "threads": 360
+    },
+    {
+      "frame": 64,
+      "time_s": 2.6666666666666665,
+      "sha256": "5b0098414b9f53248b80d66db22eae3610ec16e7302749af6b8d31af9121b7e8",
+      "bytes": 1137360,
+      "shell_faces": 24716,
+      "fray_faces": 14920,
+      "threads": 373
+    },
+    {
+      "frame": 65,
+      "time_s": 2.7083333333333335,
+      "sha256": "3a120f51f5a3dd212e9a1f3c1d19001237286939f452beb0a8610310502df479",
+      "bytes": 1151616,
+      "shell_faces": 24720,
+      "fray_faces": 15400,
+      "threads": 385
+    },
+    {
+      "frame": 66,
+      "time_s": 2.75,
+      "sha256": "58feca2709b84cdeaacf23380c21022b6f4d148df3771d20a8f79581bb406bdf",
+      "bytes": 1155204,
+      "shell_faces": 24724,
+      "fray_faces": 15520,
+      "threads": 388
+    },
+    {
+      "frame": 67,
+      "time_s": 2.7916666666666665,
+      "sha256": "4c04da5e6e7c49e40f001ddd89a94b1993ab6b8f6837607035004539ff26b26f",
+      "bytes": 1164692,
+      "shell_faces": 24724,
+      "fray_faces": 15840,
+      "threads": 396
+    },
+    {
+      "frame": 68,
+      "time_s": 2.8333333333333335,
+      "sha256": "b2e50dda04a5df366b1724dbf4eec3c27c7f3e8d57c0de1290e310475c6bc64a",
+      "bytes": 1178944,
+      "shell_faces": 24728,
+      "fray_faces": 16320,
+      "threads": 408
+    },
+    {
+      "frame": 69,
+      "time_s": 2.875,
+      "sha256": "4f50ad27491d137cffbbfa7374af6a8017c2963c4ea49d78c35c2c92d0d9f91b",
+      "bytes": 1195556,
+      "shell_faces": 24732,
+      "fray_faces": 16880,
+      "threads": 422
+    },
+    {
+      "frame": 70,
+      "time_s": 2.9166666666666665,
+      "sha256": "9d9d75a5c5a62b2dd4846952f9d870b542bd384a61f40ee3e33f7011446f9db7",
+      "bytes": 1195568,
+      "shell_faces": 24732,
+      "fray_faces": 16880,
+      "threads": 422
+    },
+    {
+      "frame": 71,
+      "time_s": 2.9583333333333335,
+      "sha256": "d2a95d8c41e971ded22d915cff47d830f6f8131cc55cb04c55f6ed1b56d68963",
+      "bytes": 1208640,
+      "shell_faces": 24736,
+      "fray_faces": 17320,
+      "threads": 433
+    },
+    {
+      "frame": 72,
+      "time_s": 3.0,
+      "sha256": "2b3d15150b666f3cfba0a5085b9b5266c3a1734d315749233dd3181e8993761a",
+      "bytes": 1222884,
+      "shell_faces": 24740,
+      "fray_faces": 17800,
+      "threads": 445
+    },
+    {
+      "frame": 73,
+      "time_s": 3.0416666666666665,
+      "sha256": "4a092f49285ccd0d48b39e9fe69b964071cc51bc906b7004140f4b803115b3e2",
+      "bytes": 1232420,
+      "shell_faces": 24744,
+      "fray_faces": 18120,
+      "threads": 453
+    },
+    {
+      "frame": 74,
+      "time_s": 3.0833333333333335,
+      "sha256": "382953a93e96ec899c41aa10db520791e0e39a2032570cbfd0749488192bec9d",
+      "bytes": 1233604,
+      "shell_faces": 24744,
+      "fray_faces": 18160,
+      "threads": 454
+    },
+    {
+      "frame": 75,
+      "time_s": 3.125,
+      "sha256": "bf0a757879b19efdc2cde81232a7d737f6c6734f4d2ecdbe9665b213d17e160f",
+      "bytes": 1249032,
+      "shell_faces": 24748,
+      "fray_faces": 18680,
+      "threads": 467
+    },
+    {
+      "frame": 76,
+      "time_s": 3.1666666666666665,
+      "sha256": "991c1825b6929019855f4523b484320a5bd7a1285a6b8212d34a5f896cc90222",
+      "bytes": 1259752,
+      "shell_faces": 24752,
+      "fray_faces": 19040,
+      "threads": 476
+    },
+    {
+      "frame": 77,
+      "time_s": 3.2083333333333335,
+      "sha256": "2c16ef67c0b48f225ee88318ae52ea87eeb3e4b83b6320cbd1c9ed176f661a61",
+      "bytes": 1269272,
+      "shell_faces": 24756,
+      "fray_faces": 19360,
+      "threads": 484
+    },
+    {
+      "frame": 78,
+      "time_s": 3.25,
+      "sha256": "ebed7e12d2e4b6a761a6a46de6a56b4a4507688f80532e534df77d64bdb348f2",
+      "bytes": 1273992,
+      "shell_faces": 24756,
+      "fray_faces": 19520,
+      "threads": 488
+    },
+    {
+      "frame": 79,
+      "time_s": 3.2916666666666665,
+      "sha256": "60516fbafa4c02b3d7b51ced157ff8683e5cd10257c3ef1e606f80f88e84a69c",
+      "bytes": 1284712,
+      "shell_faces": 24760,
+      "fray_faces": 19880,
+      "threads": 497
+    },
+    {
+      "frame": 80,
+      "time_s": 3.3333333333333335,
+      "sha256": "cd8c874e851cad93d8fc55f7b5c42267cf58daa3c0fd543c98aa696a2500b8a5",
+      "bytes": 1295416,
+      "shell_faces": 24764,
+      "fray_faces": 20240,
+      "threads": 506
+    },
+    {
+      "frame": 81,
+      "time_s": 3.375,
+      "sha256": "a0baf5b86c353f43a3352de2bfbb3518cd75d8e261e9914859e555852482cf8a",
+      "bytes": 1297816,
+      "shell_faces": 24768,
+      "fray_faces": 20320,
+      "threads": 508
+    },
+    {
+      "frame": 82,
+      "time_s": 3.4166666666666665,
+      "sha256": "0d745d603f1669e024e69c58dfdb19bac1cf608505d3699627d08117c0d24295",
+      "bytes": 1307304,
+      "shell_faces": 24768,
+      "fray_faces": 20640,
+      "threads": 516
+    },
+    {
+      "frame": 83,
+      "time_s": 3.4583333333333335,
+      "sha256": "939117f2075880d0c3b8789fb41ca34b25603a7ac2db33d15f6b796e2303dc1f",
+      "bytes": 1315636,
+      "shell_faces": 24772,
+      "fray_faces": 20920,
+      "threads": 523
+    },
+    {
+      "frame": 84,
+      "time_s": 3.5,
+      "sha256": "a5c0e9b512eb7349c33e445b270726b36a881f07a1288fcae3445324a09115fe",
+      "bytes": 1327512,
+      "shell_faces": 24776,
+      "fray_faces": 21320,
+      "threads": 533
+    },
+    {
+      "frame": 85,
+      "time_s": 3.5416666666666665,
+      "sha256": "971781b3dab772976b5b30e9204d352835a2d7ae2a6243de7f2a0f0d0ed0871d",
+      "bytes": 1327576,
+      "shell_faces": 24780,
+      "fray_faces": 21320,
+      "threads": 533
+    },
+    {
+      "frame": 86,
+      "time_s": 3.5833333333333335,
+      "sha256": "1610f64dbc588d806b3e517e6bda6f5b616104845175b388c54a6e2e09fdf0f4",
+      "bytes": 1338232,
+      "shell_faces": 24780,
+      "fray_faces": 21680,
+      "threads": 542
+    },
+    {
+      "frame": 87,
+      "time_s": 3.625,
+      "sha256": "ea71baf09935cab98d9bde3653909b49990fcfa699dde37cc5f5e9337e2826a2",
+      "bytes": 1348920,
+      "shell_faces": 24784,
+      "fray_faces": 22040,
+      "threads": 551
+    },
+    {
+      "frame": 88,
+      "time_s": 3.6666666666666665,
+      "sha256": "f886073792b3319ac05fbbbc5bd48486e3e9866b2b2ce519c18cdf2045dde418",
+      "bytes": 1358456,
+      "shell_faces": 24788,
+      "fray_faces": 22360,
+      "threads": 559
+    },
+    {
+      "frame": 89,
+      "time_s": 3.7083333333333335,
+      "sha256": "706163c5b0b06403cbc702eb7fd1126daca40b274ee33ecf81c0dc08410fb9a0",
+      "bytes": 1358456,
+      "shell_faces": 24788,
+      "fray_faces": 22360,
+      "threads": 559
+    },
+    {
+      "frame": 90,
+      "time_s": 3.75,
+      "sha256": "3c4dd5d93734b9f9db5cf533283ab398868ae2e1b34cae0104fb9b34b0599d38",
+      "bytes": 1371512,
+      "shell_faces": 24792,
+      "fray_faces": 22800,
+      "threads": 570
+    },
+    {
+      "frame": 91,
+      "time_s": 3.7916666666666665,
+      "sha256": "a13514d5264b2a6a33acb0eba9c492dd06062c196bb947a2c528d4a8e06d12c1",
+      "bytes": 1379864,
+      "shell_faces": 24796,
+      "fray_faces": 23080,
+      "threads": 577
+    },
+    {
+      "frame": 92,
+      "time_s": 3.8333333333333335,
+      "sha256": "5e6cc0f1466636bac74369a3a3324472d7971d18a4a9f92685ae25e287962be2",
+      "bytes": 1391704,
+      "shell_faces": 24796,
+      "fray_faces": 23480,
+      "threads": 587
+    },
+    {
+      "frame": 93,
+      "time_s": 3.875,
+      "sha256": "57fd58eb2361065e3d7cca3ecc275f61e5009133aad72f357d204b6a54c9dda3",
+      "bytes": 1394060,
+      "shell_faces": 24796,
+      "fray_faces": 23560,
+      "threads": 589
+    },
+    {
+      "frame": 94,
+      "time_s": 3.9166666666666665,
+      "sha256": "fab8f2da91bf245b553d04777b9e30ffde41c4cc194e78cfbc4bc239efb0c870",
+      "bytes": 1409528,
+      "shell_faces": 24800,
+      "fray_faces": 24080,
+      "threads": 602
+    },
+    {
+      "frame": 95,
+      "time_s": 3.9583333333333335,
+      "sha256": "c432fe7a7a098ac0f44362453d81a718b4b65ec5c81df1849b5b81b8ba153d43",
+      "bytes": 1409524,
+      "shell_faces": 24800,
+      "fray_faces": 24080,
+      "threads": 602
+    },
+    {
+      "frame": 96,
+      "time_s": 4.0,
+      "sha256": "27601daf40578d4ee65f641436f1f320abc9d1787aecc30382dc3ed204151b96",
+      "bytes": 1421352,
+      "shell_faces": 24800,
+      "fray_faces": 24480,
+      "threads": 612
+    },
+    {
+      "frame": 97,
+      "time_s": 4.041666666666667,
+      "sha256": "14464389bbbbcdc3706fc26a6816ad0ff618e129811db30621a7bc3bdd7bb0c5",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 98,
+      "time_s": 4.083333333333333,
+      "sha256": "81fd81aaef6a56797eef5072e33990bda0b7c4047702e751c2b9b53c1356f053",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 99,
+      "time_s": 4.125,
+      "sha256": "41c5fcdf2d72b5688d8e02b26596d7d1294e5981f495bd3da540b58b7d944a7c",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 100,
+      "time_s": 4.166666666666667,
+      "sha256": "5a3b7103b8dfacdcce7a6fc201e322673a2282ddfacf63294ced82674d07febd",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 101,
+      "time_s": 4.208333333333333,
+      "sha256": "51f286a98ce8ddca9d8c3a3cb9bbba28b6f13ba806714618ab033e893eb5bed3",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 102,
+      "time_s": 4.25,
+      "sha256": "c74b9f2d351b0faaea5ae8f6c4ce24a3f836118c1f894134d48d918157290bf7",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 103,
+      "time_s": 4.291666666666667,
+      "sha256": "211d5c4d62119f3633324aae0c3a4500160e4bcd24122603d31246f3aea74c84",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 104,
+      "time_s": 4.333333333333333,
+      "sha256": "da2022a7536671ac884ffee2be8a830145b8f8a9f66976a9e28b4c1079154fa6",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 105,
+      "time_s": 4.375,
+      "sha256": "3185d5ee5f78e5290600bb960076186e10ce2d798f599a841678a9c7d5ad52da",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 106,
+      "time_s": 4.416666666666667,
+      "sha256": "6c99e5df8700e41eb404320416898e3e29faaaa4c78da734528a66d0bdba035e",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 107,
+      "time_s": 4.458333333333333,
+      "sha256": "0773b83a6b38d281760efd087cdf3fba3035cc9c8e6f86aac2c055b107fecb68",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 108,
+      "time_s": 4.5,
+      "sha256": "916cc4b3735d6732765e7997c2751a8da5a6f71fbf76b689c029c3a37f17ea0c",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 109,
+      "time_s": 4.541666666666667,
+      "sha256": "ba5a489e987aefc15251841c9f9d9aa9b1f6d8ba82ab9e519cd7b9bf8e95942e",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 110,
+      "time_s": 4.583333333333333,
+      "sha256": "7a5e3d6811d3fff1516c8515eeec66f4acff56b2264b638df8ea0549b2dbad2e",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 111,
+      "time_s": 4.625,
+      "sha256": "ee89793d9282248fd1dd00a53695eb85885b540512ec7a63d49acc613d54debe",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 112,
+      "time_s": 4.666666666666667,
+      "sha256": "aba6bd703c4e7812aea6dbdc7907a03f4960eb0ddc2728ed83717cf42b54a9e1",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 113,
+      "time_s": 4.708333333333333,
+      "sha256": "7888c62b55476a0b3b42f1f8dbe2dea68d1b58e4c97022dd3693e1a001a7e457",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 114,
+      "time_s": 4.75,
+      "sha256": "a6e708266b8a094b8b1660dfafc35d6e29f061ab0dee94ccf5e3ec92f9408825",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 115,
+      "time_s": 4.791666666666667,
+      "sha256": "f37701c1035af8759b0eb4c5745591aae8965abfc1a911fe57fabd77ecd5542a",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 116,
+      "time_s": 4.833333333333333,
+      "sha256": "8ddd5694ed8f3b505453ba98d92ac1eba9d054bdf6e2284dc5b427a71518ee96",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 117,
+      "time_s": 4.875,
+      "sha256": "63015600890fbccc18af41e5f6b6b0ab8533cc6278a50289a6eed43f44e1ccaa",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 118,
+      "time_s": 4.916666666666667,
+      "sha256": "1290794fb661ad4d73043c5e7b85b052cd11adf562660faca9a740aaf8ed5f0e",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 119,
+      "time_s": 4.958333333333333,
+      "sha256": "4941ba90153f543144087c6a07750b94e43729a68793f508c3b9592df415d480",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 120,
+      "time_s": 5.0,
+      "sha256": "634a61dd76dc3460c70f58f330d70f1d9ee6a0280fa9aca92d34adf1f36a8baf",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 121,
+      "time_s": 5.041666666666667,
+      "sha256": "e977336227992e0f9ee56b418069fd76d872d3f6bc27ea4fc5645391409a975b",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 122,
+      "time_s": 5.083333333333333,
+      "sha256": "dfd76c29414de9c2d379d5e61d61dc310883af6dab708b94542513b17981f7e5",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 123,
+      "time_s": 5.125,
+      "sha256": "1af4a0f912ad61db6a882ed8045f696a52552ac2afce9f39f983b9e4ffb2c0b2",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 124,
+      "time_s": 5.166666666666667,
+      "sha256": "e73605974deb871ed57303db12d37adce1860eedf9453f0556505231da4466b1",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 125,
+      "time_s": 5.208333333333333,
+      "sha256": "e4c77b70ac028d629903ddc18f53e6c6c6dcafdf992fd5780b843014ac691795",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 126,
+      "time_s": 5.25,
+      "sha256": "b2cc22e7b7c03bb09c8f05db17313aaa77d25865a25058199e715a447a52a36f",
+      "bytes": 1432012,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 127,
+      "time_s": 5.291666666666667,
+      "sha256": "ee1a2b4d81ce0b112be52fecc77812ae885b160008a2c43b05daf47020c53573",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 128,
+      "time_s": 5.333333333333333,
+      "sha256": "405318a99270d331d04e2082f51d50262b156a3feebfe724297f599492353905",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 129,
+      "time_s": 5.375,
+      "sha256": "bd627e50b3874158a2242e43920590f166b60a6118e97a32073200cdc30269c9",
+      "bytes": 1432012,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 130,
+      "time_s": 5.416666666666667,
+      "sha256": "efef8bd5571ff64b976c92a6b546ec58af522a26a5e9cece58a4067cdc2fe72b",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 131,
+      "time_s": 5.458333333333333,
+      "sha256": "2dd60a10324036811335773a89f8304047d64adea7e164ab58cf1e5cc093dec0",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 132,
+      "time_s": 5.5,
+      "sha256": "70789dd3891de9af05a5d3d154fe1fed6ef6803b9c3068270f9d760d7f30fbd6",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 133,
+      "time_s": 5.541666666666667,
+      "sha256": "920ae6e50fe0f44aea82ac9b79e67dbc5a2ebf1dcc0b2741199964e09dc94128",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 134,
+      "time_s": 5.583333333333333,
+      "sha256": "97ff6e9c4f39ac5bc3bbcf18c72c6cc778ac1b069f683d25c076cc6e9f3a4c87",
+      "bytes": 1432016,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 135,
+      "time_s": 5.625,
+      "sha256": "bac4e8d663ed6be391dd0156fb1b7d7b4ad427854e41253f03d52e1f6b5b4d4f",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 136,
+      "time_s": 5.666666666666667,
+      "sha256": "9aec49fba5ee8b75450faa07551e726c6d013be408f17ca70a700ee2336827bc",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 137,
+      "time_s": 5.708333333333333,
+      "sha256": "abeedaed29416fecdec7fcd6fc7c0d7550a4b8b43a65eea18490b20e2d2b2847",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 138,
+      "time_s": 5.75,
+      "sha256": "eabae5a187fbf160f0c50f472f486931e48b89c385564c7b3d931a139597aa57",
+      "bytes": 1432004,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 139,
+      "time_s": 5.791666666666667,
+      "sha256": "74d6ebb2afe6a640d3b97deb1115ee95a5494bd2736ba9189b0ded9f1d2b6b80",
+      "bytes": 1432020,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 140,
+      "time_s": 5.833333333333333,
+      "sha256": "f6061cc1e7d5246ab039c17875fd22bc16bc4fb947dec7be3cfe0116756e01fc",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 141,
+      "time_s": 5.875,
+      "sha256": "dac3fff16f201ad27e1d6bbf6d7f50c59475ef71eaacc34f6bf92de0334f5ff6",
+      "bytes": 1432008,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 142,
+      "time_s": 5.916666666666667,
+      "sha256": "0ab5fcebb4219b85093548ad33fb516a578fe07662802057f84485864bbe82d1",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    },
+    {
+      "frame": 143,
+      "time_s": 5.958333333333333,
+      "sha256": "0ec7eedf72168411ff717eeb38a796abb8b8e946d4f036e676bd74f93d1087dd",
+      "bytes": 1432024,
+      "shell_faces": 24800,
+      "fray_faces": 24840,
+      "threads": 621
+    }
+  ],
+  "total_bytes": 164870468,
+  "elapsed_s": 47.77393315799418
+}

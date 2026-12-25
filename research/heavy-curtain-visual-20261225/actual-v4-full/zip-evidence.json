@@ -1,0 +1,16 @@
+{
+  "scope": "V4 trial comparison, art HOLD, no measured physics/commercial approval",
+  "source_poses_sha256": "f96ed58638962ac832a1aaa0b49ab56419309212c882f3b3d90fe153ff0d6c32",
+  "frames": 144,
+  "format": "GLB2",
+  "fps": 24,
+  "duration_s": 6,
+  "total_raw_glb_bytes": 164870468,
+  "zip_bytes": 92382966,
+  "zip_sha256": "d0afb93b44d37cb0aaadf7935ee9366605e6eb6631fb676742bb4684f3b992a7",
+  "zip_member_count": 147,
+  "all_glb_hash_header_clock_match": true,
+  "all_zip_members_crc_and_glb_sha_match": true,
+  "export_elapsed_s": 47.77393315799418,
+  "pack_and_verify_s": 12.085152307990938
+}
