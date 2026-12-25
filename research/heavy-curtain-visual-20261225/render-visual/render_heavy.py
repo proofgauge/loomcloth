@@ -1,0 +1,67 @@
+"""Actual CPU curtain preview and final frames; no simulation, no synthesized/interpolated frames."""
+from pathlib import Path
+import sys,math,json,time,hashlib,argparse
+import numpy as np,bpy
+from mathutils import Vector
+ROOT=Path(__file__).resolve().parents[2]
+ROT=lambda p: np.asarray(p)[..., [0,2,1]]*np.array([1.,-1.,1.])
+def sha(x):return hashlib.sha256(x.read_bytes()).hexdigest()
+def arrsha(x):return hashlib.sha256(np.ascontiguousarray(x).tobytes()).hexdigest()
+def target():
+ return (0.,-9.,0.)
+def safe_material(name,color):
+ m=bpy.data.materials.new(name);m.use_nodes=True;b=m.node_tree.nodes.get('Principled BSDF');b.inputs['Base Color'].default_value=(*color,1);b.inputs['Roughness'].default_value=.94;b.inputs['Specular IOR Level'].default_value=.18
+ return m
+def cloth_material():
+ m=bpy.data.materials.new('Heavy dyed woven wool visual analog - ours');m.use_nodes=True;nt=m.node_tree;nd=nt.nodes;bs=nd.get('Principled BSDF')
+ bs.inputs['Roughness'].default_value=.86;bs.inputs['Metallic'].default_value=0.;bs.inputs['Specular IOR Level'].default_value=.27;bs.inputs['IOR'].default_value=1.46;bs.inputs['Coat Weight'].default_value=0.;bs.inputs['Sheen Weight'].default_value=.24;bs.inputs['Sheen Roughness'].default_value=.72;bs.inputs['Sheen Tint'].default_value=(.58,.37,.29,1.)
+ # Metrically mapped material UV, no baked lighting. Coarse dye heterogeneity restrained.
+ uv=nd.new('ShaderNodeUVMap');uv.uv_map='MaterialUV';mul=nd.new('ShaderNodeVectorMath');mul.operation='MULTIPLY';mul.inputs[1].default_value=(9.,18.,1.);nt.links.new(uv.outputs['UV'],mul.inputs[0])
+ noise=nd.new('ShaderNodeTexNoise');noise.noise_dimensions='3D';noise.inputs['Scale'].default_value=2.7;noise.inputs['Detail'].default_value=2.;noise.inputs['Roughness'].default_value=.62;nt.links.new(mul.outputs['Vector'],noise.inputs['Vector'])
+ col=nd.new('ShaderNodeMixRGB');col.blend_type='MIX';col.inputs['Color1'].default_value=(.135,.030,.018,1.);col.inputs['Color2'].default_value=(.170,.039,.024,1.);nt.links.new(noise.outputs['Fac'],col.inputs[0]);nt.links.new(col.outputs[0],bs.inputs['Base Color'])
+ # Whole 18m view: individual 1–3mm threads below a pixel; roughness/she​en instead of aliased weave bumps.
+ grain=nd.new('ShaderNodeTexNoise');grain.noise_dimensions='3D';grain.inputs['Scale'].default_value=18.;grain.inputs['Detail'].default_value=1.;nt.links.new(mul.outputs['Vector'],grain.inputs['Vector'])
+ rm=nd.new('ShaderNodeMapRange');rm.inputs['From Min'].default_value=0.;rm.inputs['From Max'].default_value=1.;rm.inputs['To Min'].default_value=.82;rm.inputs['To Max'].default_value=.90;nt.links.new(grain.outputs['Fac'],rm.inputs['Value']);nt.links.new(rm.outputs['Result'],bs.inputs['Roughness'])
+ return m
+def scene_settings(args):
+ bpy.ops.wm.read_factory_settings(use_empty=True);sc=bpy.context.scene;sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=args.samples;sc.cycles.use_adaptive_sampling=False;sc.cycles.use_denoising=args.denoise;sc.cycles.seed=20261225;sc.cycles.use_animated_seed=False;sc.cycles.max_bounces=5;sc.cycles.diffuse_bounces=3;sc.cycles.glossy_bounces=2;sc.render.threads_mode='FIXED';sc.render.threads=args.threads;sc.render.use_persistent_data=True
+ sc.render.resolution_x=args.width;sc.render.resolution_y=args.height;sc.render.resolution_percentage=100;sc.render.film_transparent=False;sc.render.image_settings.file_format='PNG';sc.render.image_settings.color_mode='RGB';sc.render.image_settings.color_depth='8';sc.render.dither_intensity=0.;sc.view_settings.view_transform='AgX';sc.view_settings.look='None';sc.view_settings.exposure=0.;sc.view_settings.gamma=1.
+ sc.world=bpy.data.worlds.new('Muted neutral interior');sc.world.use_nodes=True;bg=sc.world.node_tree.nodes['Background'];bg.inputs['Color'].default_value=(.115,.105,.095,1.);bg.inputs['Strength'].default_value=.30
+ # Large dark floor; no painted light, no architectural props or historic reconstruction claims.
+ bpy.ops.mesh.primitive_plane_add(size=80.,location=(0,0,-18.65));floor=bpy.context.object;floor.name='Neutral stage floor';floor.data.materials.append(safe_material('Dark neutral floor',(.055,.048,.042)))
+ # Key at oblique side; broad sources shape actual geometry. Light positions in original coordinates.
+ def sun(name,d,energy,color,ang):
+  l=bpy.data.lights.new(name,'SUN');l.energy=energy;l.color=color;l.angle=math.radians(ang);o=bpy.data.objects.new(name,l);sc.collection.objects.link(o);o.rotation_euler=(-Vector(ROT(d))).to_track_quat('-Z','Y').to_euler()
+ sun('Warm side key',(-.72,.52,.46),2.2,(1.,.87,.74),14.)
+ sun('Soft neutral fill',(.75,.13,.65),.52,(.78,.85,1.),24.)
+ sun('Rear soft rim',(.30,.36,-.87),.48,(1.,.82,.62),20.)
+ camd=bpy.data.cameras.new('Fixed curtain view');camd.sensor_fit='VERTICAL';camd.lens=camd.sensor_height/(2*math.tan(math.radians(42.)/2));camd.clip_start=.05;camd.clip_end=140.
+ cam=bpy.data.objects.new('Fixed curtain view',camd);sc.collection.objects.link(cam);sc.camera=cam;cam.location=Vector(ROT((4.8,-8.3,29.0)));cam.rotation_euler=(Vector(ROT(target()))-cam.location).to_track_quat('-Z','Y').to_euler()
+ sc.render.fps=24;sc.render.fps_base=1.
+ return sc,cam
+def mesh(P,F,UV,material):
+ m=bpy.data.meshes.new('Actual material mesh');m.from_pydata(ROT(P).tolist(),[],F.tolist());m.update()
+ o=bpy.data.objects.new('Curtain',m);bpy.context.scene.collection.objects.link(o);m.polygons.foreach_set('use_smooth',np.ones(len(F),bool))
+ uv=m.uv_layers.new(name='MaterialUV');uv.data.foreach_set('uv',np.asarray(UV[F.ravel()],np.float32).ravel());m.materials.append(material)
+ return o
+def read_data(args):
+ data=np.load(args.input,allow_pickle=False);P=np.asarray(data['positions']);F=np.asarray(data['faces']);UV=np.asarray(data['uv'])
+ assert P.ndim==3 and P.shape[1:]==(len(UV),3) and F.ndim==2 and F.shape[1]==3 and np.isfinite(P).all() and np.isfinite(UV).all()
+ ii=np.asarray(data['frame_indices']) if 'frame_indices' in data.files else np.asarray(data['source_display_indices'])
+ assert len(ii)==len(P)
+ return P,F,UV,ii
+def main():
+ ap=argparse.ArgumentParser();ap.add_argument('--input',type=Path,required=True);ap.add_argument('--output',type=Path,required=True);ap.add_argument('--mode',choices=['still','stills','all'],default='still');ap.add_argument('--indices',default='0');ap.add_argument('--width',type=int,default=320);ap.add_argument('--height',type=int,default=360);ap.add_argument('--samples',type=int,default=8);ap.add_argument('--threads',type=int,default=2);ap.add_argument('--denoise',action='store_true');args=ap.parse_args(sys.argv[sys.argv.index('--')+1:]);assert bpy.app.version==(4,3,2) and not bpy.app.online_access
+ st=time.monotonic();args.output.mkdir(parents=True,exist_ok=False);P,F,UV,ii=read_data(args)
+ select=range(len(P)) if args.mode=='all' else [int(n) for n in args.indices.split(',')];select=list(select);assert all(0<=i<len(P) for i in select)
+ sc,cam=scene_settings(args);obj=mesh(P[select[0]],F,UV,cloth_material());rows=[]
+ for i in select:
+  t=time.monotonic();co=np.asarray(ROT(P[i]),np.float32).ravel();obj.data.vertices.foreach_set('co',co);obj.data.update();sc.frame_set(int(ii[i])+1);bpy.context.view_layer.update()
+  # Actual frame indexed by provided timeline, no motion blur/retiming/interpolation.
+  raw=np.empty(len(co),np.float32);obj.data.vertices.foreach_get('co',raw);assert raw.tobytes()==co.tobytes()
+  path=args.output/f'frame_{int(ii[i]):03d}.png';sc.render.filepath=str(path);bpy.ops.render.render(write_still=True)
+  rows.append(dict(index=int(ii[i]),source_pose=arrsha(P[i]),file=path.name,sha256=sha(path),seconds=time.monotonic()-t));print('FRAME',rows[-1],flush=True)
+  (args.output/'progress.json').write_text(json.dumps(dict(rows=rows),indent=2))
+ result=dict(input=str(args.input),input_sha=sha(args.input),source_sha=sha(Path(__file__)),frames=rows,resolution=[args.width,args.height],samples=args.samples,cpu_threads=args.threads,denoise=args.denoise,wall_seconds=time.monotonic()-st,material='authored matte wool visual analog; uncalibrated appearance, no measured antique textile; input midsurface only',camera='42deg vertical FOV fixed mild oblique, exact defined stage; no historical architecture',scope='actual provided positions only; no physics claim, no new geometry motion')
+ (args.output/'evidence.json').write_text(json.dumps(result,indent=2,allow_nan=False));print('DONE',result['wall_seconds'],flush=True)
+if __name__=='__main__': main()
