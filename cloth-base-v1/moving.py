@@ -118,19 +118,39 @@ def curtain(s, shot, i, actor):
         z1 = z + folds - 0.033 * sin(2.3 * v) + v**2 * (wave * 2.13 + w2 * sin(4.14 * u + 6 * v))
         z1 += 0.17 * opening * smooth(0.06, 0.6, v) * (1 - u) ** 2
         z1 += 0.079 * sin(7 * v + u * 6) * u * (1 - u) * v
-        s.fabric("divider" + str(k), (a, b), xyz(k * x, y, z1), m, style=2, seed=shot.seed + 4 + k)
+        s.fabric(
+            "divider" + str(k),
+            (a, b),
+            xyz(k * x, y, z1),
+            m,
+            style=2,
+            seed=shot.seed + 4 + k,
+            bound_top=True,
+        )
+        heading = s.parts[-1]
         for g in range(7):
-            cx = k * ((0.015 + 0.71 * amount) * (1 - g / 6) + g * end / 6)
+            anchor = int(np.argmin(abs(u[0] - g / 6)))
+            cx = k * x[0, anchor]
+            # Bind each ring to its own local heading, including an allowance
+            # for both sides of the rolled selvage.
+            n = a.shape[1] * b.shape[0]
+            band = np.r_[np.arange(max(0, anchor - 1), min(a.shape[1], anchor + 2))]
+            ht = heading.p[np.r_[band, band + n], 1].max()
+            line = z1[0, anchor]
             s.rope(
                 f"loop{k}-{g}",
                 [
-                    [cx, top + 0.013, z - 0.041],
-                    [cx, top + 0.092, z - 0.043],
-                    [cx, top + 0.106, z],
-                    [cx, top + 0.092, z + 0.046],
-                    [cx, top + 0.013, z + 0.046],
+                    [cx, ht + 0.00012, line],
+                    [cx, ht + 0.016, line],
+                    [cx, top + 0.032, z - 0.042],
+                    [cx, top + 0.087, z - 0.045],
+                    [cx, top + 0.103, z],
+                    [cx, top + 0.09, z + 0.042],
+                    [cx, top + 0.029, z + 0.044],
+                    [cx, ht + 0.013, line + 0.004],
+                    [cx, ht + 0.0014, line + 0.002],
                 ],
-                0.008,
+                [0.005, 0.007, 0.007, 0.008, 0.008, 0.008, 0.007, 0.007, 0.005],
                 "987757",
             )
     return ((0, 1.099, z + 0.076), top * 1.33, 14, 0.085)

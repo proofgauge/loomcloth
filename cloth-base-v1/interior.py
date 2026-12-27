@@ -204,6 +204,14 @@ def table(s, shot, i, actor=None):
     k = 4.45 / W
     theta += swept / rad * (1 + k * swept * 0.22)
     theta += tension * smooth(0.54, 0.89, u) - 0.102 * fold * smooth(0.628, 0.715, u)
+    # The gripped edge leads the loose one. Integrate a travelling bend
+    # through the section to avoid a rigid hinge along the entire width.
+    arch = sin(pi * fold) ** 2 * smooth(0.596, 0.72, u)
+    theta += arch * (
+        0.56 * cos((u - 0.67) * 13.9 + 1.24 * fold - 1.1 * v)
+        + 0.22 * cos(6.62 * v - 0.92)
+        + 0.11 * sin(16 * v + 9 * u)
+    )
     x, y = integrate(a, theta)
     j = np.argmin(abs(a - W * 0.26))
     x = x - x[:, j, None] + a[:, j, None] - W * 0.5

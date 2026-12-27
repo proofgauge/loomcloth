@@ -1,0 +1,52 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>布の動きと厚み</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#f8efda;background:#211f1b;font:16px/1.65 system-ui,sans-serif}
+main{max-width:1120px;margin:0 auto;padding:3.5vw 4vw}
+header,nav,.row,footer{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}
+header,footer{justify-content:space-between}
+h1,h2{font-family:serif;font-weight:500;margin:.2em 0}
+h1{letter-spacing:.06em}small,.muted,footer{color:#c5b9a4}
+a{color:#ecd9ad}
+header{margin-bottom:1em;border-bottom:1px solid #675c4d;padding-bottom:.6em}
+video,img{display:block;width:100%;height:auto;background:#181713}
+button{font:inherit;cursor:pointer;padding:.45em .8em;border:1px solid #756854;border-radius:.4em;color:inherit;background:#33302a}
+button:hover,button[aria-current=true]{background:#ddc59a;color:#211e1a}
+button:focus-visible{outline:3px solid #c5dcc9}
+#canvas{margin-top:1em}
+#answer{margin:.8em 0;color:#c9dac4}
+footer{margin-top:1.5em;border-top:1px solid #675c4d;padding-top:1em}
+#meta{margin-left:auto}p{margin:.55em 0}
+</style>
+<main><header><h1>布の動きと厚み</h1><small>8場面　各4秒　24 fps　無音</small></header>
+<nav aria-label="場面"></nav>
+<section id="canvas"></section>
+<footer><a href="notes.md">検査と弱点</a><a href="summary.csv">計算時間</a><a href="sources.md">試料と出典</a><a href="NOTICE.md">利用条件</a></footer>
+</main>
+<script>
+const studies=[
+['drop','落下','指から離れ、下端から床に沿って広がる薄い亜麻。'],
+['table','台の布','台を覆う厚い亜麻を折り、広げ、端から巻き取る。'],
+['curtain','仕切り','毛織りの幕が両側に寄り、通り過ぎると風で揺れながら戻る。'],
+['tent','天幕','縄と柱で張った山羊毛。屋根の左右でふくらみ方が変わる。'],
+['sail','帆','厚い亜麻。風を受け、しぼんだ後、横桁の下にたたまれる。'],
+['bed','寝台','人が起きた後の綿の掛け布と、両脇に垂れる毛布。'],
+['wash','物干し','同じ寸法、同じ色、同じ風で2枚を比較。'],
+['carry','肩と腕','歩行に合わせ、肩の毛織りと腕の亜麻で揺れがずれる。']];
+const nav=document.querySelector('nav'),area=document.querySelector('#canvas');
+nav.innerHTML='<button data-n="-1">見分ける</button>'+studies.map((r,i)=>'<button data-n="'+i+'">'+r[1]+'</button>').join('');
+function openStudy(n,still=false){
+ const [key,label,cue]=studies[n<0?6:n];
+ nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.n===n)));
+ let media=still?'<a href="'+key+'.jpg"><img src="'+key+'.jpg" alt="'+label+'の接写"></a>':'<video preload="metadata" controls muted playsinline loop src="'+key+'.mp4"></video>';
+ if(n<0){
+  area.innerHTML=media+'<h2>どちらが重く見えますか</h2><p>2枚の大きさと色、風は同じです。再生して裾の動きを比べてください。</p><div class="row"><button data-p="0">左が重い</button><button data-p="1">右が重い</button><button data-p="2">分からない</button></div><p id="answer" role="status"></p>';
+  area.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{document.getElementById('answer').textContent=(+b.dataset.p===1?'正解です。':'設定上は右が重い布です。')+'左は絹、右は山羊毛の見立てです。裾中央の前後の振れ幅は約71 cm と約13 cm でした。'});
+  return;
+ }
+ area.innerHTML='<div class="row"><h2>'+label+'</h2><button id="toggle">'+(still?'動きを見る':'近くで見る')+'</button><a id="meta" href="'+key+(still?'.jpg':'.mp4')+'">単独で開く</a></div><p>'+cue+'</p>'+media;
+ document.querySelector('#toggle').onclick=()=>openStudy(n,!still);
+}
+nav.querySelectorAll('button').forEach(b=>b.onclick=()=>openStudy(+b.dataset.n));
+openStudy(-1);
+</script></html>

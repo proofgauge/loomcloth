@@ -97,7 +97,7 @@ class Scene:
     def pole(self, name, at, top, r=0.047):
         self.rope(name, [at, top], r, "785239", 2, 16)
 
-    def fabric(self, name, xy, p, mat, dye=None, style=0, seed=2, threads=True):
+    def fabric(self, name, xy, p, mat, dye=None, style=0, seed=2, threads=True, bound_top=False):
         shape = p.shape[:2]
         n, m = shape
         a, b = xy
@@ -169,6 +169,9 @@ class Scene:
             starts = np.cumsum([0, m - 1, n - 1, m - 1, n - 1])
             idx = dirs[np.all(abs(dirs[:, None] - starts[None, :]) > 2, axis=1)]
             idx = idx[rng.random(len(idx)) < 0.77]
+            if bound_top:
+                # No cut warp projects out of the folded tape at the heading.
+                idx = idx[idx >= m - 1]
             roots = rim[idx]
             q = nr[idx]
             A = points[roots]
